@@ -136,6 +136,21 @@
           "ice"
         ],
         "value": 20
+      },
+      {
+        "part": "다리",
+        "elements": [
+          "ice"
+        ],
+        "value": 15
+      },
+      {
+        "part": "다리(파괴 후)",
+        "elements": [
+          "fire",
+          "thunder"
+        ],
+        "value": 10
       }
     ]
   },
@@ -183,6 +198,21 @@
           "ice"
         ],
         "value": 20
+      },
+      {
+        "part": "다리 갑각",
+        "elements": [
+          "ice"
+        ],
+        "value": 15
+      },
+      {
+        "part": "다리 갑각(파괴 후)",
+        "elements": [
+          "ice",
+          "thunder"
+        ],
+        "value": 10
       }
     ]
   },
@@ -1286,9 +1316,8 @@
     "bestPart": "머리",
     "topElementParts": [
       "머리",
-      "이빨",
-      "몸통",
-      "앞다리"
+      "꼬리(팽창)",
+      "이빨"
     ],
     "parts": [
       {
@@ -1327,17 +1356,31 @@
           "thunder"
         ],
         "value": 15
+      },
+      {
+        "part": "꼬리",
+        "elements": [
+          "water"
+        ],
+        "value": 20
+      },
+      {
+        "part": "꼬리(팽창)",
+        "elements": [
+          "water",
+          "thunder"
+        ],
+        "value": 30
       }
     ]
   },
   {
     "monster": "테츠카브라 아종",
-    "bestPart": "머리",
+    "bestPart": "꼬리(팽창)",
     "topElementParts": [
+      "꼬리(팽창)",
       "머리",
-      "이빨",
-      "앞다리",
-      "뒷다리"
+      "이빨"
     ],
     "parts": [
       {
@@ -1375,6 +1418,20 @@
           "ice"
         ],
         "value": 20
+      },
+      {
+        "part": "꼬리",
+        "elements": [
+          "ice"
+        ],
+        "value": 20
+      },
+      {
+        "part": "꼬리(팽창)",
+        "elements": [
+          "ice"
+        ],
+        "value": 35
       }
     ]
   },
@@ -1978,8 +2035,10 @@
   },
   {
     "monster": "바살모스",
-    "bestPart": "머리",
+    "bestPart": "배(파괴 후)",
     "topElementParts": [
+      "배(파괴 후)",
+      "배",
       "머리",
       "목아래",
       "등",
@@ -2039,13 +2098,29 @@
           "dragon"
         ],
         "value": 15
+      },
+      {
+        "part": "배",
+        "elements": [
+          "water"
+        ],
+        "value": 20
+      },
+      {
+        "part": "배(파괴 후)",
+        "elements": [
+          "water"
+        ],
+        "value": 35
       }
     ]
   },
   {
     "monster": "바살모스 아종",
-    "bestPart": "머리",
+    "bestPart": "배(파괴 후)",
     "topElementParts": [
+      "배(파괴 후)",
+      "배",
       "머리",
       "목아래",
       "등",
@@ -2101,18 +2176,30 @@
           "ice"
         ],
         "value": 15
+      },
+      {
+        "part": "배",
+        "elements": [
+          "ice"
+        ],
+        "value": 20
+      },
+      {
+        "part": "배(파괴 후)",
+        "elements": [
+          "ice"
+        ],
+        "value": 35
       }
     ]
   },
   {
     "monster": "그라비모스",
-    "bestPart": "등",
+    "bestPart": "배(파괴 후)",
     "topElementParts": [
+      "배(파괴 후)",
       "등",
-      "머리",
-      "목",
-      "다리",
-      "꼬리"
+      "배"
     ],
     "parts": [
       {
@@ -2156,16 +2243,30 @@
           "water"
         ],
         "value": 30
+      },
+      {
+        "part": "배",
+        "elements": [
+          "water"
+        ],
+        "value": 35
+      },
+      {
+        "part": "배(파괴 후)",
+        "elements": [
+          "water"
+        ],
+        "value": 45
       }
     ]
   },
   {
     "monster": "그라비모스 아종",
-    "bestPart": "목",
+    "bestPart": "배(파괴 후)",
     "topElementParts": [
-      "목",
-      "꼬리",
-      "다리"
+      "배(파괴 후)",
+      "등(파괴 후)",
+      "배"
     ],
     "parts": [
       {
@@ -2202,6 +2303,34 @@
           "water"
         ],
         "value": 30
+      },
+      {
+        "part": "등",
+        "elements": [
+          "water"
+        ],
+        "value": 25
+      },
+      {
+        "part": "등(파괴 후)",
+        "elements": [
+          "water"
+        ],
+        "value": 35
+      },
+      {
+        "part": "배",
+        "elements": [
+          "water"
+        ],
+        "value": 35
+      },
+      {
+        "part": "배(파괴 후)",
+        "elements": [
+          "water"
+        ],
+        "value": 45
       }
     ]
   },
@@ -3199,8 +3328,10 @@
     "bestPart": "꼬리",
     "topElementParts": [
       "꼬리",
+      "배(배 파괴 후)",
       "머리",
-      "앞다리"
+      "앞다리",
+      "등(배 파괴 후)"
     ],
     "parts": [
       {
@@ -3238,6 +3369,35 @@
           "thunder"
         ],
         "value": 30
+      },
+      {
+        "part": "배",
+        "elements": [
+          "dragon",
+          "thunder"
+        ],
+        "value": 15
+      },
+      {
+        "part": "배(배 파괴 후)",
+        "elements": [
+          "thunder"
+        ],
+        "value": 30
+      },
+      {
+        "part": "등",
+        "elements": [
+          "dragon"
+        ],
+        "value": 20
+      },
+      {
+        "part": "등(배 파괴 후)",
+        "elements": [
+          "dragon"
+        ],
+        "value": 25
       }
     ]
   },

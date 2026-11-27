@@ -209,6 +209,13 @@
         ],
         "꼬리끝": [
           "ice"
+        ],
+        "다리": [
+          "ice"
+        ],
+        "다리(파괴 후)": [
+          "fire",
+          "thunder"
         ]
       },
       "partBestValues": {
@@ -216,7 +223,9 @@
         "상판": 15,
         "하판": 25,
         "턱": 20,
-        "꼬리끝": 20
+        "꼬리끝": 20,
+        "다리": 15,
+        "다리(파괴 후)": 10
       }
     }
   },
@@ -283,6 +292,13 @@
         ],
         "꼬리끝": [
           "ice"
+        ],
+        "다리 갑각": [
+          "ice"
+        ],
+        "다리 갑각(파괴 후)": [
+          "ice",
+          "thunder"
         ]
       },
       "partBestValues": {
@@ -290,7 +306,9 @@
         "상판": 20,
         "하판": 15,
         "턱": 20,
-        "꼬리끝": 20
+        "꼬리끝": 20,
+        "다리 갑각": 15,
+        "다리 갑각(파괴 후)": 10
       }
     }
   },
@@ -1964,9 +1982,8 @@
       "bestPart": "머리",
       "topElementParts": [
         "머리",
-        "이빨",
-        "몸통",
-        "앞다리"
+        "꼬리(팽창)",
+        "이빨"
       ],
       "partBestElements": {
         "머리": [
@@ -1985,6 +2002,13 @@
         "뒷다리": [
           "water",
           "thunder"
+        ],
+        "꼬리": [
+          "water"
+        ],
+        "꼬리(팽창)": [
+          "water",
+          "thunder"
         ]
       },
       "partBestValues": {
@@ -1992,7 +2016,9 @@
         "이빨": 25,
         "몸통": 20,
         "앞다리": 20,
-        "뒷다리": 15
+        "뒷다리": 15,
+        "꼬리": 20,
+        "꼬리(팽창)": 30
       }
     }
   },
@@ -2037,12 +2063,11 @@
     "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_s.htm",
     "nameEn": "Berserk Tetsucabra",
     "hitzoneHighlights": {
-      "bestPart": "머리",
+      "bestPart": "꼬리(팽창)",
       "topElementParts": [
+        "꼬리(팽창)",
         "머리",
-        "이빨",
-        "앞다리",
-        "뒷다리"
+        "이빨"
       ],
       "partBestElements": {
         "머리": [
@@ -2060,6 +2085,12 @@
         ],
         "뒷다리": [
           "ice"
+        ],
+        "꼬리": [
+          "ice"
+        ],
+        "꼬리(팽창)": [
+          "ice"
         ]
       },
       "partBestValues": {
@@ -2067,7 +2098,9 @@
         "이빨": 30,
         "몸통": 15,
         "앞다리": 20,
-        "뒷다리": 20
+        "뒷다리": 20,
+        "꼬리": 20,
+        "꼬리(팽창)": 35
       }
     }
   },
@@ -2932,8 +2965,10 @@
     "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_s.htm",
     "nameEn": "Basarios",
     "hitzoneHighlights": {
-      "bestPart": "머리",
+      "bestPart": "배(파괴 후)",
       "topElementParts": [
+        "배(파괴 후)",
+        "배",
         "머리",
         "목아래",
         "등",
@@ -2965,6 +3000,12 @@
         ],
         "꼬리끝": [
           "dragon"
+        ],
+        "배": [
+          "water"
+        ],
+        "배(파괴 후)": [
+          "water"
         ]
       },
       "partBestValues": {
@@ -2974,7 +3015,9 @@
         "날개": 18,
         "다리": 10,
         "꼬리아래": 18,
-        "꼬리끝": 15
+        "꼬리끝": 15,
+        "배": 20,
+        "배(파괴 후)": 35
       }
     }
   },
@@ -3019,8 +3062,10 @@
     "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_s.htm",
     "nameEn": "Ruby Basarios",
     "hitzoneHighlights": {
-      "bestPart": "머리",
+      "bestPart": "배(파괴 후)",
       "topElementParts": [
+        "배(파괴 후)",
+        "배",
         "머리",
         "목아래",
         "등",
@@ -3048,6 +3093,12 @@
         ],
         "꼬리끝": [
           "ice"
+        ],
+        "배": [
+          "ice"
+        ],
+        "배(파괴 후)": [
+          "ice"
         ]
       },
       "partBestValues": {
@@ -3057,7 +3108,9 @@
         "날개": 18,
         "다리": 13,
         "꼬리아래": 18,
-        "꼬리끝": 15
+        "꼬리끝": 15,
+        "배": 20,
+        "배(파괴 후)": 35
       }
     }
   },
@@ -3102,13 +3155,11 @@
     "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_s.htm",
     "nameEn": "Gravios",
     "hitzoneHighlights": {
-      "bestPart": "등",
+      "bestPart": "배(파괴 후)",
       "topElementParts": [
+        "배(파괴 후)",
         "등",
-        "머리",
-        "목",
-        "다리",
-        "꼬리"
+        "배"
       ],
       "partBestElements": {
         "머리": [
@@ -3128,6 +3179,12 @@
         ],
         "꼬리": [
           "water"
+        ],
+        "배": [
+          "water"
+        ],
+        "배(파괴 후)": [
+          "water"
         ]
       },
       "partBestValues": {
@@ -3136,7 +3193,9 @@
         "등": 35,
         "날개": 20,
         "다리": 30,
-        "꼬리": 30
+        "꼬리": 30,
+        "배": 35,
+        "배(파괴 후)": 45
       }
     }
   },
@@ -3181,11 +3240,11 @@
     "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_s.htm",
     "nameEn": "Black Gravios",
     "hitzoneHighlights": {
-      "bestPart": "목",
+      "bestPart": "배(파괴 후)",
       "topElementParts": [
-        "목",
-        "꼬리",
-        "다리"
+        "배(파괴 후)",
+        "등(파괴 후)",
+        "배"
       ],
       "partBestElements": {
         "머리": [
@@ -3202,6 +3261,18 @@
         ],
         "꼬리": [
           "water"
+        ],
+        "등": [
+          "water"
+        ],
+        "등(파괴 후)": [
+          "water"
+        ],
+        "배": [
+          "water"
+        ],
+        "배(파괴 후)": [
+          "water"
         ]
       },
       "partBestValues": {
@@ -3209,7 +3280,11 @@
         "목": 30,
         "날개": 15,
         "다리": 25,
-        "꼬리": 30
+        "꼬리": 30,
+        "등": 25,
+        "등(파괴 후)": 35,
+        "배": 35,
+        "배(파괴 후)": 45
       }
     }
   },
@@ -4498,8 +4573,10 @@
       "bestPart": "꼬리",
       "topElementParts": [
         "꼬리",
+        "배(배 파괴 후)",
         "머리",
-        "앞다리"
+        "앞다리",
+        "등(배 파괴 후)"
       ],
       "partBestElements": {
         "머리": [
@@ -4517,6 +4594,19 @@
         "꼬리": [
           "dragon",
           "thunder"
+        ],
+        "배": [
+          "dragon",
+          "thunder"
+        ],
+        "배(배 파괴 후)": [
+          "thunder"
+        ],
+        "등": [
+          "dragon"
+        ],
+        "등(배 파괴 후)": [
+          "dragon"
         ]
       },
       "partBestValues": {
@@ -4524,7 +4614,11 @@
         "목": 20,
         "앞다리": 25,
         "뒷다리": 20,
-        "꼬리": 30
+        "꼬리": 30,
+        "배": 15,
+        "배(배 파괴 후)": 30,
+        "등": 20,
+        "등(배 파괴 후)": 25
       }
     }
   },

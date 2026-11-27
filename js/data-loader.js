@@ -1,4 +1,4 @@
-const DATA_VERSION = "0.7.27-hitzone-audit-hu0099-20261127";
+const DATA_VERSION = "0.7.28-hitzone-audit-hu0099-stage2-20261127";
 
 const FULL_FILES = {
   skills:"./data/skills.json",

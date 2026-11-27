@@ -339,6 +339,32 @@
         "dragon": "0",
         "stun": "0",
         "down": "100"
+      },
+      {
+        "part": "다리",
+        "cut": "24",
+        "impact": "36",
+        "shot": "20",
+        "fire": "5",
+        "water": "0",
+        "thunder": "0",
+        "ice": "15",
+        "dragon": "0",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "다리(파괴 후)",
+        "cut": "40",
+        "impact": "40",
+        "shot": "35",
+        "fire": "10",
+        "water": "0",
+        "thunder": "10",
+        "ice": "5",
+        "dragon": "0",
+        "stun": "-",
+        "down": "-"
       }
     ],
     "statuses": [
@@ -405,7 +431,13 @@
       "maxSilver": "1661.52",
       "maxGold": "1777.1"
     },
-    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm"
+    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+    "hitzoneSources": [
+      "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+      "https://mh4info.com/m/d/26"
+    ],
+    "hitzoneStateNote": "추가 행은 MH4G 공략 자료와 MH4U 수치 후보를 대조함. 기절·다운 미확인(-). 기존 복합값은 보존. 한국판 원본 미검증.",
+    "hitzoneAuditStatus": "부분 검증"
   },
   {
     "id": "monster_detail_b92f48e6e514",
@@ -475,6 +507,32 @@
         "dragon": "0",
         "stun": "0",
         "down": "100"
+      },
+      {
+        "part": "다리 갑각",
+        "cut": "24",
+        "impact": "36",
+        "shot": "20",
+        "fire": "0",
+        "water": "10",
+        "thunder": "0",
+        "ice": "15",
+        "dragon": "0",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "다리 갑각(파괴 후)",
+        "cut": "40",
+        "impact": "40",
+        "shot": "35",
+        "fire": "0",
+        "water": "5",
+        "thunder": "10",
+        "ice": "10",
+        "dragon": "0",
+        "stun": "-",
+        "down": "-"
       }
     ],
     "statuses": [
@@ -541,7 +599,13 @@
       "maxSilver": "2145.19",
       "maxGold": "2255.2"
     },
-    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm"
+    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+    "hitzoneSources": [
+      "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+      "https://mh4info.com/m/d/95"
+    ],
+    "hitzoneStateNote": "추가 행은 MH4G 공략 자료와 MH4U 수치 후보를 대조함. 기절·다운 미확인(-). 기존 복합값은 보존. 한국판 원본 미검증.",
+    "hitzoneAuditStatus": "부분 검증"
   },
   {
     "id": "monster_detail_f8b0910be458",
@@ -3657,6 +3721,32 @@
         "dragon": "5",
         "stun": "0",
         "down": "100"
+      },
+      {
+        "part": "꼬리",
+        "cut": "36",
+        "impact": "36",
+        "shot": "35",
+        "fire": "0",
+        "water": "20",
+        "thunder": "15",
+        "ice": "10",
+        "dragon": "5",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "꼬리(팽창)",
+        "cut": "80",
+        "impact": "80",
+        "shot": "85",
+        "fire": "0",
+        "water": "30",
+        "thunder": "30",
+        "ice": "15",
+        "dragon": "5",
+        "stun": "-",
+        "down": "-"
       }
     ],
     "statuses": [
@@ -3723,7 +3813,13 @@
       "maxSilver": "1455.67",
       "maxGold": "1556.93"
     },
-    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm"
+    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+    "hitzoneSources": [
+      "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+      "https://mh4info.com/m/d/21"
+    ],
+    "hitzoneStateNote": "추가 행은 MH4G 공략 자료와 MH4U 수치 후보를 대조함. 기절·다운 미확인(-). 기존 복합값은 보존. 한국판 원본 미검증.",
+    "hitzoneAuditStatus": "부분 검증"
   },
   {
     "id": "monster_detail_3c60c91411b5",
@@ -3793,6 +3889,32 @@
         "dragon": "0",
         "stun": "0",
         "down": "100"
+      },
+      {
+        "part": "꼬리",
+        "cut": "30",
+        "impact": "30",
+        "shot": "30",
+        "fire": "0",
+        "water": "5",
+        "thunder": "15",
+        "ice": "20",
+        "dragon": "0",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "꼬리(팽창)",
+        "cut": "73",
+        "impact": "73",
+        "shot": "78",
+        "fire": "0",
+        "water": "20",
+        "thunder": "25",
+        "ice": "35",
+        "dragon": "10",
+        "stun": "-",
+        "down": "-"
       }
     ],
     "statuses": [
@@ -3859,7 +3981,13 @@
       "maxSilver": "1480.98",
       "maxGold": "1556.93"
     },
-    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm"
+    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+    "hitzoneSources": [
+      "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+      "https://mh4info.com/m/d/99"
+    ],
+    "hitzoneStateNote": "추가 행은 MH4G 공략 자료와 MH4U 수치 후보를 대조함. 기절·다운 미확인(-). 기존 복합값은 보존. 한국판 원본 미검증.",
+    "hitzoneAuditStatus": "부분 검증"
   },
   {
     "id": "monster_detail_29a248ddb29e",
@@ -5535,6 +5663,32 @@
         "dragon": "15",
         "stun": "0",
         "down": "100"
+      },
+      {
+        "part": "배",
+        "cut": "21",
+        "impact": "25",
+        "shot": "30",
+        "fire": "10",
+        "water": "20",
+        "thunder": "10",
+        "ice": "10",
+        "dragon": "18",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "배(파괴 후)",
+        "cut": "50",
+        "impact": "50",
+        "shot": "55",
+        "fire": "25",
+        "water": "35",
+        "thunder": "10",
+        "ice": "10",
+        "dragon": "33",
+        "stun": "-",
+        "down": "-"
       }
     ],
     "statuses": [
@@ -5601,7 +5755,13 @@
       "maxSilver": "1640.47",
       "maxGold": "1754.59"
     },
-    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm"
+    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+    "hitzoneSources": [
+      "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+      "https://mh4info.com/m/d/11"
+    ],
+    "hitzoneStateNote": "추가 행은 MH4G 공략 자료와 MH4U 수치 후보를 대조함. 기절·다운 미확인(-). 기존 복합값은 보존. 한국판 원본 미검증.",
+    "hitzoneAuditStatus": "부분 검증"
   },
   {
     "id": "monster_detail_e5d10185951f",
@@ -5697,6 +5857,32 @@
         "dragon": "5",
         "stun": "0",
         "down": "100"
+      },
+      {
+        "part": "배",
+        "cut": "21",
+        "impact": "25",
+        "shot": "30",
+        "fire": "10",
+        "water": "18",
+        "thunder": "10",
+        "ice": "20",
+        "dragon": "5",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "배(파괴 후)",
+        "cut": "50",
+        "impact": "50",
+        "shot": "55",
+        "fire": "20",
+        "water": "25",
+        "thunder": "10",
+        "ice": "35",
+        "dragon": "10",
+        "stun": "-",
+        "down": "-"
       }
     ],
     "statuses": [
@@ -5763,7 +5949,13 @@
       "maxSilver": "1669",
       "maxGold": "1754.59"
     },
-    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm"
+    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+    "hitzoneSources": [
+      "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+      "https://mh4info.com/m/d/70"
+    ],
+    "hitzoneStateNote": "추가 행은 MH4G 공략 자료와 MH4U 수치 후보를 대조함. 기절·다운 미확인(-). 기존 복합값은 보존. 한국판 원본 미검증.",
+    "hitzoneAuditStatus": "부분 검증"
   },
   {
     "id": "monster_detail_fa70bc20a669",
@@ -5846,6 +6038,32 @@
         "dragon": "20",
         "stun": "0",
         "down": "100"
+      },
+      {
+        "part": "배",
+        "cut": "26",
+        "impact": "30",
+        "shot": "30",
+        "fire": "0",
+        "water": "35",
+        "thunder": "5",
+        "ice": "15",
+        "dragon": "30",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "배(파괴 후)",
+        "cut": "70",
+        "impact": "70",
+        "shot": "60",
+        "fire": "15",
+        "water": "45",
+        "thunder": "5",
+        "ice": "15",
+        "dragon": "40",
+        "stun": "-",
+        "down": "-"
       }
     ],
     "statuses": [
@@ -5912,7 +6130,13 @@
       "maxSilver": "2413.5",
       "maxGold": "2581.4"
     },
-    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm"
+    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+    "hitzoneSources": [
+      "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+      "https://mh4info.com/m/d/12"
+    ],
+    "hitzoneStateNote": "추가 행은 MH4G 공략 자료와 MH4U 수치 후보를 대조함. 기절·다운 미확인(-). 기존 복합값은 보존. 한국판 원본 미검증.",
+    "hitzoneAuditStatus": "부분 검증"
   },
   {
     "id": "monster_detail_eb863199a36f",
@@ -5982,6 +6206,58 @@
         "dragon": "0",
         "stun": "0",
         "down": "100"
+      },
+      {
+        "part": "등",
+        "cut": "24",
+        "impact": "30",
+        "shot": "25",
+        "fire": "0",
+        "water": "25",
+        "thunder": "5",
+        "ice": "0",
+        "dragon": "0",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "등(파괴 후)",
+        "cut": "45",
+        "impact": "45",
+        "shot": "40",
+        "fire": "5",
+        "water": "35",
+        "thunder": "5",
+        "ice": "0",
+        "dragon": "20",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "배",
+        "cut": "25",
+        "impact": "30",
+        "shot": "30",
+        "fire": "0",
+        "water": "35",
+        "thunder": "5",
+        "ice": "0",
+        "dragon": "0",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "배(파괴 후)",
+        "cut": "65",
+        "impact": "65",
+        "shot": "55",
+        "fire": "15",
+        "water": "45",
+        "thunder": "5",
+        "ice": "0",
+        "dragon": "30",
+        "stun": "-",
+        "down": "-"
       }
     ],
     "statuses": [
@@ -6048,7 +6324,13 @@
       "maxSilver": "2455.47",
       "maxGold": "2581.4"
     },
-    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm"
+    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+    "hitzoneSources": [
+      "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+      "https://mh4info.com/m/d/56"
+    ],
+    "hitzoneStateNote": "추가 행은 MH4G 공략 자료와 MH4U 수치 후보를 대조함. 기절·다운 미확인(-). 기존 복합값은 보존. 한국판 원본 미검증.",
+    "hitzoneAuditStatus": "부분 검증"
   },
   {
     "id": "monster_detail_0a437979cefc",
@@ -8587,6 +8869,58 @@
         "dragon": "30",
         "stun": "0",
         "down": "100"
+      },
+      {
+        "part": "배",
+        "cut": "35",
+        "impact": "40",
+        "shot": "30",
+        "fire": "0",
+        "water": "5",
+        "thunder": "15",
+        "ice": "0",
+        "dragon": "15",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "배(배 파괴 후)",
+        "cut": "45",
+        "impact": "50",
+        "shot": "30",
+        "fire": "10",
+        "water": "25",
+        "thunder": "30",
+        "ice": "10",
+        "dragon": "20",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "등",
+        "cut": "20",
+        "impact": "25",
+        "shot": "30",
+        "fire": "0",
+        "water": "5",
+        "thunder": "15",
+        "ice": "0",
+        "dragon": "20",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "등(배 파괴 후)",
+        "cut": "40",
+        "impact": "35",
+        "shot": "40",
+        "fire": "0",
+        "water": "15",
+        "thunder": "15",
+        "ice": "5",
+        "dragon": "25",
+        "stun": "-",
+        "down": "-"
       }
     ],
     "statuses": [
@@ -8650,7 +8984,13 @@
     "meta": {
       "baseHp": "6000"
     },
-    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm"
+    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+    "hitzoneSources": [
+      "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+      "https://mh4info.com/m/d/63"
+    ],
+    "hitzoneStateNote": "추가 행은 MH4G 공략 자료와 MH4U 수치 후보를 대조함. 기절·다운 미확인(-). 기존 복합값은 보존. 한국판 원본 미검증.",
+    "hitzoneAuditStatus": "부분 검증"
   },
   {
     "id": "monster_detail_26ee0bc57b51",
