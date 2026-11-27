@@ -2878,6 +2878,32 @@
         "dragon": "0",
         "stun": "0",
         "down": "100"
+      },
+      {
+        "part": "발톱(일반)",
+        "cut": "24",
+        "impact": "30",
+        "shot": "20",
+        "fire": "0",
+        "water": "20",
+        "thunder": "10",
+        "ice": "10",
+        "dragon": "0",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "발톱(파괴 후)",
+        "cut": "30",
+        "impact": "30",
+        "shot": "25",
+        "fire": "0",
+        "water": "0",
+        "thunder": "10",
+        "ice": "5",
+        "dragon": "0",
+        "stun": "-",
+        "down": "-"
       }
     ],
     "statuses": [
@@ -2944,7 +2970,9 @@
       "maxSilver": "965.84",
       "maxGold": "1010.15"
     },
-    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm"
+    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+    "hitzoneAuditStatus": "부분 검증",
+    "hitzoneStateNote": "H-U0100: 외부 MH4G 자료 및 기존 비교 벡터에 근거한 부위 행 추가. 기존 복합값 유지. 상태별 명칭/충돌 및 한국판 원본은 미검증. 신규 기절·다운 미확인(-)."
   },
   {
     "id": "monster_detail_e0026a2106a0",
@@ -10847,6 +10875,97 @@
         "dragon": "15",
         "stun": "0",
         "down": "100"
+      },
+      {
+        "part": "머리(일반)",
+        "cut": "67",
+        "impact": "67",
+        "shot": "50",
+        "fire": "10",
+        "water": "10",
+        "thunder": "20",
+        "ice": "20",
+        "dragon": "30",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "흉부(일반)",
+        "cut": "17",
+        "impact": "17",
+        "shot": "20",
+        "fire": "0",
+        "water": "0",
+        "thunder": "5",
+        "ice": "5",
+        "dragon": "5",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "앞다리(일반)",
+        "cut": "17",
+        "impact": "17",
+        "shot": "20",
+        "fire": "0",
+        "water": "0",
+        "thunder": "5",
+        "ice": "5",
+        "dragon": "10",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "꼬리(일반)",
+        "cut": "63",
+        "impact": "63",
+        "shot": "15",
+        "fire": "5",
+        "water": "10",
+        "thunder": "20",
+        "ice": "20",
+        "dragon": "30",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "하반신 상부(일반)",
+        "cut": "33",
+        "impact": "33",
+        "shot": "15",
+        "fire": "5",
+        "water": "5",
+        "thunder": "5",
+        "ice": "5",
+        "dragon": "10",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "꼬리 끝(일반)",
+        "cut": "75",
+        "impact": "75",
+        "shot": "65",
+        "fire": "5",
+        "water": "10",
+        "thunder": "20",
+        "ice": "20",
+        "dragon": "30",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "뒷다리(일반)",
+        "cut": "80",
+        "impact": "80",
+        "shot": "65",
+        "fire": "5",
+        "water": "30",
+        "thunder": "40",
+        "ice": "40",
+        "dragon": "45",
+        "stun": "-",
+        "down": "-"
       }
     ],
     "statuses": [
@@ -10910,7 +11029,9 @@
     "meta": {
       "baseHp": "17600"
     },
-    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm"
+    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+    "hitzoneAuditStatus": "부분 검증",
+    "hitzoneStateNote": "H-U0100: 외부 MH4G 자료 및 기존 비교 벡터에 근거한 부위 행 추가. 기존 복합값 유지. 상태별 명칭/충돌 및 한국판 원본은 미검증. 신규 기절·다운 미확인(-)."
   },
   {
     "id": "monster_detail_fd07105d4890",
@@ -10980,6 +11101,84 @@
         "dragon": "15",
         "stun": "0",
         "down": "100"
+      },
+      {
+        "part": "머리(일반)",
+        "cut": "10",
+        "impact": "17",
+        "shot": "10",
+        "fire": "10",
+        "water": "10",
+        "thunder": "20",
+        "ice": "20",
+        "dragon": "30",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "등칼날·가시·발톱(일반)",
+        "cut": "10",
+        "impact": "17",
+        "shot": "10",
+        "fire": "10",
+        "water": "10",
+        "thunder": "15",
+        "ice": "15",
+        "dragon": "30",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "흉부(일반)",
+        "cut": "10",
+        "impact": "17",
+        "shot": "10",
+        "fire": "0",
+        "water": "0",
+        "thunder": "5",
+        "ice": "5",
+        "dragon": "5",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "앞다리(일반)",
+        "cut": "10",
+        "impact": "17",
+        "shot": "10",
+        "fire": "0",
+        "water": "0",
+        "thunder": "5",
+        "ice": "5",
+        "dragon": "10",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "꼬리(일반)",
+        "cut": "63",
+        "impact": "63",
+        "shot": "15",
+        "fire": "5",
+        "water": "10",
+        "thunder": "20",
+        "ice": "20",
+        "dragon": "25",
+        "stun": "-",
+        "down": "-"
+      },
+      {
+        "part": "뒷다리(일반)",
+        "cut": "80",
+        "impact": "80",
+        "shot": "65",
+        "fire": "5",
+        "water": "30",
+        "thunder": "35",
+        "ice": "35",
+        "dragon": "40",
+        "stun": "-",
+        "down": "-"
       }
     ],
     "statuses": [
@@ -11043,7 +11242,9 @@
     "meta": {
       "baseHp": "17600"
     },
-    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm"
+    "source": "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm",
+    "hitzoneAuditStatus": "부분 검증",
+    "hitzoneStateNote": "H-U0100: 외부 MH4G 자료 및 기존 비교 벡터에 근거한 부위 행 추가. 기존 복합값 유지. 상태별 명칭/충돌 및 한국판 원본은 미검증. 신규 기절·다운 미확인(-)."
   },
   {
     "id": "monster_detail_f6da870b0ad3",
@@ -11220,7 +11421,7 @@
       "https://mh4info.com/m/d/102",
       "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json"
     ],
-    "hitzoneStateNote": "추가 복합 값은 중유 고체 / 액체 상태 순서. 파괴 전후가 아닌 중유 상태 변화. 신규 부위 기절·다운은 미확인. 꼬리끝은 MH4U 명칭 교차 확인.",
+    "hitzoneStateNote": "추가 복합 값은 중유 고체 / 액체 상태 순서. 파괴 전후가 아닌 중유 상태 변화. 신규 부위 기절·다운은 미확인. 꼬리끝은 MH4U 명칭 교차 확인. H-U0100: 중유 고체·액체의 일부 속성값은 자료 간 불일치, 추가 상태는 원본 미확인.",
     "hitzoneAuditStatus": "partial_verified"
   },
   {

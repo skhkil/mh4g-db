@@ -783,6 +783,26 @@ def parse_monster_summary(pages):
     return out
 
 
+def is_hitzone_numeric_cell(value):
+    # Recognize compound values without inventing state labels or changing raw cells.
+    s = (value or "").strip()
+    token = r"(?:[0-9]+|\?)"
+    return bool(re.search(r"[0-9]", s) and (
+        re.fullmatch(rf"{token}(?:(?:\s*[/／]\s*|\s+){token})*", s)
+        or re.fullmatch(rf"{token}\s*\(\s*{token}\s*\)", s)
+        or re.fullmatch(rf"{token}\s*（\s*{token}\s*）", s)
+    ))
+
+
+def is_hitzone_data_row(vals):
+    if sum(1 for x in vals if re.fullmatch(r"-?\d+", x or "")) >= 5:
+        return True
+    core = vals[:8]
+    return (len(core) == 8
+            and sum(is_hitzone_numeric_cell(x) for x in core) >= 5
+            and all(is_hitzone_numeric_cell(x) or (x or "").strip() in {"", "-", "－", "?", "？"} for x in core))
+
+
 def parse_monster_details(pages):
     rows = page_rows(pages, "/monster/meat_d.htm")
     out, cur = [], None
@@ -798,8 +818,7 @@ def parse_monster_details(pages):
             cur["meta"][meta_keys[r[1]]] = r[2]
         if r[3] and r[3] not in {"-", "－", "부위"}:
             vals = r[4:14]
-            numeric = sum(1 for x in vals if re.fullmatch(r"-?\d+", x or ""))
-            if numeric >= 5:
+            if is_hitzone_data_row(vals):
                 cur["parts"].append({
                     "part": r[3], "cut": r[4], "impact": r[5], "shot": r[6],
                     "fire": r[7], "water": r[8], "thunder": r[9], "ice": r[10], "dragon": r[11],
@@ -811,6 +830,30 @@ def parse_monster_details(pages):
                 "increase": r[17], "max": r[18],
             })
     return out
+
+
+def protect_reviewed_monster_hitzones(current, rebuilt):
+    # Abort publication before overwriting manually reviewed parts or losing monsters.
+    by_id = {m["id"]: m for m in rebuilt}
+    if len(by_id) != len(rebuilt):
+        raise ValueError("monster_details: duplicate monster ID")
+    errors = []
+    preserved = []
+    for old in current:
+        new = by_id.get(old["id"])
+        if new is None:
+            errors.append(old["name"] + ": missing monster")
+            continue
+        audit_keys = [k for k in old if k.startswith("hitzone")]
+        if audit_keys and old.get("parts") != new.get("parts"):
+            errors.append(old["name"] + ": reviewed parts differ")
+        elif audit_keys:
+            preserved.append((old, new, audit_keys))
+    if errors:
+        raise ValueError("monster_details: manual hitzone review required: " + "; ".join(errors))
+    for old, new, keys in preserved:
+        for key in keys:
+            new[key] = old[key]
 
 
 def parse_monster_rewards(pages):
@@ -1116,6 +1159,18 @@ def main():
     meals = parse_meals(pages)
     monster_summary = parse_monster_summary(pages)
     monster_details = parse_monster_details(pages)
+    if args.publish and (PROJECT_DATA / "monster_details.json").exists():
+        current_details = json.loads((PROJECT_DATA / "monster_details.json").read_text(encoding="utf-8"))
+        try:
+            protect_reviewed_monster_hitzones(current_details, monster_details)
+        except ValueError as exc:
+            raise SystemExit(str(exc)) from exc
+        # Highlights are derived from curated detail rows, not source summary rows.
+        # Require manual audited merging rather than silently erasing highlights.
+        if (PROJECT_DATA / "monster_summary.json").exists():
+            current_summary = json.loads((PROJECT_DATA / "monster_summary.json").read_text(encoding="utf-8"))
+            if any("hitzoneHighlights" in m for m in current_summary):
+                raise SystemExit("monster_summary: curated hitzone highlights require manual audited publishing")
     dragon_sell = parse_dragon_sell(pages)
     dragon_increase = parse_dragon_increase(pages)
     compositions = parse_compositions(pages)

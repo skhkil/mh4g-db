@@ -1,0 +1,1138 @@
+{
+  "id": "H-U0100",
+  "date": "2026-11-27",
+  "baseCommit": "6ef8dd293750c5d2952e1a9e08826f7dc3e90a31",
+  "status": "partial external cross-check; original binary pending",
+  "monsters": 76,
+  "rowsBefore": 523,
+  "rowsAfter": 538,
+  "previousCandidates": 87,
+  "matchedBefore": 21,
+  "remainingBefore": 66,
+  "remainingAfterExactVectors": 55,
+  "remainingMonsters": 17,
+  "interpretation": "comparison vectors only; not verified errors or unique parts",
+  "changes": [
+    {
+      "name": "다라·아마듈라",
+      "before": 4,
+      "after": 11,
+      "added": [
+        {
+          "part": "머리(일반)",
+          "cut": "67",
+          "impact": "67",
+          "shot": "50",
+          "fire": "10",
+          "water": "10",
+          "thunder": "20",
+          "ice": "20",
+          "dragon": "30",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "흉부(일반)",
+          "cut": "17",
+          "impact": "17",
+          "shot": "20",
+          "fire": "0",
+          "water": "0",
+          "thunder": "5",
+          "ice": "5",
+          "dragon": "5",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "앞다리(일반)",
+          "cut": "17",
+          "impact": "17",
+          "shot": "20",
+          "fire": "0",
+          "water": "0",
+          "thunder": "5",
+          "ice": "5",
+          "dragon": "10",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "꼬리(일반)",
+          "cut": "63",
+          "impact": "63",
+          "shot": "15",
+          "fire": "5",
+          "water": "10",
+          "thunder": "20",
+          "ice": "20",
+          "dragon": "30",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "하반신 상부(일반)",
+          "cut": "33",
+          "impact": "33",
+          "shot": "15",
+          "fire": "5",
+          "water": "5",
+          "thunder": "5",
+          "ice": "5",
+          "dragon": "10",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "꼬리 끝(일반)",
+          "cut": "75",
+          "impact": "75",
+          "shot": "65",
+          "fire": "5",
+          "water": "10",
+          "thunder": "20",
+          "ice": "20",
+          "dragon": "30",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "뒷다리(일반)",
+          "cut": "80",
+          "impact": "80",
+          "shot": "65",
+          "fire": "5",
+          "water": "30",
+          "thunder": "40",
+          "ice": "40",
+          "dragon": "45",
+          "stun": "-",
+          "down": "-"
+        }
+      ],
+      "sources": [
+        "https://mh4info.com/m/d/68",
+        "https://mhcrown.com/mh4g/others/"
+      ]
+    },
+    {
+      "name": "다라·아마듈라 아종",
+      "before": 5,
+      "after": 11,
+      "added": [
+        {
+          "part": "머리(일반)",
+          "cut": "10",
+          "impact": "17",
+          "shot": "10",
+          "fire": "10",
+          "water": "10",
+          "thunder": "20",
+          "ice": "20",
+          "dragon": "30",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "등칼날·가시·발톱(일반)",
+          "cut": "10",
+          "impact": "17",
+          "shot": "10",
+          "fire": "10",
+          "water": "10",
+          "thunder": "15",
+          "ice": "15",
+          "dragon": "30",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "흉부(일반)",
+          "cut": "10",
+          "impact": "17",
+          "shot": "10",
+          "fire": "0",
+          "water": "0",
+          "thunder": "5",
+          "ice": "5",
+          "dragon": "5",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "앞다리(일반)",
+          "cut": "10",
+          "impact": "17",
+          "shot": "10",
+          "fire": "0",
+          "water": "0",
+          "thunder": "5",
+          "ice": "5",
+          "dragon": "10",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "꼬리(일반)",
+          "cut": "63",
+          "impact": "63",
+          "shot": "15",
+          "fire": "5",
+          "water": "10",
+          "thunder": "20",
+          "ice": "20",
+          "dragon": "25",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "뒷다리(일반)",
+          "cut": "80",
+          "impact": "80",
+          "shot": "65",
+          "fire": "5",
+          "water": "30",
+          "thunder": "35",
+          "ice": "35",
+          "dragon": "40",
+          "stun": "-",
+          "down": "-"
+        }
+      ],
+      "sources": [
+        "https://mh4info.com/m/d/103",
+        "https://mhcrown.com/mh4g/others/"
+      ]
+    },
+    {
+      "name": "케차와차 아종",
+      "before": 6,
+      "after": 8,
+      "added": [
+        {
+          "part": "발톱(일반)",
+          "cut": "24",
+          "impact": "30",
+          "shot": "20",
+          "fire": "0",
+          "water": "20",
+          "thunder": "10",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "발톱(파괴 후)",
+          "cut": "30",
+          "impact": "30",
+          "shot": "25",
+          "fire": "0",
+          "water": "0",
+          "thunder": "10",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "-",
+          "down": "-"
+        }
+      ],
+      "sources": [
+        "https://mh4info.com/m/d/97",
+        "H-U0099 MH4U reference vectors"
+      ]
+    }
+  ],
+  "residual": [
+    {
+      "monster": "게넬·셀타스 아종",
+      "remaining": [
+        {
+          "referencePart": "Head (Break Part)",
+          "values": {
+            "cut": 80,
+            "impact": 60,
+            "shot": 80,
+            "fire": 30,
+            "water": 0,
+            "ice": 25,
+            "thunder": 15,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Body/Tail (Break Part)",
+          "values": {
+            "cut": 24,
+            "impact": 30,
+            "shot": 30,
+            "fire": 15,
+            "water": 0,
+            "ice": 15,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly/Legs (Break Part)",
+          "values": {
+            "cut": 36,
+            "impact": 30,
+            "shot": 45,
+            "fire": 25,
+            "water": 0,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Claw/Tail Pincer (Break Part)",
+          "values": {
+            "cut": 15,
+            "impact": 20,
+            "shot": 15,
+            "fire": 15,
+            "water": 0,
+            "ice": 20,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ]
+    },
+    {
+      "monster": "네르스큐라 아종",
+      "remaining": [
+        {
+          "referencePart": "Claw Tip",
+          "values": {
+            "cut": 20,
+            "impact": 30,
+            "shot": 20,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Claw Tip (Without Hide)",
+          "values": {
+            "cut": 20,
+            "impact": 30,
+            "shot": 20,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ]
+    },
+    {
+      "monster": "케차와차",
+      "remaining": [
+        {
+          "referencePart": "Head (Break Part)",
+          "values": {
+            "cut": 20,
+            "impact": 35,
+            "shot": 30,
+            "fire": 20,
+            "water": 0,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ]
+    },
+    {
+      "monster": "케차와차 아종",
+      "remaining": [
+        {
+          "referencePart": "Legs (Break Part)",
+          "values": {
+            "cut": 45,
+            "impact": 45,
+            "shot": 30,
+            "fire": 10,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Break Part)",
+          "values": {
+            "cut": 50,
+            "impact": 45,
+            "shot": 45,
+            "fire": 15,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ]
+    },
+    {
+      "monster": "바바콩가",
+      "remaining": [
+        {
+          "referencePart": "Body (Break Part)",
+          "values": {
+            "cut": 5,
+            "impact": 5,
+            "shot": 5,
+            "fire": 10,
+            "water": 0,
+            "ice": 0,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ]
+    },
+    {
+      "monster": "라잔",
+      "remaining": [
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 50,
+            "impact": 40,
+            "shot": 30,
+            "fire": 0,
+            "water": 5,
+            "ice": 15,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ]
+    },
+    {
+      "monster": "격앙 라잔",
+      "remaining": [
+        {
+          "referencePart": "Tail (Enraged)",
+          "values": {
+            "cut": 55,
+            "impact": 45,
+            "shot": 30,
+            "fire": 0,
+            "water": 5,
+            "ice": 15,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ]
+    },
+    {
+      "monster": "자보아자길 아종",
+      "remaining": [
+        {
+          "referencePart": "Head (Enraged)",
+          "values": {
+            "cut": 24,
+            "impact": 24,
+            "shot": 20,
+            "fire": 20,
+            "water": 0,
+            "ice": 0,
+            "thunder": 20,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Body (Enraged)",
+          "values": {
+            "cut": 33,
+            "impact": 33,
+            "shot": 28,
+            "fire": 15,
+            "water": 0,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Fin (Enraged)",
+          "values": {
+            "cut": 42,
+            "impact": 42,
+            "shot": 40,
+            "fire": 20,
+            "water": 0,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Enraged)",
+          "values": {
+            "cut": 20,
+            "impact": 21,
+            "shot": 20,
+            "fire": 20,
+            "water": 0,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Legs (Enraged)",
+          "values": {
+            "cut": 33,
+            "impact": 33,
+            "shot": 30,
+            "fire": 15,
+            "water": 0,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Enraged)",
+          "values": {
+            "cut": 24,
+            "impact": 24,
+            "shot": 25,
+            "fire": 20,
+            "water": 0,
+            "ice": 0,
+            "thunder": 10,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly (Enraged)",
+          "values": {
+            "cut": 75,
+            "impact": 66,
+            "shot": 60,
+            "fire": 30,
+            "water": 0,
+            "ice": 0,
+            "thunder": 30,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        }
+      ]
+    },
+    {
+      "monster": "맹폭 브라키디오스",
+      "remaining": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 65,
+            "impact": 60,
+            "shot": 46,
+            "fire": 0,
+            "water": 15,
+            "ice": 20,
+            "thunder": 10,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        }
+      ]
+    },
+    {
+      "monster": "티가렉스 희소종",
+      "remaining": [
+        {
+          "referencePart": "Claw (Enraged)",
+          "values": {
+            "cut": 66,
+            "impact": 63,
+            "shot": 70,
+            "fire": 0,
+            "water": 25,
+            "ice": 20,
+            "thunder": 5,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        }
+      ]
+    },
+    {
+      "monster": "셀레기오스",
+      "remaining": [
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 30,
+            "impact": 30,
+            "shot": 30,
+            "fire": 0,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        }
+      ]
+    },
+    {
+      "monster": "녹슨크샬다오라",
+      "remaining": [
+        {
+          "referencePart": "Wing (Wind Barriered)",
+          "values": {
+            "cut": 20,
+            "impact": 15,
+            "shot": 20,
+            "fire": 0,
+            "water": 20,
+            "ice": 0,
+            "thunder": 0,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        }
+      ]
+    },
+    {
+      "monster": "다라·아마듈라",
+      "remaining": [
+        {
+          "referencePart": "Back Blade/Thorn",
+          "values": {
+            "cut": 67,
+            "impact": 67,
+            "shot": 45,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Break Part)",
+          "values": {
+            "cut": 90,
+            "impact": 90,
+            "shot": 50,
+            "fire": 10,
+            "water": 10,
+            "ice": 20,
+            "thunder": 20,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Blade/Thorn (Break Part)",
+          "values": {
+            "cut": 90,
+            "impact": 90,
+            "shot": 50,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 40
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Breast (Break Part)",
+          "values": {
+            "cut": 24,
+            "impact": 24,
+            "shot": 20,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Break Part)",
+          "values": {
+            "cut": 58,
+            "impact": 58,
+            "shot": 20,
+            "fire": 5,
+            "water": 5,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 25
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Break Part)",
+          "values": {
+            "cut": 66,
+            "impact": 66,
+            "shot": 10,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Enraged)",
+          "values": {
+            "cut": 55,
+            "impact": 55,
+            "shot": 30,
+            "fire": 0,
+            "water": 0,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Enraged)",
+          "values": {
+            "cut": 55,
+            "impact": 55,
+            "shot": 15,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Enraged)",
+          "values": {
+            "cut": 33,
+            "impact": 33,
+            "shot": 10,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        }
+      ]
+    },
+    {
+      "monster": "다라·아마듈라 아종",
+      "remaining": [
+        {
+          "referencePart": "Head (Break Part)",
+          "values": {
+            "cut": 75,
+            "impact": 75,
+            "shot": 56,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Blade/Thorn (Break Part)",
+          "values": {
+            "cut": 75,
+            "impact": 75,
+            "shot": 56,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 40
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Breast (Break Part)",
+          "values": {
+            "cut": 75,
+            "impact": 75,
+            "shot": 56,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 40
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Break Part)",
+          "values": {
+            "cut": 75,
+            "impact": 75,
+            "shot": 56,
+            "fire": 5,
+            "water": 5,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 25
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Break Part)",
+          "values": {
+            "cut": 66,
+            "impact": 66,
+            "shot": 10,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Enraged)",
+          "values": {
+            "cut": 20,
+            "impact": 30,
+            "shot": 30,
+            "fire": 0,
+            "water": 0,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Breast (Enraged)",
+          "values": {
+            "cut": 20,
+            "impact": 30,
+            "shot": 30,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Enraged)",
+          "values": {
+            "cut": 20,
+            "impact": 30,
+            "shot": 30,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Enraged)",
+          "values": {
+            "cut": 33,
+            "impact": 33,
+            "shot": 10,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        }
+      ]
+    },
+    {
+      "monster": "고그마지오스",
+      "remaining": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 23,
+            "impact": 27,
+            "shot": 30,
+            "fire": 20,
+            "water": 0,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 60
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Wing",
+          "values": {
+            "cut": 22,
+            "impact": 23,
+            "shot": 25,
+            "fire": 25,
+            "water": 0,
+            "ice": 10,
+            "thunder": 0,
+            "dragon": 40
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Tail Tip",
+          "values": {
+            "cut": 22,
+            "impact": 25,
+            "shot": 25,
+            "fire": 20,
+            "water": 0,
+            "ice": 0,
+            "thunder": 5,
+            "dragon": 10
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Breast",
+          "values": {
+            "cut": 23,
+            "impact": 25,
+            "shot": 30,
+            "fire": 15,
+            "water": 0,
+            "ice": 5,
+            "thunder": 0,
+            "dragon": 10
+          },
+          "alsoInPalico": false
+        }
+      ]
+    },
+    {
+      "monster": "혼돈에 신음하는 고어·마가라",
+      "remaining": [
+        {
+          "referencePart": "Winglegs (Virused)",
+          "values": {
+            "cut": 35,
+            "impact": 35,
+            "shot": 35,
+            "fire": 25,
+            "water": 0,
+            "ice": 5,
+            "thunder": 15,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Virused)",
+          "values": {
+            "cut": 45,
+            "impact": 45,
+            "shot": 40,
+            "fire": 10,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Legs (Virused)",
+          "values": {
+            "cut": 42,
+            "impact": 42,
+            "shot": 50,
+            "fire": 10,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        }
+      ]
+    },
+    {
+      "monster": "밀라보레아스 (흑룡)",
+      "remaining": [
+        {
+          "referencePart": "Face",
+          "values": {
+            "cut": 80,
+            "impact": 75,
+            "shot": 45,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 80
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Neck",
+          "values": {
+            "cut": 30,
+            "impact": 25,
+            "shot": 25,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 30
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Chest",
+          "values": {
+            "cut": 30,
+            "impact": 15,
+            "shot": 20,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 10
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 50,
+            "impact": 55,
+            "shot": 30,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 50
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Back/Tail",
+          "values": {
+            "cut": 10,
+            "impact": 20,
+            "shot": 20,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 10
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Back Legs",
+          "values": {
+            "cut": 20,
+            "impact": 20,
+            "shot": 20,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Wing",
+          "values": {
+            "cut": 30,
+            "impact": 25,
+            "shot": 20,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 10
+          },
+          "alsoInPalico": false
+        }
+      ]
+    }
+  ],
+  "conflicts": [
+    "밀라보레아스 흑룡/홍룡/홍염룡/선조룡: Japanese community tables at https://w.atwiki.jp/3dsmh4g/pages/333.html, /335.html, /479.html, /552.html differ; preserve existing values.",
+    "다라 원종/아종: state labels and some values differ; only regular state additions; legacy compound values remain.",
+    "고그마지오스: solid/liquid elemental disagreements; preserve existing values.",
+    "자보아자길 아종, 게넬·셀타스 아종: possible reference variant contamination.",
+    "라잔/격앙 라잔: conflicting tail ice values.",
+    "셀레기오스: tail dragon 0 vs 5, preserve pending original.",
+    "기절·다운: no inferred values."
+  ],
+  "original": {
+    "status": "KR/JP ExeFS checked; enemy ARC contents unavailable",
+    "candidatePaths": [
+      "romfs/data/em024.arc",
+      "romfs/data/em083.arc",
+      "romfs/data/em110.arc",
+      "romfs/data/em111.arc",
+      "romfs/data/em089.arc",
+      "romfs/data/em077.arc",
+      "romfs/data/em078.arc",
+      "romfs/data/em079.arc",
+      "romfs/data/em117.arc"
+    ],
+    "resourceNames": [
+      "rEnemyDtTune",
+      "rEnemyDtBase",
+      "rEnemyTuneData"
+    ],
+    "jpListEnemyArcCount": 123,
+    "id117": "tentative"
+  },
+  "parser": {
+    "syntheticTests": 12,
+    "actualRawHtml": "unavailable",
+    "publish": "fail closed on changed reviewed rows or curated summary highlights; manual audited publishing required"
+  },
+  "browser": "not verified"
+}

@@ -1022,6 +1022,7 @@
     "bestPart": "머리",
     "topElementParts": [
       "머리",
+      "발톱(일반)",
       "몸통",
       "꼬리"
     ],
@@ -1032,6 +1033,11 @@
           "water"
         ],
         "value": 30
+      },
+      {
+        "part": "머리2",
+        "elements": [],
+        "value": 0
       },
       {
         "part": "몸통",
@@ -1060,6 +1066,20 @@
           "water"
         ],
         "value": 15
+      },
+      {
+        "part": "발톱(일반)",
+        "elements": [
+          "water"
+        ],
+        "value": 20
+      },
+      {
+        "part": "발톱(파괴 후)",
+        "elements": [
+          "thunder"
+        ],
+        "value": 10
       }
     ]
   },
@@ -4106,11 +4126,14 @@
   },
   {
     "monster": "다라·아마듈라",
-    "bestPart": "등칼날 흑가시 발톱",
+    "bestPart": "뒷다리(일반)",
     "topElementParts": [
+      "뒷다리(일반)",
       "등칼날 흑가시 발톱",
       "머리약점",
-      "하반신하부"
+      "머리(일반)",
+      "꼬리(일반)",
+      "꼬리 끝(일반)"
     ],
     "parts": [
       {
@@ -4142,16 +4165,68 @@
           "dragon"
         ],
         "value": 15
+      },
+      {
+        "part": "머리(일반)",
+        "elements": [
+          "dragon"
+        ],
+        "value": 30
+      },
+      {
+        "part": "흉부(일반)",
+        "elements": [
+          "dragon",
+          "thunder",
+          "ice"
+        ],
+        "value": 5
+      },
+      {
+        "part": "앞다리(일반)",
+        "elements": [
+          "dragon"
+        ],
+        "value": 10
+      },
+      {
+        "part": "꼬리(일반)",
+        "elements": [
+          "dragon"
+        ],
+        "value": 30
+      },
+      {
+        "part": "하반신 상부(일반)",
+        "elements": [
+          "dragon"
+        ],
+        "value": 10
+      },
+      {
+        "part": "꼬리 끝(일반)",
+        "elements": [
+          "dragon"
+        ],
+        "value": 30
+      },
+      {
+        "part": "뒷다리(일반)",
+        "elements": [
+          "dragon"
+        ],
+        "value": 45
       }
     ]
   },
   {
     "monster": "다라·아마듈라 아종",
-    "bestPart": "머리약점",
+    "bestPart": "뒷다리(일반)",
     "topElementParts": [
+      "뒷다리(일반)",
       "머리약점",
-      "하반신상부",
-      "하반신하부"
+      "머리(일반)",
+      "등칼날·가시·발톱(일반)"
     ],
     "parts": [
       {
@@ -4192,6 +4267,50 @@
           "dragon"
         ],
         "value": 15
+      },
+      {
+        "part": "머리(일반)",
+        "elements": [
+          "dragon"
+        ],
+        "value": 30
+      },
+      {
+        "part": "등칼날·가시·발톱(일반)",
+        "elements": [
+          "dragon"
+        ],
+        "value": 30
+      },
+      {
+        "part": "흉부(일반)",
+        "elements": [
+          "dragon",
+          "thunder",
+          "ice"
+        ],
+        "value": 5
+      },
+      {
+        "part": "앞다리(일반)",
+        "elements": [
+          "dragon"
+        ],
+        "value": 10
+      },
+      {
+        "part": "꼬리(일반)",
+        "elements": [
+          "dragon"
+        ],
+        "value": 25
+      },
+      {
+        "part": "뒷다리(일반)",
+        "elements": [
+          "dragon"
+        ],
+        "value": 40
       }
     ]
   },
