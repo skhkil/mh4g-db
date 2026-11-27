@@ -1,0 +1,6777 @@
+{
+  "version": "0.7.27-hitzone-audit-hu0099-20261127",
+  "date": "2026-11-27",
+  "status": "partial_verified_patch_full_roster_numeric_screen",
+  "baseCommit": "ae6fafa1fed8736b5abeed46ede385798206b9be",
+  "legacyDetailSha": "368f48ca86626325b5fcc5de459dd5f1196ac6c1",
+  "scope": "76 existing MH4G monster records, cut/impact/shot and five elements; KO/down separately unverified for added rows unless corroborated. Numeric vector screening does not prove part/state identity. MH4U reference sources may share upstream data and are not independent MH4G proof. No Apex/극한 damage-mechanic expansion or new monster records.",
+  "sources": [
+    "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json",
+    "https://github.com/mrmin123/the-calculating-palico/blob/master/json/monster_data.json",
+    "https://flashkiller.cafe24.com/mh4g/monster/meat_d.htm (access failed; original rows retained except specifically corrected)"
+  ],
+  "parserRisk": "tools/build_database.py parse_monster_details numeric >= 5 counts only plain integers; compound cells may cause row omissions. Reproduction on original unavailable; parser not changed.",
+  "stats": {
+    "monsters": 76,
+    "legacyRows": 469,
+    "updatedRows": 501,
+    "patchedMonsters": 14,
+    "highlightMonsters": 14,
+    "numericReferenceCoverage": 73,
+    "legacyNumericCompatibleRows": 431,
+    "legacyCandidateVectors": 136,
+    "remainingCandidateVectors": 87,
+    "monstersWithRemainingCandidates": 25,
+    "referenceMissing": [
+      "밀라보레아스 (홍룡)",
+      "밀라보레아스 (홍염룡)",
+      "밀라보레아스 (선조룡)"
+    ]
+  },
+  "changes": [
+    {
+      "name": "리오레이아 희소종",
+      "before": [
+        {
+          "part": "목",
+          "cut": "15",
+          "impact": "15",
+          "shot": "15",
+          "fire": "0",
+          "water": "20",
+          "thunder": "30",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "배",
+          "cut": "25",
+          "impact": "30",
+          "shot": "30",
+          "fire": "5",
+          "water": "10",
+          "thunder": "15",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등",
+          "cut": "55",
+          "impact": "50",
+          "shot": "30",
+          "fire": "5",
+          "water": "15",
+          "thunder": "20",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "날개",
+          "cut": "44",
+          "impact": "44",
+          "shot": "25",
+          "fire": "0",
+          "water": "15",
+          "thunder": "25",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "다리",
+          "cut": "35",
+          "impact": "35",
+          "shot": "45",
+          "fire": "0",
+          "water": "10",
+          "thunder": "10",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "20",
+          "impact": "20",
+          "shot": "15",
+          "fire": "0",
+          "water": "5",
+          "thunder": "10",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리끝",
+          "cut": "45",
+          "impact": "45",
+          "shot": "30",
+          "fire": "0",
+          "water": "10",
+          "thunder": "10",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "after": [
+        {
+          "part": "머리",
+          "cut": "19",
+          "impact": "19",
+          "shot": "15",
+          "fire": "0",
+          "water": "20",
+          "thunder": "30",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "100",
+          "down": "-"
+        },
+        {
+          "part": "머리(파괴 후)",
+          "cut": "55",
+          "impact": "50",
+          "shot": "40",
+          "fire": "0",
+          "water": "10",
+          "thunder": "15",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "100",
+          "down": "-"
+        },
+        {
+          "part": "목",
+          "cut": "15",
+          "impact": "15",
+          "shot": "15",
+          "fire": "0",
+          "water": "20",
+          "thunder": "30",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "배",
+          "cut": "25",
+          "impact": "30",
+          "shot": "30",
+          "fire": "5",
+          "water": "10",
+          "thunder": "15",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등",
+          "cut": "55",
+          "impact": "50",
+          "shot": "30",
+          "fire": "5",
+          "water": "15",
+          "thunder": "20",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "날개",
+          "cut": "44",
+          "impact": "44",
+          "shot": "25",
+          "fire": "0",
+          "water": "15",
+          "thunder": "25",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "다리",
+          "cut": "35",
+          "impact": "35",
+          "shot": "45",
+          "fire": "0",
+          "water": "10",
+          "thunder": "10",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "20",
+          "impact": "20",
+          "shot": "15",
+          "fire": "0",
+          "water": "5",
+          "thunder": "10",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리끝",
+          "cut": "45",
+          "impact": "45",
+          "shot": "30",
+          "fire": "0",
+          "water": "10",
+          "thunder": "10",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "sources": [
+        "https://mh4info.com/m/d/62",
+        "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json",
+        "https://github.com/mrmin123/the-calculating-palico/blob/master/json/monster_data.json"
+      ],
+      "note": "머리 파괴 전과 후를 별도 표기. 추가 행의 다운 값은 원본 미확인(-).",
+      "unresolved": []
+    },
+    {
+      "name": "리오레우스 희소종",
+      "before": [
+        {
+          "part": "목",
+          "cut": "15",
+          "impact": "15",
+          "shot": "15",
+          "fire": "0",
+          "water": "35",
+          "thunder": "30",
+          "ice": "20",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "배",
+          "cut": "25",
+          "impact": "30",
+          "shot": "30",
+          "fire": "5",
+          "water": "15",
+          "thunder": "10",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등",
+          "cut": "55",
+          "impact": "50",
+          "shot": "30",
+          "fire": "5",
+          "water": "20",
+          "thunder": "15",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "날개",
+          "cut": "44",
+          "impact": "44",
+          "shot": "25",
+          "fire": "0",
+          "water": "25",
+          "thunder": "15",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "다리",
+          "cut": "35",
+          "impact": "35",
+          "shot": "45",
+          "fire": "0",
+          "water": "10",
+          "thunder": "10",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "20",
+          "impact": "20",
+          "shot": "15",
+          "fire": "0",
+          "water": "10",
+          "thunder": "5",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리끝",
+          "cut": "35",
+          "impact": "35",
+          "shot": "24",
+          "fire": "0",
+          "water": "10",
+          "thunder": "10",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "after": [
+        {
+          "part": "머리",
+          "cut": "18",
+          "impact": "18",
+          "shot": "15",
+          "fire": "0",
+          "water": "35",
+          "thunder": "30",
+          "ice": "20",
+          "dragon": "0",
+          "stun": "100",
+          "down": "-"
+        },
+        {
+          "part": "머리(파괴 후)",
+          "cut": "45",
+          "impact": "45",
+          "shot": "30",
+          "fire": "0",
+          "water": "15",
+          "thunder": "10",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "100",
+          "down": "-"
+        },
+        {
+          "part": "목",
+          "cut": "15",
+          "impact": "15",
+          "shot": "15",
+          "fire": "0",
+          "water": "35",
+          "thunder": "30",
+          "ice": "20",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "배",
+          "cut": "25",
+          "impact": "30",
+          "shot": "30",
+          "fire": "5",
+          "water": "15",
+          "thunder": "10",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등",
+          "cut": "55",
+          "impact": "50",
+          "shot": "30",
+          "fire": "5",
+          "water": "20",
+          "thunder": "15",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "날개",
+          "cut": "44",
+          "impact": "44",
+          "shot": "25",
+          "fire": "0",
+          "water": "25",
+          "thunder": "15",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "다리",
+          "cut": "35",
+          "impact": "35",
+          "shot": "45",
+          "fire": "0",
+          "water": "10",
+          "thunder": "10",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "20",
+          "impact": "20",
+          "shot": "15",
+          "fire": "0",
+          "water": "10",
+          "thunder": "5",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리끝",
+          "cut": "35",
+          "impact": "35",
+          "shot": "24",
+          "fire": "0",
+          "water": "10",
+          "thunder": "10",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "sources": [
+        "https://mh4info.com/m/d/61",
+        "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json",
+        "https://github.com/mrmin123/the-calculating-palico/blob/master/json/monster_data.json"
+      ],
+      "note": "머리 파괴 전과 후를 별도 표기. 추가 행의 다운 값은 원본 미확인(-).",
+      "unresolved": []
+    },
+    {
+      "name": "이블조",
+      "before": [
+        {
+          "part": "몸통",
+          "cut": "25 / 22",
+          "impact": "25 / 22",
+          "shot": "25 / 20",
+          "fire": "5",
+          "water": "5",
+          "thunder": "20 / 25",
+          "ice": "5",
+          "dragon": "20 / 25",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "35 / 38",
+          "impact": "32 / 35",
+          "shot": "30",
+          "fire": "5",
+          "water": "5",
+          "thunder": "20",
+          "ice": "5",
+          "dragon": "20",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "after": [
+        {
+          "part": "머리",
+          "cut": "65 / 30",
+          "impact": "65 / 34",
+          "shot": "60 / 30",
+          "fire": "10 / 15",
+          "water": "10 / 15",
+          "thunder": "15 / 20",
+          "ice": "5 / 10",
+          "dragon": "15 / 20",
+          "stun": "100 / 120",
+          "down": "-"
+        },
+        {
+          "part": "가슴",
+          "cut": "37 / 76",
+          "impact": "37 / 76",
+          "shot": "35 / 60",
+          "fire": "15 / 10",
+          "water": "15 / 10",
+          "thunder": "20 / 15",
+          "ice": "10 / 15",
+          "dragon": "20 / 15",
+          "stun": "0",
+          "down": "-"
+        },
+        {
+          "part": "몸통",
+          "cut": "25 / 22",
+          "impact": "25 / 22",
+          "shot": "25 / 20",
+          "fire": "5",
+          "water": "5",
+          "thunder": "20 / 25",
+          "ice": "5",
+          "dragon": "20 / 25",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "30 / 27",
+          "impact": "30 / 27",
+          "shot": "30",
+          "fire": "10 / 15",
+          "water": "10 / 15",
+          "thunder": "15 / 20",
+          "ice": "5 / 10",
+          "dragon": "15 / 20",
+          "stun": "0",
+          "down": "-"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "43 / 35",
+          "impact": "38 / 32",
+          "shot": "35 / 25",
+          "fire": "5 / 10",
+          "water": "5 / 10",
+          "thunder": "10 / 15",
+          "ice": "5",
+          "dragon": "10 / 15",
+          "stun": "0",
+          "down": "-"
+        },
+        {
+          "part": "꼬리",
+          "cut": "35 / 38",
+          "impact": "32 / 35",
+          "shot": "30",
+          "fire": "5",
+          "water": "5",
+          "thunder": "20",
+          "ice": "5",
+          "dragon": "20",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "sources": [
+        "https://w.atwiki.jp/3dsmh4g/pages/285.html",
+        "https://mh4info.com/m/d/48",
+        "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json",
+        "https://github.com/mrmin123/the-calculating-palico/blob/master/json/monster_data.json"
+      ],
+      "note": "복합 값은 일반 / 분노 순서. 신규 부위의 다운은 미확인.",
+      "unresolved": []
+    },
+    {
+      "name": "광폭 이블조",
+      "before": [
+        {
+          "part": "가슴",
+          "cut": "69 / 48",
+          "impact": "69 / 45",
+          "shot": "55 / 45",
+          "fire": "15",
+          "water": "15",
+          "thunder": "25",
+          "ice": "15",
+          "dragon": "15",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등",
+          "cut": "21 / 20",
+          "impact": "21 / 20",
+          "shot": "21 / 15",
+          "fire": "20",
+          "water": "20",
+          "thunder": "30",
+          "ice": "20",
+          "dragon": "20",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "25",
+          "impact": "25",
+          "shot": "30",
+          "fire": "15",
+          "water": "15",
+          "thunder": "25",
+          "ice": "15",
+          "dragon": "15",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "28 / 27",
+          "impact": "28 / 27",
+          "shot": "20",
+          "fire": "20",
+          "water": "20",
+          "thunder": "30",
+          "ice": "20",
+          "dragon": "20",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "26 / 24",
+          "impact": "22 / 21",
+          "shot": "25",
+          "fire": "20",
+          "water": "20",
+          "thunder": "35",
+          "ice": "20",
+          "dragon": "20",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "after": [
+        {
+          "part": "머리",
+          "cut": "28 / 69",
+          "impact": "31 / 76",
+          "shot": "25 / 55",
+          "fire": "20 / 0",
+          "water": "20 / 0",
+          "thunder": "30 / 0",
+          "ice": "20 / 0",
+          "dragon": "20 / 0",
+          "stun": "120",
+          "down": "-"
+        },
+        {
+          "part": "가슴",
+          "cut": "69 / 48",
+          "impact": "69 / 45",
+          "shot": "55 / 45",
+          "fire": "15",
+          "water": "15",
+          "thunder": "25",
+          "ice": "15",
+          "dragon": "15",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "몸통",
+          "cut": "21 / 20",
+          "impact": "21 / 20",
+          "shot": "21 / 15",
+          "fire": "20",
+          "water": "20",
+          "thunder": "30",
+          "ice": "20",
+          "dragon": "20",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "25",
+          "impact": "25",
+          "shot": "30",
+          "fire": "15",
+          "water": "15",
+          "thunder": "25",
+          "ice": "15",
+          "dragon": "15",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "28 / 27",
+          "impact": "28 / 27",
+          "shot": "20",
+          "fire": "20",
+          "water": "20",
+          "thunder": "30",
+          "ice": "20",
+          "dragon": "20",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "26 / 24",
+          "impact": "22 / 21",
+          "shot": "25",
+          "fire": "20",
+          "water": "20",
+          "thunder": "35",
+          "ice": "20",
+          "dragon": "20",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "sources": [
+        "https://w.atwiki.jp/3dsmh4g/pages/287.html",
+        "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json",
+        "https://github.com/mrmin123/the-calculating-palico/blob/master/json/monster_data.json"
+      ],
+      "note": "복합 값은 기본 / 격앙 순서. 신규 머리 다운 미확인.",
+      "unresolved": []
+    },
+    {
+      "name": "테오·테스카토르",
+      "before": [
+        {
+          "part": "배",
+          "cut": "25 / 30",
+          "impact": "40 / 45",
+          "shot": "20 / 25",
+          "fire": "0",
+          "water": "10",
+          "thunder": "5",
+          "ice": "10 / 5",
+          "dragon": "5 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등",
+          "cut": "25",
+          "impact": "25",
+          "shot": "25",
+          "fire": "0",
+          "water": "5",
+          "thunder": "5",
+          "ice": "5",
+          "dragon": "5 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "날개",
+          "cut": "20",
+          "impact": "20",
+          "shot": "10",
+          "fire": "0",
+          "water": "5",
+          "thunder": "5",
+          "ice": "5",
+          "dragon": "5 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "25 / 35",
+          "impact": "25 / 35",
+          "shot": "20 / 30",
+          "fire": "0",
+          "water": "15",
+          "thunder": "5",
+          "ice": "10 / 5",
+          "dragon": "5 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "45 / 55",
+          "impact": "45 / 55",
+          "shot": "30 / 35",
+          "fire": "0",
+          "water": "10 / 5",
+          "thunder": "5",
+          "ice": "15",
+          "dragon": "5 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "45 / 55",
+          "impact": "25 / 35",
+          "shot": "60 / 65",
+          "fire": "0",
+          "water": "10",
+          "thunder": "5",
+          "ice": "25 / 20",
+          "dragon": "15 / 25",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "after": [
+        {
+          "part": "머리",
+          "cut": "50 / 60",
+          "impact": "50 / 55",
+          "shot": "45 / 50",
+          "fire": "0",
+          "water": "25 / 15",
+          "thunder": "10",
+          "ice": "15 / 10",
+          "dragon": "10 / 25",
+          "stun": "100 / 120",
+          "down": "-"
+        },
+        {
+          "part": "목 아래·배",
+          "cut": "25 / 30",
+          "impact": "40 / 45",
+          "shot": "20 / 25",
+          "fire": "0",
+          "water": "10",
+          "thunder": "5",
+          "ice": "10 / 5",
+          "dragon": "5 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등",
+          "cut": "25",
+          "impact": "25",
+          "shot": "25",
+          "fire": "0",
+          "water": "5",
+          "thunder": "5",
+          "ice": "5",
+          "dragon": "5 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "날개발톱",
+          "cut": "20",
+          "impact": "20",
+          "shot": "10",
+          "fire": "0",
+          "water": "5",
+          "thunder": "5",
+          "ice": "5",
+          "dragon": "5 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "25 / 35",
+          "impact": "25 / 35",
+          "shot": "20 / 30",
+          "fire": "0",
+          "water": "15",
+          "thunder": "5",
+          "ice": "10 / 5",
+          "dragon": "5 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "45 / 55",
+          "impact": "45 / 55",
+          "shot": "30 / 35",
+          "fire": "0",
+          "water": "10 / 5",
+          "thunder": "5",
+          "ice": "15",
+          "dragon": "5 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "45 / 55",
+          "impact": "25 / 35",
+          "shot": "60 / 65",
+          "fire": "0",
+          "water": "10",
+          "thunder": "5",
+          "ice": "25 / 20",
+          "dragon": "15 / 25",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "sources": [
+        "https://w.atwiki.jp/3dsmh4g/pages/327.html",
+        "https://mh4info.com/m/d/13",
+        "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json",
+        "https://github.com/mrmin123/the-calculating-palico/blob/master/json/monster_data.json"
+      ],
+      "note": "복합 값은 일반 / 분노 순서. 신규 머리 다운 미확인.",
+      "unresolved": []
+    },
+    {
+      "name": "크샬다오라",
+      "before": [
+        {
+          "part": "목",
+          "cut": "45 / 40",
+          "impact": "40",
+          "shot": "30",
+          "fire": "10",
+          "water": "5",
+          "thunder": "20 / 25",
+          "ice": "0",
+          "dragon": "25 / 35",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등",
+          "cut": "20",
+          "impact": "25",
+          "shot": "30 / 20",
+          "fire": "10 / 5",
+          "water": "5 / 0",
+          "thunder": "15 / 20",
+          "ice": "0",
+          "dragon": "20 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "날개",
+          "cut": "20",
+          "impact": "15",
+          "shot": "20",
+          "fire": "10 / 5",
+          "water": "5 / 0",
+          "thunder": "15",
+          "ice": "0",
+          "dragon": "20",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "35",
+          "impact": "30",
+          "shot": "40",
+          "fire": "10 / 5",
+          "water": "5 / 0",
+          "thunder": "30",
+          "ice": "0",
+          "dragon": "30 / 40",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "after": [
+        {
+          "part": "머리",
+          "cut": "50 / 45",
+          "impact": "45 / 40",
+          "shot": "40 / 35",
+          "fire": "10 / 15",
+          "water": "5",
+          "thunder": "30 / 35",
+          "ice": "0",
+          "dragon": "35 / 40",
+          "stun": "100",
+          "down": "-"
+        },
+        {
+          "part": "목",
+          "cut": "45 / 40",
+          "impact": "40",
+          "shot": "30",
+          "fire": "10",
+          "water": "5",
+          "thunder": "20 / 25",
+          "ice": "0",
+          "dragon": "25 / 35",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "배",
+          "cut": "35 / 25",
+          "impact": "50 / 40",
+          "shot": "25",
+          "fire": "10 / 5",
+          "water": "5 / 0",
+          "thunder": "15 / 20",
+          "ice": "0",
+          "dragon": "20 / 10",
+          "stun": "0",
+          "down": "-"
+        },
+        {
+          "part": "등",
+          "cut": "20",
+          "impact": "25",
+          "shot": "30 / 20",
+          "fire": "10 / 5",
+          "water": "5 / 0",
+          "thunder": "15 / 20",
+          "ice": "0",
+          "dragon": "20 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "35 / 30",
+          "impact": "30 / 25",
+          "shot": "20",
+          "fire": "10 / 5",
+          "water": "5 / 0",
+          "thunder": "20 / 25",
+          "ice": "0",
+          "dragon": "20 / 10",
+          "stun": "0",
+          "down": "-"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "35 / 30",
+          "impact": "35 / 30",
+          "shot": "25",
+          "fire": "10 / 5",
+          "water": "5 / 0",
+          "thunder": "15 / 20",
+          "ice": "0",
+          "dragon": "20 / 10",
+          "stun": "0",
+          "down": "-"
+        },
+        {
+          "part": "날개",
+          "cut": "20",
+          "impact": "15",
+          "shot": "20",
+          "fire": "10 / 5",
+          "water": "5 / 0",
+          "thunder": "15 / 20",
+          "ice": "0",
+          "dragon": "20 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "35",
+          "impact": "30",
+          "shot": "40",
+          "fire": "10 / 5",
+          "water": "5 / 0",
+          "thunder": "30",
+          "ice": "0",
+          "dragon": "30 / 40",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "sources": [
+        "https://w.atwiki.jp/3dsmh4g/pages/325.html",
+        "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json",
+        "https://github.com/mrmin123/the-calculating-palico/blob/master/json/monster_data.json"
+      ],
+      "note": "복합 값은 일반 / 풍압을 두른 상태 순서. 신규 부위 다운 미확인.",
+      "unresolved": []
+    },
+    {
+      "name": "녹슨크샬다오라",
+      "before": [
+        {
+          "part": "배",
+          "cut": "30 / 25",
+          "impact": "40 / 35",
+          "shot": "20",
+          "fire": "0",
+          "water": "20 / 25",
+          "thunder": "5 / 0",
+          "ice": "0",
+          "dragon": "20 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등",
+          "cut": "20",
+          "impact": "25 / 20",
+          "shot": "25 / 20",
+          "fire": "0",
+          "water": "15 / 20",
+          "thunder": "5 / 0",
+          "ice": "0",
+          "dragon": "15 / 10",
+          "stun": "10",
+          "down": "100"
+        },
+        {
+          "part": "날개",
+          "cut": "20",
+          "impact": "15",
+          "shot": "20",
+          "fire": "0",
+          "water": "15",
+          "thunder": "5",
+          "ice": "0",
+          "dragon": "20",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "30 / 25",
+          "impact": "30 / 25",
+          "shot": "20",
+          "fire": "0",
+          "water": "20",
+          "thunder": "5 / 0",
+          "ice": "0",
+          "dragon": "20 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "20 / 18",
+          "impact": "20 / 18",
+          "shot": "18 / 16",
+          "fire": "0",
+          "water": "10 / 15",
+          "thunder": "5 / 0",
+          "ice": "0",
+          "dragon": "10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "30 / 25",
+          "impact": "25",
+          "shot": "35 / 25",
+          "fire": "0",
+          "water": "30 / 40",
+          "thunder": "5 / 0",
+          "ice": "0",
+          "dragon": "25 / 35",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "after": [
+        {
+          "part": "머리",
+          "cut": "45 / 40",
+          "impact": "45 / 40",
+          "shot": "35 / 30",
+          "fire": "5 / 10",
+          "water": "35 / 40",
+          "thunder": "5",
+          "ice": "0",
+          "dragon": "30 / 35",
+          "stun": "100",
+          "down": "-"
+        },
+        {
+          "part": "목",
+          "cut": "40 / 35",
+          "impact": "35 / 30",
+          "shot": "25 / 20",
+          "fire": "0 / 5",
+          "water": "30 / 35",
+          "thunder": "5",
+          "ice": "0",
+          "dragon": "25 / 30",
+          "stun": "0",
+          "down": "-"
+        },
+        {
+          "part": "배",
+          "cut": "30 / 25",
+          "impact": "40 / 35",
+          "shot": "20",
+          "fire": "0",
+          "water": "20 / 25",
+          "thunder": "5 / 0",
+          "ice": "0",
+          "dragon": "20 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등",
+          "cut": "20",
+          "impact": "25 / 20",
+          "shot": "25 / 20",
+          "fire": "0",
+          "water": "15 / 20",
+          "thunder": "5 / 0",
+          "ice": "0",
+          "dragon": "15 / 10",
+          "stun": "10",
+          "down": "100"
+        },
+        {
+          "part": "날개",
+          "cut": "20",
+          "impact": "15",
+          "shot": "20",
+          "fire": "0",
+          "water": "15",
+          "thunder": "5",
+          "ice": "0",
+          "dragon": "20",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "30 / 25",
+          "impact": "30 / 25",
+          "shot": "20",
+          "fire": "0",
+          "water": "20",
+          "thunder": "5 / 0",
+          "ice": "0",
+          "dragon": "20 / 10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "20 / 18",
+          "impact": "20 / 18",
+          "shot": "18 / 16",
+          "fire": "0",
+          "water": "10 / 15",
+          "thunder": "5 / 0",
+          "ice": "0",
+          "dragon": "10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "30 / 25",
+          "impact": "25",
+          "shot": "35 / 25",
+          "fire": "0",
+          "water": "30 / 40",
+          "thunder": "5 / 0",
+          "ice": "0",
+          "dragon": "25 / 35",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "sources": [
+        "https://mh4info.com/m/d/105",
+        "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json",
+        "https://github.com/mrmin123/the-calculating-palico/blob/master/json/monster_data.json"
+      ],
+      "note": "복합 값은 일반 / 풍압을 두른 상태 순서. 머리·목 복원. 날개와 뒷다리의 풍압 시 일부 수치는 자료 충돌로 기존 값 유지.",
+      "unresolved": [
+        "날개 풍압 시 물·뇌·용: MH4G mh4info와 MH4U 자료 충돌",
+        "뒷다리 풍압 시 뇌: 0/5 충돌",
+        "등 기절 10 기존 값 재검증 필요"
+      ]
+    },
+    {
+      "name": "고그마지오스",
+      "before": [
+        {
+          "part": "목",
+          "cut": "40",
+          "impact": "35",
+          "shot": "45",
+          "fire": "5",
+          "water": "0",
+          "thunder": "0",
+          "ice": "0",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "배",
+          "cut": "40",
+          "impact": "35",
+          "shot": "45",
+          "fire": "5",
+          "water": "0",
+          "thunder": "0",
+          "ice": "0",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "40",
+          "impact": "35",
+          "shot": "45",
+          "fire": "5",
+          "water": "0",
+          "thunder": "0",
+          "ice": "0",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "35",
+          "impact": "40",
+          "shot": "40",
+          "fire": "5",
+          "water": "0",
+          "thunder": "0",
+          "ice": "0",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "after": [
+        {
+          "part": "머리",
+          "cut": "23 / 40",
+          "impact": "27 / 45",
+          "shot": "30 / 55",
+          "fire": "20 / 30",
+          "water": "0 / 5",
+          "thunder": "5 / 10",
+          "ice": "10 / 5",
+          "dragon": "60",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "가슴",
+          "cut": "23 / 45",
+          "impact": "25 / 35",
+          "shot": "30 / 55",
+          "fire": "15 / 35",
+          "water": "0 / 5",
+          "thunder": "5 / 15",
+          "ice": "0 / 5",
+          "dragon": "10 / 65",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "날개다리",
+          "cut": "22 / 35",
+          "impact": "23 / 35",
+          "shot": "25 / 50",
+          "fire": "25",
+          "water": "0",
+          "thunder": "10",
+          "ice": "0",
+          "dragon": "40",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "꼬리끝",
+          "cut": "22 / 45",
+          "impact": "25 / 40",
+          "shot": "25 / 50",
+          "fire": "20 / 40",
+          "water": "0 / 5",
+          "thunder": "0 / 15",
+          "ice": "5",
+          "dragon": "10 / 60",
+          "stun": "-",
+          "down": "-"
+        },
+        {
+          "part": "목",
+          "cut": "40",
+          "impact": "35",
+          "shot": "45",
+          "fire": "5",
+          "water": "0",
+          "thunder": "0",
+          "ice": "0",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "배",
+          "cut": "40",
+          "impact": "35",
+          "shot": "45",
+          "fire": "5",
+          "water": "0",
+          "thunder": "0",
+          "ice": "0",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "40",
+          "impact": "35",
+          "shot": "45",
+          "fire": "5",
+          "water": "0",
+          "thunder": "0",
+          "ice": "0",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "허리·뒷다리",
+          "cut": "35",
+          "impact": "40",
+          "shot": "40",
+          "fire": "5",
+          "water": "0",
+          "thunder": "0",
+          "ice": "0",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "sources": [
+        "https://mh4info.com/m/d/102",
+        "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json"
+      ],
+      "note": "추가 복합 값은 중유 고체 / 액체 상태 순서. 파괴 전후가 아닌 중유 상태 변화. 신규 부위 기절·다운은 미확인. 꼬리끝은 MH4U 명칭 교차 확인.",
+      "unresolved": [
+        "MH4U 자료의 복합 그룹(등·몸통·꼬리)과 MH4G 부위 대응 추가 확인",
+        "기체 상태 별도 수치 미확인"
+      ]
+    },
+    {
+      "name": "티가렉스 희소종",
+      "before": [
+        {
+          "part": "머리파괴후",
+          "cut": "43",
+          "impact": "43",
+          "shot": "45",
+          "fire": "0",
+          "water": "15",
+          "thunder": "5",
+          "ice": "10",
+          "dragon": "5",
+          "stun": "100",
+          "down": "100"
+        },
+        {
+          "part": "목",
+          "cut": "25 / 43",
+          "impact": "23 / 45",
+          "shot": "20 / 30",
+          "fire": "0",
+          "water": "10",
+          "thunder": "0",
+          "ice": "5",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "배",
+          "cut": "40 / 32",
+          "impact": "35 / 32",
+          "shot": "25 / 30",
+          "fire": "0",
+          "water": "15",
+          "thunder": "5",
+          "ice": "10",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등",
+          "cut": "30",
+          "impact": "30",
+          "shot": "25",
+          "fire": "0",
+          "water": "10",
+          "thunder": "0",
+          "ice": "10",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "45 / 35",
+          "impact": "43 / 32",
+          "shot": "40 / 35",
+          "fire": "0",
+          "water": "20",
+          "thunder": "5",
+          "ice": "15",
+          "dragon": "10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "20 / 55",
+          "impact": "20 / 55",
+          "shot": "20 / 45",
+          "fire": "0",
+          "water": "10",
+          "thunder": "0",
+          "ice": "5",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "43 / 30",
+          "impact": "45 / 30",
+          "shot": "40 / 30",
+          "fire": "0",
+          "water": "20",
+          "thunder": "5",
+          "ice": "15",
+          "dragon": "10",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "after": [
+        {
+          "part": "머리",
+          "cut": "20",
+          "impact": "20",
+          "shot": "30",
+          "fire": "0",
+          "water": "15",
+          "thunder": "5",
+          "ice": "10",
+          "dragon": "5",
+          "stun": "100",
+          "down": "-"
+        },
+        {
+          "part": "머리(파괴 후)",
+          "cut": "43",
+          "impact": "43",
+          "shot": "45",
+          "fire": "0",
+          "water": "15",
+          "thunder": "5",
+          "ice": "10",
+          "dragon": "5",
+          "stun": "100",
+          "down": "100"
+        },
+        {
+          "part": "머리(폭굉)",
+          "cut": "63",
+          "impact": "66",
+          "shot": "60",
+          "fire": "0",
+          "water": "25",
+          "thunder": "5",
+          "ice": "20",
+          "dragon": "10",
+          "stun": "130",
+          "down": "-"
+        },
+        {
+          "part": "목",
+          "cut": "25 / 43",
+          "impact": "23 / 45",
+          "shot": "20 / 30",
+          "fire": "0",
+          "water": "10",
+          "thunder": "0",
+          "ice": "5",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "배",
+          "cut": "40 / 32",
+          "impact": "35 / 32",
+          "shot": "25 / 30",
+          "fire": "0",
+          "water": "15",
+          "thunder": "5",
+          "ice": "10",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등",
+          "cut": "30",
+          "impact": "30",
+          "shot": "25",
+          "fire": "0",
+          "water": "10",
+          "thunder": "0",
+          "ice": "10",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "45 / 35",
+          "impact": "43 / 32",
+          "shot": "40 / 35",
+          "fire": "0",
+          "water": "20",
+          "thunder": "5",
+          "ice": "15",
+          "dragon": "10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "20 / 55",
+          "impact": "20 / 55",
+          "shot": "20 / 45",
+          "fire": "0",
+          "water": "10",
+          "thunder": "0",
+          "ice": "5",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "43 / 30",
+          "impact": "45 / 30",
+          "shot": "40 / 30",
+          "fire": "0",
+          "water": "20",
+          "thunder": "5",
+          "ice": "15",
+          "dragon": "10",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "발톱",
+          "cut": "25 / 65",
+          "impact": "25 / 63",
+          "shot": "30 / 70",
+          "fire": "0",
+          "water": "15 / 25",
+          "thunder": "5",
+          "ice": "10 / 20",
+          "dragon": "5 / 10",
+          "stun": "0",
+          "down": "-"
+        }
+      ],
+      "sources": [
+        "https://w.atwiki.jp/3dsmh4g/pages/315.html",
+        "https://mh4info.com/m/d/66",
+        "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json",
+        "https://github.com/mrmin123/the-calculating-palico/blob/master/json/monster_data.json"
+      ],
+      "note": "머리는 일반·파괴 후·폭굉 시를 구분. 다른 복합 값은 일반 / 폭굉 순서. 발톱 폭굉 절단은 MH4G 두 자료 65 채택(MH4U 66과 충돌).",
+      "unresolved": [
+        "등 일반 물·뇌 수치 출처 충돌: 기존 값 보존",
+        "발톱 폭굉 절단 65(MH4G) / 66(MH4U)"
+      ]
+    },
+    {
+      "name": "바바콩가",
+      "before": [
+        {
+          "part": "머리",
+          "cut": "65",
+          "impact": "70 / 75",
+          "shot": "60",
+          "fire": "25",
+          "water": "10",
+          "thunder": "10",
+          "ice": "15 / 5",
+          "dragon": "0",
+          "stun": "100",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "45 / 65",
+          "impact": "40 / 15",
+          "shot": "35 / 15",
+          "fire": "15",
+          "water": "10",
+          "thunder": "10",
+          "ice": "15 / 5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "36 / 65",
+          "impact": "36 / 15",
+          "shot": "35 / 15",
+          "fire": "15",
+          "water": "10",
+          "thunder": "10",
+          "ice": "15 / 5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "after": [
+        {
+          "part": "머리",
+          "cut": "65",
+          "impact": "70 / 75",
+          "shot": "60",
+          "fire": "25",
+          "water": "10",
+          "thunder": "10",
+          "ice": "15 / 5",
+          "dragon": "0",
+          "stun": "100",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "45 / 65",
+          "impact": "40 / 15",
+          "shot": "35 / 15",
+          "fire": "15",
+          "water": "10",
+          "thunder": "10",
+          "ice": "15 / 5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "36 / 65",
+          "impact": "36 / 15",
+          "shot": "35 / 15",
+          "fire": "15",
+          "water": "10",
+          "thunder": "10",
+          "ice": "15 / 5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "몸통",
+          "cut": "30 / 5",
+          "impact": "30 / 5",
+          "shot": "40 / 5",
+          "fire": "10",
+          "water": "5",
+          "thunder": "5",
+          "ice": "10 / 0",
+          "dragon": "0",
+          "stun": "0",
+          "down": "-"
+        },
+        {
+          "part": "꼬리",
+          "cut": "40 / 25",
+          "impact": "36 / 25",
+          "shot": "25",
+          "fire": "15 / 10",
+          "water": "10 / 5",
+          "thunder": "10 / 5",
+          "ice": "15 / 10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "-"
+        }
+      ],
+      "sources": [
+        "https://w.atwiki.jp/3dsmh4g/pages/269.html",
+        "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json",
+        "https://github.com/mrmin123/the-calculating-palico/blob/master/json/monster_data.json"
+      ],
+      "note": "복합 값은 일반 / 복부 가드 순서. 신규 부위 다운 미확인.",
+      "unresolved": []
+    },
+    {
+      "name": "바바콩가 아종",
+      "before": [
+        {
+          "part": "머리",
+          "cut": "45 / 30",
+          "impact": "65 / 50",
+          "shot": "60",
+          "fire": "5",
+          "water": "10",
+          "thunder": "10",
+          "ice": "15",
+          "dragon": "0",
+          "stun": "100",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "30",
+          "impact": "25",
+          "shot": "20 / 15",
+          "fire": "5",
+          "water": "10",
+          "thunder": "10",
+          "ice": "15",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "45",
+          "impact": "45",
+          "shot": "20 / 15",
+          "fire": "5",
+          "water": "10",
+          "thunder": "10",
+          "ice": "15",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "after": [
+        {
+          "part": "머리",
+          "cut": "45 / 30",
+          "impact": "65 / 50",
+          "shot": "60",
+          "fire": "5",
+          "water": "10",
+          "thunder": "10",
+          "ice": "15",
+          "dragon": "0",
+          "stun": "100",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "30",
+          "impact": "25",
+          "shot": "20 / 15",
+          "fire": "5",
+          "water": "10",
+          "thunder": "10",
+          "ice": "15",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "45",
+          "impact": "45",
+          "shot": "20 / 15",
+          "fire": "5",
+          "water": "10",
+          "thunder": "10",
+          "ice": "15",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "몸통",
+          "cut": "30 / 5",
+          "impact": "30 / 5",
+          "shot": "40 / 5",
+          "fire": "5 / 0",
+          "water": "15 / 10",
+          "thunder": "10 / 0",
+          "ice": "18",
+          "dragon": "0",
+          "stun": "0",
+          "down": "-"
+        },
+        {
+          "part": "꼬리",
+          "cut": "65 / 38",
+          "impact": "30 / 25",
+          "shot": "35 / 25",
+          "fire": "10 / 5",
+          "water": "20 / 10",
+          "thunder": "15 / 5",
+          "ice": "30 / 10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "-"
+        }
+      ],
+      "sources": [
+        "https://w.atwiki.jp/3dsmh4g/pages/271.html",
+        "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json",
+        "https://github.com/mrmin123/the-calculating-palico/blob/master/json/monster_data.json"
+      ],
+      "note": "복합 값은 일반 / 복부 가드 순서. 신규 부위 다운 미확인.",
+      "unresolved": []
+    },
+    {
+      "name": "진오우거",
+      "before": [
+        {
+          "part": "머리",
+          "cut": "65",
+          "impact": "65",
+          "shot": "70",
+          "fire": "10",
+          "water": "10",
+          "thunder": "0",
+          "ice": "15",
+          "dragon": "5 / 10",
+          "stun": "100 / 120",
+          "down": "100"
+        },
+        {
+          "part": "몸통",
+          "cut": "25 / 30",
+          "impact": "25 / 30",
+          "shot": "30 / 35",
+          "fire": "5",
+          "water": "5 / 10",
+          "thunder": "0",
+          "ice": "5 / 10",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "25 / 43",
+          "impact": "30 / 46",
+          "shot": "30",
+          "fire": "5",
+          "water": "5",
+          "thunder": "0",
+          "ice": "10 / 15",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "30",
+          "impact": "25",
+          "shot": "25",
+          "fire": "5",
+          "water": "5 / 10",
+          "thunder": "0",
+          "ice": "5 / 10",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리끝",
+          "cut": "21",
+          "impact": "19",
+          "shot": "10",
+          "fire": "10",
+          "water": "15",
+          "thunder": "0",
+          "ice": "20",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "after": [
+        {
+          "part": "머리",
+          "cut": "65",
+          "impact": "65",
+          "shot": "70",
+          "fire": "10",
+          "water": "10",
+          "thunder": "0",
+          "ice": "15",
+          "dragon": "5 / 10",
+          "stun": "100 / 120",
+          "down": "100"
+        },
+        {
+          "part": "몸통",
+          "cut": "25 / 30",
+          "impact": "25 / 30",
+          "shot": "30 / 35",
+          "fire": "5",
+          "water": "5 / 10",
+          "thunder": "0",
+          "ice": "5 / 10",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등",
+          "cut": "45 / 70",
+          "impact": "40 / 65",
+          "shot": "35 / 55",
+          "fire": "10 / 15",
+          "water": "20 / 25",
+          "thunder": "0",
+          "ice": "25 / 30",
+          "dragon": "5",
+          "stun": "0",
+          "down": "-"
+        },
+        {
+          "part": "앞다리",
+          "cut": "25 / 43",
+          "impact": "30 / 46",
+          "shot": "30",
+          "fire": "5",
+          "water": "5",
+          "thunder": "0",
+          "ice": "10 / 15",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "45 / 50",
+          "impact": "45 / 50",
+          "shot": "35 / 40",
+          "fire": "5 / 10",
+          "water": "5 / 10",
+          "thunder": "0",
+          "ice": "10 / 15",
+          "dragon": "5",
+          "stun": "0",
+          "down": "-"
+        },
+        {
+          "part": "다리 뿌리",
+          "cut": "44 / 45",
+          "impact": "44 / 45",
+          "shot": "30 / 35",
+          "fire": "5 / 10",
+          "water": "5 / 10",
+          "thunder": "0",
+          "ice": "10 / 15",
+          "dragon": "5",
+          "stun": "0",
+          "down": "-"
+        },
+        {
+          "part": "꼬리",
+          "cut": "30",
+          "impact": "25",
+          "shot": "25",
+          "fire": "5",
+          "water": "5 / 10",
+          "thunder": "0",
+          "ice": "5 / 10",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리끝",
+          "cut": "21",
+          "impact": "19",
+          "shot": "10",
+          "fire": "10",
+          "water": "15",
+          "thunder": "0",
+          "ice": "20",
+          "dragon": "5",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "sources": [
+        "https://w.atwiki.jp/3dsmh4g/pages/289.html",
+        "https://mh4info.com/m/d/16",
+        "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json",
+        "https://github.com/mrmin123/the-calculating-palico/blob/master/json/monster_data.json"
+      ],
+      "note": "복합 값은 일반 / 초대전 순서. 다리 뿌리 일반 빙속 10은 MH4G mh4info·MH4U 일치, atwiki 5와 충돌.",
+      "unresolved": [
+        "다리 뿌리 일반 빙속 5/10 출처 충돌; 현재 두 자료의 10 채택"
+      ]
+    },
+    {
+      "name": "진오우거 아종",
+      "before": [
+        {
+          "part": "몸통",
+          "cut": "25",
+          "impact": "25",
+          "shot": "30 / 35",
+          "fire": "5",
+          "water": "10 / 5",
+          "thunder": "10 / 15",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "25 / 22",
+          "impact": "30 / 22",
+          "shot": "25 / 30",
+          "fire": "5",
+          "water": "15 / 20",
+          "thunder": "20 / 30",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "40",
+          "impact": "40",
+          "shot": "35 / 30",
+          "fire": "5",
+          "water": "15 / 20",
+          "thunder": "20 / 25",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "어깨",
+          "cut": "30 / 25",
+          "impact": "30 / 25",
+          "shot": "30 / 35",
+          "fire": "5",
+          "water": "20",
+          "thunder": "25",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "30",
+          "impact": "25",
+          "shot": "25",
+          "fire": "5",
+          "water": "5",
+          "thunder": "20",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리끝",
+          "cut": "21",
+          "impact": "19",
+          "shot": "10",
+          "fire": "10",
+          "water": "10",
+          "thunder": "25",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "after": [
+        {
+          "part": "머리",
+          "cut": "63 / 55",
+          "impact": "63 / 55",
+          "shot": "55",
+          "fire": "10 / 15",
+          "water": "20 / 25",
+          "thunder": "20 / 30",
+          "ice": "10 / 15",
+          "dragon": "0",
+          "stun": "100 / 120",
+          "down": "-"
+        },
+        {
+          "part": "몸통",
+          "cut": "25",
+          "impact": "25",
+          "shot": "30 / 35",
+          "fire": "5",
+          "water": "10 / 5",
+          "thunder": "10 / 15",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등",
+          "cut": "45 / 70",
+          "impact": "40 / 65",
+          "shot": "35 / 55",
+          "fire": "15 / 0",
+          "water": "15 / 0",
+          "thunder": "20 / 0",
+          "ice": "15 / 0",
+          "dragon": "0",
+          "stun": "0",
+          "down": "-"
+        },
+        {
+          "part": "앞다리",
+          "cut": "25 / 22",
+          "impact": "30 / 22",
+          "shot": "25 / 30",
+          "fire": "5",
+          "water": "15 / 20",
+          "thunder": "20 / 30",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "40",
+          "impact": "40",
+          "shot": "35 / 30",
+          "fire": "5",
+          "water": "15 / 20",
+          "thunder": "20 / 25",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "다리 뿌리",
+          "cut": "30 / 25",
+          "impact": "30 / 25",
+          "shot": "30 / 35",
+          "fire": "5",
+          "water": "20",
+          "thunder": "25",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "30",
+          "impact": "25",
+          "shot": "25",
+          "fire": "5",
+          "water": "5",
+          "thunder": "20",
+          "ice": "5",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리끝",
+          "cut": "21",
+          "impact": "19",
+          "shot": "10",
+          "fire": "10",
+          "water": "10",
+          "thunder": "25",
+          "ice": "10",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "sources": [
+        "https://mh4info.com/m/d/64",
+        "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json",
+        "https://github.com/mrmin123/the-calculating-palico/blob/master/json/monster_data.json"
+      ],
+      "note": "복합 값은 일반 / 용광을 두른 상태 순서. 머리·등 복원, 어깨는 다리 뿌리로 정정. 기존 뒷다리 일반 뇌 20은 자료 충돌로 보존.",
+      "unresolved": [
+        "뒷다리 일반 뇌 20(MH4U·기존) / 25(mh4info)"
+      ]
+    },
+    {
+      "name": "다이묘자자미 아종",
+      "before": [
+        {
+          "part": "머리",
+          "cut": "50 / 20",
+          "impact": "60 / 40",
+          "shot": "40 / 20",
+          "fire": "20",
+          "water": "10",
+          "thunder": "25",
+          "ice": "35",
+          "dragon": "0",
+          "stun": "100",
+          "down": "100"
+        },
+        {
+          "part": "목",
+          "cut": "40 / 20",
+          "impact": "50 / 30",
+          "shot": "30 / 15",
+          "fire": "10",
+          "water": "5",
+          "thunder": "10",
+          "ice": "20",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등",
+          "cut": "22 / 20",
+          "impact": "40 / 30",
+          "shot": "25 / 15",
+          "fire": "10",
+          "water": "5",
+          "thunder": "20",
+          "ice": "25",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "배",
+          "cut": "35 / 20",
+          "impact": "40 / 30",
+          "shot": "30 / 15",
+          "fire": "10",
+          "water": "5",
+          "thunder": "10",
+          "ice": "15",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "앞다리",
+          "cut": "25 / 15",
+          "impact": "30 / 20",
+          "shot": "15 / 10",
+          "fire": "10",
+          "water": "5",
+          "thunder": "20",
+          "ice": "35",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "날개",
+          "cut": "40 / 20",
+          "impact": "45 / 30",
+          "shot": "30 / 15",
+          "fire": "10",
+          "water": "5",
+          "thunder": "10",
+          "ice": "15",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "뒷다리",
+          "cut": "30",
+          "impact": "40",
+          "shot": "25",
+          "fire": "10",
+          "water": "5",
+          "thunder": "20",
+          "ice": "35",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "꼬리",
+          "cut": "30",
+          "impact": "40",
+          "shot": "25",
+          "fire": "10",
+          "water": "5",
+          "thunder": "20",
+          "ice": "35",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "after": [
+        {
+          "part": "머리",
+          "cut": "50 / 20",
+          "impact": "60 / 40",
+          "shot": "40 / 20",
+          "fire": "20",
+          "water": "10",
+          "thunder": "25",
+          "ice": "35",
+          "dragon": "0",
+          "stun": "100",
+          "down": "100"
+        },
+        {
+          "part": "몸통",
+          "cut": "40 / 20",
+          "impact": "50 / 30",
+          "shot": "30 / 15",
+          "fire": "10",
+          "water": "5",
+          "thunder": "10",
+          "ice": "20",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "등껍질",
+          "cut": "22 / 20",
+          "impact": "40 / 30",
+          "shot": "25 / 15",
+          "fire": "10",
+          "water": "5",
+          "thunder": "20",
+          "ice": "25",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "다리",
+          "cut": "35 / 20",
+          "impact": "40 / 30",
+          "shot": "30 / 15",
+          "fire": "10",
+          "water": "5",
+          "thunder": "10",
+          "ice": "15",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "집게발",
+          "cut": "25 / 15",
+          "impact": "30 / 20",
+          "shot": "15 / 10",
+          "fire": "10",
+          "water": "5",
+          "thunder": "20",
+          "ice": "35",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "집게팔",
+          "cut": "40 / 20",
+          "impact": "45 / 30",
+          "shot": "30 / 15",
+          "fire": "10",
+          "water": "5",
+          "thunder": "10",
+          "ice": "15",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "미확인 부위 1",
+          "cut": "30",
+          "impact": "40",
+          "shot": "25",
+          "fire": "10",
+          "water": "5",
+          "thunder": "20",
+          "ice": "35",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        },
+        {
+          "part": "미확인 부위 2",
+          "cut": "30",
+          "impact": "40",
+          "shot": "25",
+          "fire": "10",
+          "water": "5",
+          "thunder": "20",
+          "ice": "35",
+          "dragon": "0",
+          "stun": "0",
+          "down": "100"
+        }
+      ],
+      "sources": [
+        "https://mh4info.com/m/d/77",
+        "https://github.com/lazywalker/zukan-assets/blob/master/source/api_cache/mh4u_monsters.json",
+        "https://github.com/mrmin123/the-calculating-palico/blob/master/json/monster_data.json"
+      ],
+      "note": "복합 값은 일반 / 특수 가드 순서. 확인된 6개 기본 부위 명칭 정정. 기존 뒷다리·꼬리는 실제 대응 부위가 불확실한 동일 수치 행이라 미확인으로 표기; 파괴 후 수치는 원본 추가 검증 필요.",
+      "unresolved": [
+        "기존 마지막 두 행은 수치가 동일; MH4U Broken Claw (Guarded)와 일치하나 MH4G 자료의 파괴 부위·속성값과 충돌"
+      ]
+    }
+  ],
+  "rosterAudit": [
+    {
+      "monster": "아르셀타스",
+      "referenceName": "Seltas",
+      "legacyRows": 5,
+      "updatedRows": 5,
+      "referenceRows": 5,
+      "palicoRows": 5,
+      "legacyRowsWithAnyCompatibleVector": 5,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "아르셀타스 아종",
+      "referenceName": "Desert Seltas",
+      "legacyRows": 5,
+      "updatedRows": 5,
+      "referenceRows": 5,
+      "palicoRows": 5,
+      "legacyRowsWithAnyCompatibleVector": 5,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "게넬·셀타스",
+      "referenceName": "Seltas Queen",
+      "legacyRows": 5,
+      "updatedRows": 5,
+      "referenceRows": 10,
+      "palicoRows": 6,
+      "legacyRowsWithAnyCompatibleVector": 5,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Legs",
+          "values": {
+            "cut": 24,
+            "impact": 36,
+            "shot": 20,
+            "fire": 5,
+            "water": 0,
+            "ice": 15,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Legs (Break Part)",
+          "values": {
+            "cut": 40,
+            "impact": 40,
+            "shot": 35,
+            "fire": 10,
+            "water": 0,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Legs",
+          "values": {
+            "cut": 24,
+            "impact": 36,
+            "shot": 20,
+            "fire": 5,
+            "water": 0,
+            "ice": 15,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Legs (Break Part)",
+          "values": {
+            "cut": 40,
+            "impact": 40,
+            "shot": 35,
+            "fire": 10,
+            "water": 0,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "게넬·셀타스 아종",
+      "referenceName": "Desert Seltas Queen",
+      "legacyRows": 5,
+      "updatedRows": 5,
+      "referenceRows": 10,
+      "palicoRows": 10,
+      "legacyRowsWithAnyCompatibleVector": 5,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Legs",
+          "values": {
+            "cut": 24,
+            "impact": 36,
+            "shot": 20,
+            "fire": 0,
+            "water": 10,
+            "ice": 15,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Break Part)",
+          "values": {
+            "cut": 80,
+            "impact": 60,
+            "shot": 80,
+            "fire": 30,
+            "water": 0,
+            "ice": 25,
+            "thunder": 15,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Body/Tail (Break Part)",
+          "values": {
+            "cut": 24,
+            "impact": 30,
+            "shot": 30,
+            "fire": 15,
+            "water": 0,
+            "ice": 15,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly/Legs (Break Part)",
+          "values": {
+            "cut": 36,
+            "impact": 30,
+            "shot": 45,
+            "fire": 25,
+            "water": 0,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Claw/Tail Pincer (Break Part)",
+          "values": {
+            "cut": 15,
+            "impact": 20,
+            "shot": 15,
+            "fire": 15,
+            "water": 0,
+            "ice": 20,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Legs (Break Part)",
+          "values": {
+            "cut": 40,
+            "impact": 40,
+            "shot": 35,
+            "fire": 0,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Legs",
+          "values": {
+            "cut": 24,
+            "impact": 36,
+            "shot": 20,
+            "fire": 0,
+            "water": 10,
+            "ice": 15,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Break Part)",
+          "values": {
+            "cut": 80,
+            "impact": 60,
+            "shot": 80,
+            "fire": 30,
+            "water": 0,
+            "ice": 25,
+            "thunder": 15,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Body/Tail (Break Part)",
+          "values": {
+            "cut": 24,
+            "impact": 30,
+            "shot": 30,
+            "fire": 15,
+            "water": 0,
+            "ice": 15,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly/Legs (Break Part)",
+          "values": {
+            "cut": 36,
+            "impact": 30,
+            "shot": 45,
+            "fire": 25,
+            "water": 0,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Claw/Tail Pincer (Break Part)",
+          "values": {
+            "cut": 15,
+            "impact": 20,
+            "shot": 15,
+            "fire": 15,
+            "water": 0,
+            "ice": 20,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Legs (Break Part)",
+          "values": {
+            "cut": 40,
+            "impact": 40,
+            "shot": 35,
+            "fire": 0,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "네르스큐라",
+      "referenceName": "Nerscylla",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 14,
+      "palicoRows": 13,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "네르스큐라 아종",
+      "referenceName": "Shrouded Nerscylla",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 14,
+      "palicoRows": 14,
+      "legacyRowsWithAnyCompatibleVector": 6,
+      "legacyUnmatchedParts": [
+        "앞발톱"
+      ],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Claw Tip",
+          "values": {
+            "cut": 20,
+            "impact": 30,
+            "shot": 20,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Claw Tip (Without Hide)",
+          "values": {
+            "cut": 20,
+            "impact": 30,
+            "shot": 20,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Claw Tip",
+          "values": {
+            "cut": 20,
+            "impact": 30,
+            "shot": 20,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Claw Tip (Without Hide)",
+          "values": {
+            "cut": 20,
+            "impact": 30,
+            "shot": 20,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "도스가레오스",
+      "referenceName": "Cephadrome",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 7,
+      "palicoRows": 7,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "도스재기",
+      "referenceName": "Great Jaggi",
+      "legacyRows": 2,
+      "updatedRows": 2,
+      "referenceRows": 2,
+      "palicoRows": 2,
+      "legacyRowsWithAnyCompatibleVector": 2,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "도스람포스",
+      "referenceName": "Velocidrome",
+      "legacyRows": 2,
+      "updatedRows": 2,
+      "referenceRows": 2,
+      "palicoRows": 2,
+      "legacyRowsWithAnyCompatibleVector": 2,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "도스게네포스",
+      "referenceName": "Gendrome",
+      "legacyRows": 2,
+      "updatedRows": 2,
+      "referenceRows": 2,
+      "palicoRows": 2,
+      "legacyRowsWithAnyCompatibleVector": 2,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "도스이오스",
+      "referenceName": "Iodrome",
+      "legacyRows": 2,
+      "updatedRows": 2,
+      "referenceRows": 2,
+      "palicoRows": 2,
+      "legacyRowsWithAnyCompatibleVector": 2,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "얀쿡크",
+      "referenceName": "Yian Kut-Ku",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 7,
+      "palicoRows": 7,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "얀쿡크 아종",
+      "referenceName": "Blue Yian Kut-Ku",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 7,
+      "palicoRows": 7,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "게리오스",
+      "referenceName": "Gypceros",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 7,
+      "palicoRows": 7,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "게리오스 아종",
+      "referenceName": "Purple Gypceros",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 7,
+      "palicoRows": 7,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "얀가루루가",
+      "referenceName": "Yian Garuga",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 7,
+      "palicoRows": 7,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "다이묘자자미",
+      "referenceName": "Daimyo Hermitaur",
+      "legacyRows": 8,
+      "updatedRows": 8,
+      "referenceRows": 13,
+      "palicoRows": 13,
+      "legacyRowsWithAnyCompatibleVector": 8,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "다이묘자자미 아종",
+      "referenceName": "Plum Daimyo Hermitaur",
+      "legacyRows": 8,
+      "updatedRows": 8,
+      "referenceRows": 13,
+      "palicoRows": 13,
+      "legacyRowsWithAnyCompatibleVector": 8,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "verified_patch_applied_additional_review_required"
+    },
+    {
+      "monster": "케차와차",
+      "referenceName": "Kecha Wacha",
+      "legacyRows": 6,
+      "updatedRows": 6,
+      "referenceRows": 10,
+      "palicoRows": 7,
+      "legacyRowsWithAnyCompatibleVector": 6,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Head (Break Part)",
+          "values": {
+            "cut": 20,
+            "impact": 35,
+            "shot": 30,
+            "fire": 20,
+            "water": 0,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Head (Break Part)",
+          "values": {
+            "cut": 20,
+            "impact": 35,
+            "shot": 30,
+            "fire": 20,
+            "water": 0,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "케차와차 아종",
+      "referenceName": "Ash Kecha Wacha",
+      "legacyRows": 6,
+      "updatedRows": 6,
+      "referenceRows": 10,
+      "palicoRows": 10,
+      "legacyRowsWithAnyCompatibleVector": 6,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Claw",
+          "values": {
+            "cut": 24,
+            "impact": 30,
+            "shot": 20,
+            "fire": 0,
+            "water": 20,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Legs (Break Part)",
+          "values": {
+            "cut": 45,
+            "impact": 45,
+            "shot": 30,
+            "fire": 10,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Claw (Break Part)",
+          "values": {
+            "cut": 30,
+            "impact": 30,
+            "shot": 25,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Break Part)",
+          "values": {
+            "cut": 50,
+            "impact": 45,
+            "shot": 45,
+            "fire": 15,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Claw",
+          "values": {
+            "cut": 24,
+            "impact": 30,
+            "shot": 20,
+            "fire": 0,
+            "water": 20,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Legs (Break Part)",
+          "values": {
+            "cut": 45,
+            "impact": 45,
+            "shot": 30,
+            "fire": 10,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Claw (Break Part)",
+          "values": {
+            "cut": 30,
+            "impact": 30,
+            "shot": 25,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Break Part)",
+          "values": {
+            "cut": 50,
+            "impact": 45,
+            "shot": 45,
+            "fire": 15,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "울크스스",
+      "referenceName": "Lagombi",
+      "legacyRows": 6,
+      "updatedRows": 6,
+      "referenceRows": 5,
+      "palicoRows": 5,
+      "legacyRowsWithAnyCompatibleVector": 6,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "바바콩가",
+      "referenceName": "Congalala",
+      "legacyRows": 3,
+      "updatedRows": 5,
+      "referenceRows": 10,
+      "palicoRows": 10,
+      "legacyRowsWithAnyCompatibleVector": 3,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Body",
+          "values": {
+            "cut": 30,
+            "impact": 30,
+            "shot": 40,
+            "fire": 10,
+            "water": 5,
+            "ice": 10,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 40,
+            "impact": 36,
+            "shot": 25,
+            "fire": 15,
+            "water": 10,
+            "ice": 15,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Body (Break Part)",
+          "values": {
+            "cut": 5,
+            "impact": 5,
+            "shot": 5,
+            "fire": 10,
+            "water": 0,
+            "ice": 0,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Break Part)",
+          "values": {
+            "cut": 25,
+            "impact": 25,
+            "shot": 25,
+            "fire": 10,
+            "water": 5,
+            "ice": 10,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Body (Break Part)",
+          "values": {
+            "cut": 5,
+            "impact": 5,
+            "shot": 5,
+            "fire": 10,
+            "water": 0,
+            "ice": 0,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "verified_patch_applied_additional_review_required"
+    },
+    {
+      "monster": "바바콩가 아종",
+      "referenceName": "Emerald Congalala",
+      "legacyRows": 3,
+      "updatedRows": 5,
+      "referenceRows": 10,
+      "palicoRows": 10,
+      "legacyRowsWithAnyCompatibleVector": 3,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Body",
+          "values": {
+            "cut": 30,
+            "impact": 30,
+            "shot": 40,
+            "fire": 5,
+            "water": 15,
+            "ice": 18,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 65,
+            "impact": 30,
+            "shot": 35,
+            "fire": 10,
+            "water": 20,
+            "ice": 30,
+            "thunder": 15,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Body (Guarded)",
+          "values": {
+            "cut": 5,
+            "impact": 5,
+            "shot": 5,
+            "fire": 0,
+            "water": 10,
+            "ice": 18,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Guarded)",
+          "values": {
+            "cut": 38,
+            "impact": 25,
+            "shot": 25,
+            "fire": 5,
+            "water": 10,
+            "ice": 10,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [],
+      "status": "verified_patch_applied_additional_review_required"
+    },
+    {
+      "monster": "라잔",
+      "referenceName": "Rajang",
+      "legacyRows": 5,
+      "updatedRows": 5,
+      "referenceRows": 10,
+      "palicoRows": 10,
+      "legacyRowsWithAnyCompatibleVector": 5,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 50,
+            "impact": 40,
+            "shot": 30,
+            "fire": 0,
+            "water": 5,
+            "ice": 15,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 50,
+            "impact": 40,
+            "shot": 30,
+            "fire": 0,
+            "water": 5,
+            "ice": 15,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "격앙 라잔",
+      "referenceName": "Furious Rajang",
+      "legacyRows": 5,
+      "updatedRows": 5,
+      "referenceRows": 10,
+      "palicoRows": 10,
+      "legacyRowsWithAnyCompatibleVector": 5,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Tail (Enraged)",
+          "values": {
+            "cut": 55,
+            "impact": 45,
+            "shot": 30,
+            "fire": 0,
+            "water": 5,
+            "ice": 15,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Tail (Enraged)",
+          "values": {
+            "cut": 55,
+            "impact": 45,
+            "shot": 30,
+            "fire": 0,
+            "water": 5,
+            "ice": 15,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "테츠카브라",
+      "referenceName": "Tetsucabra",
+      "legacyRows": 5,
+      "updatedRows": 5,
+      "referenceRows": 12,
+      "palicoRows": 12,
+      "legacyRowsWithAnyCompatibleVector": 5,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 36,
+            "impact": 36,
+            "shot": 35,
+            "fire": 0,
+            "water": 20,
+            "ice": 10,
+            "thunder": 15,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Tail Inflated)",
+          "values": {
+            "cut": 80,
+            "impact": 80,
+            "shot": 85,
+            "fire": 0,
+            "water": 30,
+            "ice": 15,
+            "thunder": 30,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 36,
+            "impact": 36,
+            "shot": 35,
+            "fire": 0,
+            "water": 20,
+            "ice": 10,
+            "thunder": 15,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Tail Inflated)",
+          "values": {
+            "cut": 80,
+            "impact": 80,
+            "shot": 85,
+            "fire": 0,
+            "water": 30,
+            "ice": 15,
+            "thunder": 30,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "테츠카브라 아종",
+      "referenceName": "Berserk Tetsucabra",
+      "legacyRows": 5,
+      "updatedRows": 5,
+      "referenceRows": 12,
+      "palicoRows": 12,
+      "legacyRowsWithAnyCompatibleVector": 5,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 30,
+            "impact": 30,
+            "shot": 30,
+            "fire": 0,
+            "water": 5,
+            "ice": 20,
+            "thunder": 15,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Tail Inflated)",
+          "values": {
+            "cut": 73,
+            "impact": 73,
+            "shot": 78,
+            "fire": 0,
+            "water": 20,
+            "ice": 35,
+            "thunder": 25,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 30,
+            "impact": 30,
+            "shot": 30,
+            "fire": 0,
+            "water": 5,
+            "ice": 20,
+            "thunder": 15,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Tail Inflated)",
+          "values": {
+            "cut": 73,
+            "impact": 73,
+            "shot": 78,
+            "fire": 0,
+            "water": 20,
+            "ice": 35,
+            "thunder": 25,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "자보아자길",
+      "referenceName": "Zamtrios",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 14,
+      "palicoRows": 14,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "자보아자길 아종",
+      "referenceName": "Tigerstripe Zamtrios",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 14,
+      "palicoRows": 14,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Head (Enraged)",
+          "values": {
+            "cut": 24,
+            "impact": 24,
+            "shot": 20,
+            "fire": 20,
+            "water": 0,
+            "ice": 0,
+            "thunder": 20,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Body (Enraged)",
+          "values": {
+            "cut": 33,
+            "impact": 33,
+            "shot": 28,
+            "fire": 15,
+            "water": 0,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Fin (Enraged)",
+          "values": {
+            "cut": 42,
+            "impact": 42,
+            "shot": 40,
+            "fire": 20,
+            "water": 0,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Enraged)",
+          "values": {
+            "cut": 20,
+            "impact": 21,
+            "shot": 20,
+            "fire": 20,
+            "water": 0,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Legs (Enraged)",
+          "values": {
+            "cut": 33,
+            "impact": 33,
+            "shot": 30,
+            "fire": 15,
+            "water": 0,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Enraged)",
+          "values": {
+            "cut": 24,
+            "impact": 24,
+            "shot": 25,
+            "fire": 20,
+            "water": 0,
+            "ice": 0,
+            "thunder": 10,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly (Enraged)",
+          "values": {
+            "cut": 75,
+            "impact": 66,
+            "shot": 60,
+            "fire": 30,
+            "water": 0,
+            "ice": 0,
+            "thunder": 30,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Head (Enraged)",
+          "values": {
+            "cut": 24,
+            "impact": 24,
+            "shot": 20,
+            "fire": 20,
+            "water": 0,
+            "ice": 0,
+            "thunder": 20,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Body (Enraged)",
+          "values": {
+            "cut": 33,
+            "impact": 33,
+            "shot": 28,
+            "fire": 15,
+            "water": 0,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Fin (Enraged)",
+          "values": {
+            "cut": 42,
+            "impact": 42,
+            "shot": 40,
+            "fire": 20,
+            "water": 0,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Enraged)",
+          "values": {
+            "cut": 20,
+            "impact": 21,
+            "shot": 20,
+            "fire": 20,
+            "water": 0,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Legs (Enraged)",
+          "values": {
+            "cut": 33,
+            "impact": 33,
+            "shot": 30,
+            "fire": 15,
+            "water": 0,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Enraged)",
+          "values": {
+            "cut": 24,
+            "impact": 24,
+            "shot": 25,
+            "fire": 20,
+            "water": 0,
+            "ice": 0,
+            "thunder": 10,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly (Enraged)",
+          "values": {
+            "cut": 75,
+            "impact": 66,
+            "shot": 60,
+            "fire": 30,
+            "water": 0,
+            "ice": 0,
+            "thunder": 30,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "가라라아자라",
+      "referenceName": "Najarala",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 14,
+      "palicoRows": 14,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "가라라아자라 아종",
+      "referenceName": "Tidal Najarala",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 14,
+      "palicoRows": 14,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "브라키디오스",
+      "referenceName": "Brachydios",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 7,
+      "palicoRows": 7,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "맹폭 브라키디오스",
+      "referenceName": "Raging Brachydios",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 14,
+      "palicoRows": 14,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 65,
+            "impact": 60,
+            "shot": 46,
+            "fire": 0,
+            "water": 15,
+            "ice": 20,
+            "thunder": 10,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 65,
+            "impact": 60,
+            "shot": 46,
+            "fire": 0,
+            "water": 15,
+            "ice": 20,
+            "thunder": 10,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "이블조",
+      "referenceName": "Deviljho",
+      "legacyRows": 2,
+      "updatedRows": 6,
+      "referenceRows": 12,
+      "palicoRows": 12,
+      "legacyRowsWithAnyCompatibleVector": 2,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 65,
+            "impact": 65,
+            "shot": 60,
+            "fire": 10,
+            "water": 10,
+            "ice": 5,
+            "thunder": 15,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Breast",
+          "values": {
+            "cut": 37,
+            "impact": 37,
+            "shot": 35,
+            "fire": 15,
+            "water": 15,
+            "ice": 10,
+            "thunder": 20,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs",
+          "values": {
+            "cut": 30,
+            "impact": 30,
+            "shot": 30,
+            "fire": 10,
+            "water": 10,
+            "ice": 5,
+            "thunder": 15,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Legs",
+          "values": {
+            "cut": 43,
+            "impact": 38,
+            "shot": 35,
+            "fire": 5,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Enraged)",
+          "values": {
+            "cut": 30,
+            "impact": 34,
+            "shot": 30,
+            "fire": 15,
+            "water": 15,
+            "ice": 10,
+            "thunder": 20,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Breast (Enraged)",
+          "values": {
+            "cut": 76,
+            "impact": 76,
+            "shot": 60,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Enraged)",
+          "values": {
+            "cut": 27,
+            "impact": 27,
+            "shot": 30,
+            "fire": 15,
+            "water": 15,
+            "ice": 10,
+            "thunder": 20,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Legs (Enraged)",
+          "values": {
+            "cut": 35,
+            "impact": 32,
+            "shot": 25,
+            "fire": 10,
+            "water": 10,
+            "ice": 5,
+            "thunder": 15,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [],
+      "status": "verified_patch_applied_additional_review_required"
+    },
+    {
+      "monster": "광폭 이블조",
+      "referenceName": "Savage Deviljho",
+      "legacyRows": 5,
+      "updatedRows": 6,
+      "referenceRows": 12,
+      "palicoRows": 12,
+      "legacyRowsWithAnyCompatibleVector": 5,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Head (Enraged)",
+          "values": {
+            "cut": 28,
+            "impact": 31,
+            "shot": 25,
+            "fire": 20,
+            "water": 20,
+            "ice": 20,
+            "thunder": 30,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Savaged)",
+          "values": {
+            "cut": 69,
+            "impact": 76,
+            "shot": 55,
+            "fire": 0,
+            "water": 0,
+            "ice": 0,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [],
+      "status": "verified_patch_applied_additional_review_required"
+    },
+    {
+      "monster": "푸루푸루",
+      "referenceName": "Khezu",
+      "legacyRows": 6,
+      "updatedRows": 6,
+      "referenceRows": 6,
+      "palicoRows": 6,
+      "legacyRowsWithAnyCompatibleVector": 6,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "푸루푸루 아종",
+      "referenceName": "Red Khezu",
+      "legacyRows": 6,
+      "updatedRows": 6,
+      "referenceRows": 6,
+      "palicoRows": 6,
+      "legacyRowsWithAnyCompatibleVector": 6,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "바살모스",
+      "referenceName": "Basarios",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 16,
+      "palicoRows": 9,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Belly",
+          "values": {
+            "cut": 21,
+            "impact": 25,
+            "shot": 30,
+            "fire": 10,
+            "water": 20,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 18
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly (Break Part)",
+          "values": {
+            "cut": 50,
+            "impact": 50,
+            "shot": 55,
+            "fire": 25,
+            "water": 35,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 33
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Belly",
+          "values": {
+            "cut": 21,
+            "impact": 25,
+            "shot": 30,
+            "fire": 10,
+            "water": 20,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 18
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly (Break Part)",
+          "values": {
+            "cut": 50,
+            "impact": 50,
+            "shot": 55,
+            "fire": 25,
+            "water": 35,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 33
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "바살모스 아종",
+      "referenceName": "Ruby Basarios",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 16,
+      "palicoRows": 9,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Belly",
+          "values": {
+            "cut": 21,
+            "impact": 25,
+            "shot": 30,
+            "fire": 10,
+            "water": 18,
+            "ice": 20,
+            "thunder": 10,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly (Break Part)",
+          "values": {
+            "cut": 50,
+            "impact": 50,
+            "shot": 55,
+            "fire": 20,
+            "water": 25,
+            "ice": 35,
+            "thunder": 10,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Belly",
+          "values": {
+            "cut": 21,
+            "impact": 25,
+            "shot": 30,
+            "fire": 10,
+            "water": 18,
+            "ice": 20,
+            "thunder": 10,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly (Break Part)",
+          "values": {
+            "cut": 50,
+            "impact": 50,
+            "shot": 55,
+            "fire": 20,
+            "water": 25,
+            "ice": 35,
+            "thunder": 10,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "그라비모스",
+      "referenceName": "Gravios",
+      "legacyRows": 6,
+      "updatedRows": 6,
+      "referenceRows": 12,
+      "palicoRows": 11,
+      "legacyRowsWithAnyCompatibleVector": 6,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Belly",
+          "values": {
+            "cut": 26,
+            "impact": 30,
+            "shot": 30,
+            "fire": 0,
+            "water": 35,
+            "ice": 15,
+            "thunder": 5,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly (Break Part)",
+          "values": {
+            "cut": 70,
+            "impact": 70,
+            "shot": 60,
+            "fire": 15,
+            "water": 45,
+            "ice": 15,
+            "thunder": 5,
+            "dragon": 40
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Belly",
+          "values": {
+            "cut": 26,
+            "impact": 30,
+            "shot": 30,
+            "fire": 0,
+            "water": 35,
+            "ice": 15,
+            "thunder": 5,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly (Break Part)",
+          "values": {
+            "cut": 70,
+            "impact": 70,
+            "shot": 60,
+            "fire": 15,
+            "water": 45,
+            "ice": 15,
+            "thunder": 5,
+            "dragon": 40
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "그라비모스 아종",
+      "referenceName": "Black Gravios",
+      "legacyRows": 5,
+      "updatedRows": 5,
+      "referenceRows": 12,
+      "palicoRows": 11,
+      "legacyRowsWithAnyCompatibleVector": 5,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Belly",
+          "values": {
+            "cut": 25,
+            "impact": 30,
+            "shot": 30,
+            "fire": 0,
+            "water": 35,
+            "ice": 0,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back (Break Part)",
+          "values": {
+            "cut": 45,
+            "impact": 45,
+            "shot": 40,
+            "fire": 5,
+            "water": 35,
+            "ice": 0,
+            "thunder": 5,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly (Break Part)",
+          "values": {
+            "cut": 65,
+            "impact": 65,
+            "shot": 55,
+            "fire": 15,
+            "water": 45,
+            "ice": 0,
+            "thunder": 5,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Belly",
+          "values": {
+            "cut": 25,
+            "impact": 30,
+            "shot": 30,
+            "fire": 0,
+            "water": 35,
+            "ice": 0,
+            "thunder": 5,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back (Break Part)",
+          "values": {
+            "cut": 45,
+            "impact": 45,
+            "shot": 40,
+            "fire": 5,
+            "water": 35,
+            "ice": 0,
+            "thunder": 5,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly (Break Part)",
+          "values": {
+            "cut": 65,
+            "impact": 65,
+            "shot": 55,
+            "fire": 15,
+            "water": 45,
+            "ice": 0,
+            "thunder": 5,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "리오레이아",
+      "referenceName": "Rathian",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 7,
+      "palicoRows": 7,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "리오레이아 아종",
+      "referenceName": "Pink Rathian",
+      "legacyRows": 8,
+      "updatedRows": 8,
+      "referenceRows": 8,
+      "palicoRows": 8,
+      "legacyRowsWithAnyCompatibleVector": 8,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "리오레이아 희소종",
+      "referenceName": "Gold Rathian",
+      "legacyRows": 7,
+      "updatedRows": 9,
+      "referenceRows": 16,
+      "palicoRows": 9,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 19,
+            "impact": 19,
+            "shot": 15,
+            "fire": 0,
+            "water": 20,
+            "ice": 10,
+            "thunder": 30,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Break Part)",
+          "values": {
+            "cut": 55,
+            "impact": 50,
+            "shot": 40,
+            "fire": 0,
+            "water": 10,
+            "ice": 5,
+            "thunder": 15,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [],
+      "status": "verified_patch_applied_additional_review_required"
+    },
+    {
+      "monster": "리오레우스",
+      "referenceName": "Rathalos",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 7,
+      "palicoRows": 7,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "리오레우스 아종",
+      "referenceName": "Azure Rathalos",
+      "legacyRows": 8,
+      "updatedRows": 8,
+      "referenceRows": 8,
+      "palicoRows": 8,
+      "legacyRowsWithAnyCompatibleVector": 8,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "리오레우스 희소종",
+      "referenceName": "Silver Rathalos",
+      "legacyRows": 7,
+      "updatedRows": 9,
+      "referenceRows": 16,
+      "palicoRows": 9,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 18,
+            "impact": 18,
+            "shot": 15,
+            "fire": 0,
+            "water": 35,
+            "ice": 20,
+            "thunder": 30,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Break Part)",
+          "values": {
+            "cut": 45,
+            "impact": 45,
+            "shot": 30,
+            "fire": 0,
+            "water": 15,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [],
+      "status": "verified_patch_applied_additional_review_required"
+    },
+    {
+      "monster": "티가렉스",
+      "referenceName": "Tigrex",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 14,
+      "palicoRows": 14,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "티가렉스 아종",
+      "referenceName": "Brute Tigrex",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 14,
+      "palicoRows": 14,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "티가렉스 희소종",
+      "referenceName": "Molten Tigrex",
+      "legacyRows": 7,
+      "updatedRows": 10,
+      "referenceRows": 16,
+      "palicoRows": 16,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 20,
+            "impact": 20,
+            "shot": 30,
+            "fire": 0,
+            "water": 15,
+            "ice": 10,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Claw",
+          "values": {
+            "cut": 25,
+            "impact": 25,
+            "shot": 30,
+            "fire": 0,
+            "water": 15,
+            "ice": 10,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Enraged)",
+          "values": {
+            "cut": 63,
+            "impact": 66,
+            "shot": 60,
+            "fire": 0,
+            "water": 25,
+            "ice": 20,
+            "thunder": 5,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Claw (Enraged)",
+          "values": {
+            "cut": 66,
+            "impact": 63,
+            "shot": 70,
+            "fire": 0,
+            "water": 25,
+            "ice": 20,
+            "thunder": 5,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Claw (Enraged)",
+          "values": {
+            "cut": 66,
+            "impact": 63,
+            "shot": 70,
+            "fire": 0,
+            "water": 25,
+            "ice": 20,
+            "thunder": 5,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "verified_patch_applied_additional_review_required"
+    },
+    {
+      "monster": "모노블로스",
+      "referenceName": "Monoblos",
+      "legacyRows": 8,
+      "updatedRows": 8,
+      "referenceRows": 8,
+      "palicoRows": 8,
+      "legacyRowsWithAnyCompatibleVector": 8,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "모노블로스 아종",
+      "referenceName": "White Monoblos",
+      "legacyRows": 8,
+      "updatedRows": 8,
+      "referenceRows": 8,
+      "palicoRows": 8,
+      "legacyRowsWithAnyCompatibleVector": 8,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "디아블로스",
+      "referenceName": "Diablos",
+      "legacyRows": 8,
+      "updatedRows": 8,
+      "referenceRows": 8,
+      "palicoRows": 8,
+      "legacyRowsWithAnyCompatibleVector": 8,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "디아블로스 아종",
+      "referenceName": "Black Diablos",
+      "legacyRows": 8,
+      "updatedRows": 8,
+      "referenceRows": 8,
+      "palicoRows": 8,
+      "legacyRowsWithAnyCompatibleVector": 8,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "셀레기오스",
+      "referenceName": "Seregios",
+      "legacyRows": 8,
+      "updatedRows": 8,
+      "referenceRows": 16,
+      "palicoRows": 9,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [
+        "꼬리"
+      ],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 30,
+            "impact": 30,
+            "shot": 30,
+            "fire": 0,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 30,
+            "impact": 30,
+            "shot": 30,
+            "fire": 0,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "아캄토름",
+      "referenceName": "Akantor",
+      "legacyRows": 5,
+      "updatedRows": 5,
+      "referenceRows": 14,
+      "palicoRows": 14,
+      "legacyRowsWithAnyCompatibleVector": 5,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Belly",
+          "values": {
+            "cut": 35,
+            "impact": 40,
+            "shot": 30,
+            "fire": 0,
+            "water": 5,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back",
+          "values": {
+            "cut": 20,
+            "impact": 25,
+            "shot": 30,
+            "fire": 0,
+            "water": 5,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly (Break Part)",
+          "values": {
+            "cut": 45,
+            "impact": 50,
+            "shot": 30,
+            "fire": 10,
+            "water": 25,
+            "ice": 10,
+            "thunder": 30,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back (Break Part)",
+          "values": {
+            "cut": 40,
+            "impact": 35,
+            "shot": 40,
+            "fire": 0,
+            "water": 15,
+            "ice": 5,
+            "thunder": 15,
+            "dragon": 25
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Belly",
+          "values": {
+            "cut": 35,
+            "impact": 40,
+            "shot": 30,
+            "fire": 0,
+            "water": 5,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back",
+          "values": {
+            "cut": 20,
+            "impact": 25,
+            "shot": 30,
+            "fire": 0,
+            "water": 5,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly (Break Part)",
+          "values": {
+            "cut": 45,
+            "impact": 50,
+            "shot": 30,
+            "fire": 10,
+            "water": 25,
+            "ice": 10,
+            "thunder": 30,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back (Break Part)",
+          "values": {
+            "cut": 40,
+            "impact": 35,
+            "shot": 40,
+            "fire": 0,
+            "water": 15,
+            "ice": 5,
+            "thunder": 15,
+            "dragon": 25
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "우캄루바스",
+      "referenceName": "Ukanlos",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 14,
+      "palicoRows": 14,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "진오우거",
+      "referenceName": "Zinogre",
+      "legacyRows": 5,
+      "updatedRows": 8,
+      "referenceRows": 16,
+      "palicoRows": 16,
+      "legacyRowsWithAnyCompatibleVector": 5,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Back",
+          "values": {
+            "cut": 45,
+            "impact": 40,
+            "shot": 35,
+            "fire": 10,
+            "water": 20,
+            "ice": 25,
+            "thunder": 0,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Legs",
+          "values": {
+            "cut": 45,
+            "impact": 45,
+            "shot": 35,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 0,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Thigh",
+          "values": {
+            "cut": 44,
+            "impact": 44,
+            "shot": 30,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 0,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back (Charged)",
+          "values": {
+            "cut": 70,
+            "impact": 65,
+            "shot": 55,
+            "fire": 15,
+            "water": 25,
+            "ice": 30,
+            "thunder": 0,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Legs (Charged)",
+          "values": {
+            "cut": 50,
+            "impact": 50,
+            "shot": 40,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 0,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Thigh (Charged)",
+          "values": {
+            "cut": 45,
+            "impact": 45,
+            "shot": 35,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 0,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [],
+      "status": "verified_patch_applied_additional_review_required"
+    },
+    {
+      "monster": "진오우거 아종",
+      "referenceName": "Stygian Zinogre",
+      "legacyRows": 6,
+      "updatedRows": 8,
+      "referenceRows": 16,
+      "palicoRows": 16,
+      "legacyRowsWithAnyCompatibleVector": 6,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 63,
+            "impact": 63,
+            "shot": 55,
+            "fire": 10,
+            "water": 20,
+            "ice": 10,
+            "thunder": 20,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back",
+          "values": {
+            "cut": 45,
+            "impact": 40,
+            "shot": 35,
+            "fire": 15,
+            "water": 15,
+            "ice": 15,
+            "thunder": 20,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Charged)",
+          "values": {
+            "cut": 55,
+            "impact": 55,
+            "shot": 55,
+            "fire": 15,
+            "water": 25,
+            "ice": 15,
+            "thunder": 30,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back (Charged)",
+          "values": {
+            "cut": 70,
+            "impact": 65,
+            "shot": 55,
+            "fire": 0,
+            "water": 0,
+            "ice": 0,
+            "thunder": 0,
+            "dragon": 0
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [],
+      "status": "verified_patch_applied_additional_review_required"
+    },
+    {
+      "monster": "키린",
+      "referenceName": "Kirin",
+      "legacyRows": 4,
+      "updatedRows": 4,
+      "referenceRows": 8,
+      "palicoRows": 8,
+      "legacyRowsWithAnyCompatibleVector": 4,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "키린 아종",
+      "referenceName": "Oroshi Kirin",
+      "legacyRows": 4,
+      "updatedRows": 4,
+      "referenceRows": 8,
+      "palicoRows": 8,
+      "legacyRowsWithAnyCompatibleVector": 4,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "샤가르마가라",
+      "referenceName": "Shagaru Magala",
+      "legacyRows": 8,
+      "updatedRows": 8,
+      "referenceRows": 16,
+      "palicoRows": 9,
+      "legacyRowsWithAnyCompatibleVector": 8,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "크샬다오라",
+      "referenceName": "Kushala Daora",
+      "legacyRows": 4,
+      "updatedRows": 8,
+      "referenceRows": 16,
+      "palicoRows": 16,
+      "legacyRowsWithAnyCompatibleVector": 4,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 50,
+            "impact": 45,
+            "shot": 40,
+            "fire": 10,
+            "water": 5,
+            "ice": 0,
+            "thunder": 30,
+            "dragon": 35
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly",
+          "values": {
+            "cut": 35,
+            "impact": 50,
+            "shot": 25,
+            "fire": 10,
+            "water": 5,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs",
+          "values": {
+            "cut": 35,
+            "impact": 30,
+            "shot": 20,
+            "fire": 10,
+            "water": 5,
+            "ice": 0,
+            "thunder": 20,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Legs",
+          "values": {
+            "cut": 35,
+            "impact": 35,
+            "shot": 25,
+            "fire": 10,
+            "water": 5,
+            "ice": 0,
+            "thunder": 15,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Wind Barriered)",
+          "values": {
+            "cut": 45,
+            "impact": 40,
+            "shot": 35,
+            "fire": 15,
+            "water": 5,
+            "ice": 0,
+            "thunder": 35,
+            "dragon": 40
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Belly (Wind Barriered)",
+          "values": {
+            "cut": 25,
+            "impact": 40,
+            "shot": 25,
+            "fire": 5,
+            "water": 0,
+            "ice": 0,
+            "thunder": 20,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Wind Barriered)",
+          "values": {
+            "cut": 30,
+            "impact": 25,
+            "shot": 20,
+            "fire": 5,
+            "water": 0,
+            "ice": 0,
+            "thunder": 25,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Legs (Wind Barriered)",
+          "values": {
+            "cut": 30,
+            "impact": 30,
+            "shot": 25,
+            "fire": 5,
+            "water": 0,
+            "ice": 0,
+            "thunder": 20,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Wing (Wind Barriered)",
+          "values": {
+            "cut": 20,
+            "impact": 15,
+            "shot": 20,
+            "fire": 5,
+            "water": 0,
+            "ice": 0,
+            "thunder": 20,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [],
+      "status": "verified_patch_applied_additional_review_required"
+    },
+    {
+      "monster": "녹슨크샬다오라",
+      "referenceName": "Rusted Kushala Daora",
+      "legacyRows": 6,
+      "updatedRows": 8,
+      "referenceRows": 16,
+      "palicoRows": 16,
+      "legacyRowsWithAnyCompatibleVector": 6,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 45,
+            "impact": 45,
+            "shot": 35,
+            "fire": 5,
+            "water": 35,
+            "ice": 0,
+            "thunder": 5,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Neck",
+          "values": {
+            "cut": 40,
+            "impact": 35,
+            "shot": 25,
+            "fire": 0,
+            "water": 30,
+            "ice": 0,
+            "thunder": 5,
+            "dragon": 25
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Wind Barriered)",
+          "values": {
+            "cut": 40,
+            "impact": 40,
+            "shot": 30,
+            "fire": 10,
+            "water": 40,
+            "ice": 0,
+            "thunder": 5,
+            "dragon": 35
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Neck (Wind Barriered)",
+          "values": {
+            "cut": 35,
+            "impact": 30,
+            "shot": 20,
+            "fire": 5,
+            "water": 35,
+            "ice": 0,
+            "thunder": 5,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Wing (Wind Barriered)",
+          "values": {
+            "cut": 20,
+            "impact": 15,
+            "shot": 20,
+            "fire": 0,
+            "water": 20,
+            "ice": 0,
+            "thunder": 0,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Wing (Wind Barriered)",
+          "values": {
+            "cut": 20,
+            "impact": 15,
+            "shot": 20,
+            "fire": 0,
+            "water": 20,
+            "ice": 0,
+            "thunder": 0,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "verified_patch_applied_additional_review_required"
+    },
+    {
+      "monster": "테오·테스카토르",
+      "referenceName": "Teostra",
+      "legacyRows": 6,
+      "updatedRows": 7,
+      "referenceRows": 14,
+      "palicoRows": 14,
+      "legacyRowsWithAnyCompatibleVector": 6,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 50,
+            "impact": 50,
+            "shot": 45,
+            "fire": 0,
+            "water": 25,
+            "ice": 15,
+            "thunder": 10,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Enraged)",
+          "values": {
+            "cut": 60,
+            "impact": 55,
+            "shot": 50,
+            "fire": 0,
+            "water": 15,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 25
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [],
+      "status": "verified_patch_applied_additional_review_required"
+    },
+    {
+      "monster": "오나즈치",
+      "referenceName": "Chameleos",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 14,
+      "palicoRows": 14,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "다렌·모란",
+      "referenceName": "Dah'ren Mohran",
+      "legacyRows": 7,
+      "updatedRows": 7,
+      "referenceRows": 14,
+      "palicoRows": 8,
+      "legacyRowsWithAnyCompatibleVector": 7,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "다라·아마듈라",
+      "referenceName": "Dalamadur",
+      "legacyRows": 4,
+      "updatedRows": 4,
+      "referenceRows": 27,
+      "palicoRows": 23,
+      "legacyRowsWithAnyCompatibleVector": 4,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 67,
+            "impact": 67,
+            "shot": 50,
+            "fire": 10,
+            "water": 10,
+            "ice": 20,
+            "thunder": 20,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Blade/Thorn",
+          "values": {
+            "cut": 67,
+            "impact": 67,
+            "shot": 45,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Breast",
+          "values": {
+            "cut": 17,
+            "impact": 17,
+            "shot": 20,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs",
+          "values": {
+            "cut": 17,
+            "impact": 17,
+            "shot": 20,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Uppermost Lower Body",
+          "values": {
+            "cut": 33,
+            "impact": 33,
+            "shot": 15,
+            "fire": 5,
+            "water": 5,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 63,
+            "impact": 63,
+            "shot": 15,
+            "fire": 5,
+            "water": 10,
+            "ice": 20,
+            "thunder": 20,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Break Part)",
+          "values": {
+            "cut": 90,
+            "impact": 90,
+            "shot": 50,
+            "fire": 10,
+            "water": 10,
+            "ice": 20,
+            "thunder": 20,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Blade/Thorn (Break Part)",
+          "values": {
+            "cut": 90,
+            "impact": 90,
+            "shot": 50,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 40
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Breast (Break Part)",
+          "values": {
+            "cut": 24,
+            "impact": 24,
+            "shot": 20,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Break Part)",
+          "values": {
+            "cut": 58,
+            "impact": 58,
+            "shot": 20,
+            "fire": 5,
+            "water": 5,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 25
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Break Part)",
+          "values": {
+            "cut": 66,
+            "impact": 66,
+            "shot": 10,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Enraged)",
+          "values": {
+            "cut": 55,
+            "impact": 55,
+            "shot": 30,
+            "fire": 0,
+            "water": 0,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Enraged)",
+          "values": {
+            "cut": 55,
+            "impact": 55,
+            "shot": 15,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Enraged)",
+          "values": {
+            "cut": 33,
+            "impact": 33,
+            "shot": 10,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 67,
+            "impact": 67,
+            "shot": 50,
+            "fire": 10,
+            "water": 10,
+            "ice": 20,
+            "thunder": 20,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Blade/Thorn",
+          "values": {
+            "cut": 67,
+            "impact": 67,
+            "shot": 45,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Breast",
+          "values": {
+            "cut": 17,
+            "impact": 17,
+            "shot": 20,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs",
+          "values": {
+            "cut": 17,
+            "impact": 17,
+            "shot": 20,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Uppermost Lower Body",
+          "values": {
+            "cut": 33,
+            "impact": 33,
+            "shot": 15,
+            "fire": 5,
+            "water": 5,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 63,
+            "impact": 63,
+            "shot": 15,
+            "fire": 5,
+            "water": 10,
+            "ice": 20,
+            "thunder": 20,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Break Part)",
+          "values": {
+            "cut": 90,
+            "impact": 90,
+            "shot": 50,
+            "fire": 10,
+            "water": 10,
+            "ice": 20,
+            "thunder": 20,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Blade/Thorn (Break Part)",
+          "values": {
+            "cut": 90,
+            "impact": 90,
+            "shot": 50,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 40
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Breast (Break Part)",
+          "values": {
+            "cut": 24,
+            "impact": 24,
+            "shot": 20,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Break Part)",
+          "values": {
+            "cut": 58,
+            "impact": 58,
+            "shot": 20,
+            "fire": 5,
+            "water": 5,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 25
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Break Part)",
+          "values": {
+            "cut": 66,
+            "impact": 66,
+            "shot": 10,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Enraged)",
+          "values": {
+            "cut": 55,
+            "impact": 55,
+            "shot": 30,
+            "fire": 0,
+            "water": 0,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Enraged)",
+          "values": {
+            "cut": 55,
+            "impact": 55,
+            "shot": 15,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Enraged)",
+          "values": {
+            "cut": 33,
+            "impact": 33,
+            "shot": 10,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "다라·아마듈라 아종",
+      "referenceName": "Shah Dalamadur",
+      "legacyRows": 5,
+      "updatedRows": 5,
+      "referenceRows": 27,
+      "palicoRows": 23,
+      "legacyRowsWithAnyCompatibleVector": 5,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 10,
+            "impact": 17,
+            "shot": 10,
+            "fire": 10,
+            "water": 10,
+            "ice": 20,
+            "thunder": 20,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Blade/Thorn",
+          "values": {
+            "cut": 10,
+            "impact": 17,
+            "shot": 10,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs",
+          "values": {
+            "cut": 10,
+            "impact": 17,
+            "shot": 10,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 63,
+            "impact": 63,
+            "shot": 15,
+            "fire": 5,
+            "water": 10,
+            "ice": 20,
+            "thunder": 20,
+            "dragon": 25
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Break Part)",
+          "values": {
+            "cut": 75,
+            "impact": 75,
+            "shot": 56,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Blade/Thorn (Break Part)",
+          "values": {
+            "cut": 75,
+            "impact": 75,
+            "shot": 56,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 40
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Breast (Break Part)",
+          "values": {
+            "cut": 75,
+            "impact": 75,
+            "shot": 56,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 40
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Break Part)",
+          "values": {
+            "cut": 75,
+            "impact": 75,
+            "shot": 56,
+            "fire": 5,
+            "water": 5,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 25
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Break Part)",
+          "values": {
+            "cut": 66,
+            "impact": 66,
+            "shot": 10,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Enraged)",
+          "values": {
+            "cut": 20,
+            "impact": 30,
+            "shot": 30,
+            "fire": 0,
+            "water": 0,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Breast (Enraged)",
+          "values": {
+            "cut": 20,
+            "impact": 30,
+            "shot": 30,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Enraged)",
+          "values": {
+            "cut": 20,
+            "impact": 30,
+            "shot": 30,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Enraged)",
+          "values": {
+            "cut": 33,
+            "impact": 33,
+            "shot": 10,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 10,
+            "impact": 17,
+            "shot": 10,
+            "fire": 10,
+            "water": 10,
+            "ice": 20,
+            "thunder": 20,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Blade/Thorn",
+          "values": {
+            "cut": 10,
+            "impact": 17,
+            "shot": 10,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 30
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs",
+          "values": {
+            "cut": 10,
+            "impact": 17,
+            "shot": 10,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail",
+          "values": {
+            "cut": 63,
+            "impact": 63,
+            "shot": 15,
+            "fire": 5,
+            "water": 10,
+            "ice": 20,
+            "thunder": 20,
+            "dragon": 25
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Break Part)",
+          "values": {
+            "cut": 75,
+            "impact": 75,
+            "shot": 56,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Blade/Thorn (Break Part)",
+          "values": {
+            "cut": 75,
+            "impact": 75,
+            "shot": 56,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 40
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Breast (Break Part)",
+          "values": {
+            "cut": 75,
+            "impact": 75,
+            "shot": 56,
+            "fire": 10,
+            "water": 10,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 40
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Break Part)",
+          "values": {
+            "cut": 75,
+            "impact": 75,
+            "shot": 56,
+            "fire": 5,
+            "water": 5,
+            "ice": 15,
+            "thunder": 15,
+            "dragon": 25
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Break Part)",
+          "values": {
+            "cut": 66,
+            "impact": 66,
+            "shot": 10,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Head (Enraged)",
+          "values": {
+            "cut": 20,
+            "impact": 30,
+            "shot": 30,
+            "fire": 0,
+            "water": 0,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Breast (Enraged)",
+          "values": {
+            "cut": 20,
+            "impact": 30,
+            "shot": 30,
+            "fire": 0,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Enraged)",
+          "values": {
+            "cut": 20,
+            "impact": 30,
+            "shot": 30,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Tail (Enraged)",
+          "values": {
+            "cut": 33,
+            "impact": 33,
+            "shot": 10,
+            "fire": 5,
+            "water": 5,
+            "ice": 10,
+            "thunder": 10,
+            "dragon": 15
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "고그마지오스",
+      "referenceName": "Gogmazios",
+      "legacyRows": 4,
+      "updatedRows": 8,
+      "referenceRows": 6,
+      "palicoRows": 14,
+      "legacyRowsWithAnyCompatibleVector": 4,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 23,
+            "impact": 27,
+            "shot": 30,
+            "fire": 20,
+            "water": 0,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 60
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Wing",
+          "values": {
+            "cut": 22,
+            "impact": 23,
+            "shot": 25,
+            "fire": 25,
+            "water": 0,
+            "ice": 10,
+            "thunder": 0,
+            "dragon": 40
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Tail Tip",
+          "values": {
+            "cut": 22,
+            "impact": 25,
+            "shot": 25,
+            "fire": 20,
+            "water": 0,
+            "ice": 0,
+            "thunder": 5,
+            "dragon": 10
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Breast",
+          "values": {
+            "cut": 23,
+            "impact": 25,
+            "shot": 30,
+            "fire": 15,
+            "water": 0,
+            "ice": 5,
+            "thunder": 0,
+            "dragon": 10
+          },
+          "alsoInPalico": false
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 23,
+            "impact": 27,
+            "shot": 30,
+            "fire": 20,
+            "water": 0,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 60
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Wing",
+          "values": {
+            "cut": 22,
+            "impact": 23,
+            "shot": 25,
+            "fire": 25,
+            "water": 0,
+            "ice": 10,
+            "thunder": 0,
+            "dragon": 40
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Tail Tip",
+          "values": {
+            "cut": 22,
+            "impact": 25,
+            "shot": 25,
+            "fire": 20,
+            "water": 0,
+            "ice": 0,
+            "thunder": 5,
+            "dragon": 10
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Breast",
+          "values": {
+            "cut": 23,
+            "impact": 25,
+            "shot": 30,
+            "fire": 15,
+            "water": 0,
+            "ice": 5,
+            "thunder": 0,
+            "dragon": 10
+          },
+          "alsoInPalico": false
+        }
+      ],
+      "status": "verified_patch_applied_additional_review_required"
+    },
+    {
+      "monster": "고어·마가라",
+      "referenceName": "Gore Magala",
+      "legacyRows": 8,
+      "updatedRows": 8,
+      "referenceRows": 16,
+      "palicoRows": 16,
+      "legacyRowsWithAnyCompatibleVector": 8,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "혼돈에 신음하는 고어·마가라",
+      "referenceName": "Chaotic Gore Magala",
+      "legacyRows": 8,
+      "updatedRows": 8,
+      "referenceRows": 16,
+      "palicoRows": 16,
+      "legacyRowsWithAnyCompatibleVector": 8,
+      "legacyUnmatchedParts": [],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Winglegs (Virused)",
+          "values": {
+            "cut": 35,
+            "impact": 35,
+            "shot": 35,
+            "fire": 25,
+            "water": 0,
+            "ice": 5,
+            "thunder": 15,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Virused)",
+          "values": {
+            "cut": 45,
+            "impact": 45,
+            "shot": 40,
+            "fire": 10,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Legs (Virused)",
+          "values": {
+            "cut": 42,
+            "impact": 42,
+            "shot": 50,
+            "fire": 10,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Winglegs (Virused)",
+          "values": {
+            "cut": 35,
+            "impact": 35,
+            "shot": 35,
+            "fire": 25,
+            "water": 0,
+            "ice": 5,
+            "thunder": 15,
+            "dragon": 10
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Front Legs (Virused)",
+          "values": {
+            "cut": 45,
+            "impact": 45,
+            "shot": 40,
+            "fire": 10,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        },
+        {
+          "referencePart": "Back Legs (Virused)",
+          "values": {
+            "cut": 42,
+            "impact": 42,
+            "shot": 50,
+            "fire": 10,
+            "water": 0,
+            "ice": 5,
+            "thunder": 5,
+            "dragon": 5
+          },
+          "alsoInPalico": true
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "밀라보레아스 (흑룡)",
+      "referenceName": "Fatalis",
+      "legacyRows": 9,
+      "updatedRows": 9,
+      "referenceRows": 7,
+      "palicoRows": 7,
+      "legacyRowsWithAnyCompatibleVector": 0,
+      "legacyUnmatchedParts": [
+        "머리",
+        "목",
+        "등",
+        "날개",
+        "가슴",
+        "배",
+        "팔",
+        "다리",
+        "꼬리"
+      ],
+      "legacyStateVectorCandidates": [
+        {
+          "referencePart": "Face",
+          "values": {
+            "cut": 80,
+            "impact": 75,
+            "shot": 45,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 80
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Neck",
+          "values": {
+            "cut": 30,
+            "impact": 25,
+            "shot": 25,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 30
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Chest",
+          "values": {
+            "cut": 30,
+            "impact": 15,
+            "shot": 20,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 10
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 50,
+            "impact": 55,
+            "shot": 30,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 50
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Back/Tail",
+          "values": {
+            "cut": 10,
+            "impact": 20,
+            "shot": 20,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 10
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Back Legs",
+          "values": {
+            "cut": 20,
+            "impact": 20,
+            "shot": 20,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Wing",
+          "values": {
+            "cut": 30,
+            "impact": 25,
+            "shot": 20,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 10
+          },
+          "alsoInPalico": false
+        }
+      ],
+      "remainingStateVectorCandidates": [
+        {
+          "referencePart": "Face",
+          "values": {
+            "cut": 80,
+            "impact": 75,
+            "shot": 45,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 80
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Neck",
+          "values": {
+            "cut": 30,
+            "impact": 25,
+            "shot": 25,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 30
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Chest",
+          "values": {
+            "cut": 30,
+            "impact": 15,
+            "shot": 20,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 10
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Head",
+          "values": {
+            "cut": 50,
+            "impact": 55,
+            "shot": 30,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 50
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Back/Tail",
+          "values": {
+            "cut": 10,
+            "impact": 20,
+            "shot": 20,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 10
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Back Legs",
+          "values": {
+            "cut": 20,
+            "impact": 20,
+            "shot": 20,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 20
+          },
+          "alsoInPalico": false
+        },
+        {
+          "referencePart": "Wing",
+          "values": {
+            "cut": 30,
+            "impact": 25,
+            "shot": 20,
+            "fire": 15,
+            "water": 5,
+            "ice": 5,
+            "thunder": 10,
+            "dragon": 10
+          },
+          "alsoInPalico": false
+        }
+      ],
+      "status": "screened_numeric_only"
+    },
+    {
+      "monster": "밀라보레아스 (홍룡)",
+      "referenceName": "Crimson Fatalis",
+      "legacyRows": 9,
+      "updatedRows": 9,
+      "referenceRows": 0,
+      "palicoRows": 0,
+      "legacyRowsWithAnyCompatibleVector": 0,
+      "legacyUnmatchedParts": [
+        "머리",
+        "목",
+        "등",
+        "날개",
+        "가슴",
+        "배",
+        "팔",
+        "다리",
+        "꼬리"
+      ],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "reference_missing"
+    },
+    {
+      "monster": "밀라보레아스 (홍염룡)",
+      "referenceName": null,
+      "legacyRows": 9,
+      "updatedRows": 9,
+      "referenceRows": 0,
+      "palicoRows": 0,
+      "legacyRowsWithAnyCompatibleVector": 0,
+      "legacyUnmatchedParts": [
+        "머리",
+        "목",
+        "등",
+        "날개",
+        "가슴",
+        "배",
+        "팔",
+        "다리",
+        "꼬리"
+      ],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "reference_missing"
+    },
+    {
+      "monster": "밀라보레아스 (선조룡)",
+      "referenceName": "White Fatalis",
+      "legacyRows": 9,
+      "updatedRows": 9,
+      "referenceRows": 0,
+      "palicoRows": 0,
+      "legacyRowsWithAnyCompatibleVector": 0,
+      "legacyUnmatchedParts": [
+        "머리",
+        "목",
+        "등",
+        "날개",
+        "가슴",
+        "배",
+        "팔",
+        "다리",
+        "꼬리"
+      ],
+      "legacyStateVectorCandidates": [],
+      "remainingStateVectorCandidates": [],
+      "status": "reference_missing"
+    }
+  ]
+}
