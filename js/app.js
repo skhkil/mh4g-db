@@ -1,3 +1,4 @@
+import {mountMealWorkbench} from "./meal-workbench.js?v=1-meal-v3-20261130";
 import {loadSimulatorData,loadFullData,loadItemReference,loadSkillReference,loadMonsterReference,loadMonsterReferencesFallback,loadArmorProgression,FULL_DATA_KEYS,classifyImported} from "./data-loader.js?v=0.7.29-hitzone-audit-hu0100-20261127";
 import {PARTS,PART_NAMES,slotsText,calculateBuild,searchBuilds} from "./engine.js?v=0.7.7-monster-filter1";
 import {enhanceRelicAppearance} from "./relic-enhancements.js?v=0.7.7-relic-attack-step3";
@@ -2488,7 +2489,7 @@ function renderMelodyTable(){
 
 function renderMealGrid(){
   const q=$("#mealSearch").value.trim().toLowerCase(),ing=$("#mealIngredientFilter").value;
-  const list=data.meals.filter(x=>(ing==="all"||x.ingredient1===ing||x.ingredient2===ing)&&(!q||`${x.ingredient1} ${x.ingredient2} ${x.method} ${x.effect} ${(x.skills||[]).join(" ")}`.toLowerCase().includes(q)));
+  const list=mountMealWorkbench(data.meals,renderMealGrid).filter(x=>(ing==="all"||x.ingredient1===ing||x.ingredient2===ing)&&(!q||`${x.ingredient1} ${x.ingredient2} ${x.method} ${x.effect} ${(x.skills||[]).join(" ")}`.toLowerCase().includes(q)));
   const grouped=new Map();
   for(const x of list){const k=`${x.ingredient1}+${x.ingredient2}`;if(!grouped.has(k))grouped.set(k,[]);grouped.get(k).push(x)}
   $("#mealGrid").innerHTML=[...grouped.entries()].map(([key,rows])=>`<section class="panel meal-card"><h3>${esc(key)}</h3><div class="meal-method-grid">${rows.map(x=>`<div class="meal-method"><strong>${esc(x.method)}</strong><span class="meal-effect">${esc(x.effect||"효과없음")}</span><small>${(x.skills||[]).map(esc).join(" · ")||"-"}</small></div>`).join("")}</div></section>`).join("")||'<div class="panel result-empty">검색 결과 없음</div>';
