@@ -1,0 +1,2795 @@
+{
+  "version": "0.7.32-dalamadur-g-rewards-20261203",
+  "monsterRewards": [
+    {
+      "id": "reward_hu0117_dalamadur_g_01",
+      "monster": "다라·아마듈라",
+      "method": "머리 갈무리",
+      "count": "2회",
+      "rank": "g",
+      "item": "사왕룡 두툼칼비늘",
+      "itemJa": "蛇王龍の厚剣鱗",
+      "probability": "80%",
+      "quantity": 1,
+      "part": "머리",
+      "acquisitionCategory": "carve",
+      "conditionNote": "머리 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_02",
+      "monster": "다라·아마듈라",
+      "method": "머리 갈무리",
+      "count": "2회",
+      "rank": "g",
+      "item": "사왕룡 예안",
+      "itemJa": "蛇王龍の睨眼",
+      "probability": "20%",
+      "quantity": 1,
+      "part": "머리",
+      "acquisitionCategory": "carve",
+      "conditionNote": "머리 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_03",
+      "monster": "다라·아마듈라",
+      "method": "상반신 갈무리",
+      "count": "4회",
+      "rank": "g",
+      "item": "사왕룡 두툼철가죽",
+      "itemJa": "蛇王龍の厚鋼皮",
+      "probability": "64%",
+      "quantity": 1,
+      "part": "상반신",
+      "acquisitionCategory": "carve",
+      "conditionNote": "상반신 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_04",
+      "monster": "다라·아마듈라",
+      "method": "상반신 갈무리",
+      "count": "4회",
+      "rank": "g",
+      "item": "사왕룡 중흉갑각",
+      "itemJa": "蛇王龍の重胸殻",
+      "probability": "12%",
+      "quantity": 1,
+      "part": "상반신",
+      "acquisitionCategory": "carve",
+      "conditionNote": "상반신 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_05",
+      "monster": "다라·아마듈라",
+      "method": "상반신 갈무리",
+      "count": "4회",
+      "rank": "g",
+      "item": "소용돌이뼈",
+      "itemJa": "渦巻骨",
+      "probability": "10%",
+      "quantity": 1,
+      "part": "상반신",
+      "acquisitionCategory": "carve",
+      "conditionNote": "상반신 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_06",
+      "monster": "다라·아마듈라",
+      "method": "상반신 갈무리",
+      "count": "4회",
+      "rank": "g",
+      "item": "사왕룡 강고리발톱",
+      "itemJa": "蛇王龍の剛鉤爪",
+      "probability": "8%",
+      "quantity": 1,
+      "part": "상반신",
+      "acquisitionCategory": "carve",
+      "conditionNote": "상반신 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_07",
+      "monster": "다라·아마듈라",
+      "method": "상반신 갈무리",
+      "count": "4회",
+      "rank": "g",
+      "item": "천검의 용옥",
+      "itemJa": "天剣の龍玉",
+      "probability": "4%",
+      "quantity": 1,
+      "part": "상반신",
+      "acquisitionCategory": "carve",
+      "conditionNote": "상반신 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_08",
+      "monster": "다라·아마듈라",
+      "method": "상반신 갈무리",
+      "count": "4회",
+      "rank": "g",
+      "item": "천검의 용신옥",
+      "itemJa": "天剣の龍神玉",
+      "probability": "2%",
+      "quantity": 1,
+      "part": "상반신",
+      "acquisitionCategory": "carve",
+      "conditionNote": "상반신 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_09",
+      "monster": "다라·아마듈라",
+      "method": "하반신 갈무리",
+      "count": "4회",
+      "rank": "g",
+      "item": "사왕룡 두툼미비늘",
+      "itemJa": "蛇王龍の厚尾鱗",
+      "probability": "46%",
+      "quantity": 1,
+      "part": "하반신",
+      "acquisitionCategory": "carve",
+      "conditionNote": "하반신 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_10",
+      "monster": "다라·아마듈라",
+      "method": "하반신 갈무리",
+      "count": "4회",
+      "rank": "g",
+      "item": "사왕룡 두툼철가죽",
+      "itemJa": "蛇王龍の厚鋼皮",
+      "probability": "30%",
+      "quantity": 1,
+      "part": "하반신",
+      "acquisitionCategory": "carve",
+      "conditionNote": "하반신 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_11",
+      "monster": "다라·아마듈라",
+      "method": "하반신 갈무리",
+      "count": "4회",
+      "rank": "g",
+      "item": "소용돌이뼈",
+      "itemJa": "渦巻骨",
+      "probability": "16%",
+      "quantity": 1,
+      "part": "하반신",
+      "acquisitionCategory": "carve",
+      "conditionNote": "하반신 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_12",
+      "monster": "다라·아마듈라",
+      "method": "하반신 갈무리",
+      "count": "4회",
+      "rank": "g",
+      "item": "천검의 용옥",
+      "itemJa": "天剣の龍玉",
+      "probability": "5%",
+      "quantity": 1,
+      "part": "하반신",
+      "acquisitionCategory": "carve",
+      "conditionNote": "하반신 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_13",
+      "monster": "다라·아마듈라",
+      "method": "하반신 갈무리",
+      "count": "4회",
+      "rank": "g",
+      "item": "천검의 용신옥",
+      "itemJa": "天剣の龍神玉",
+      "probability": "3%",
+      "quantity": 1,
+      "part": "하반신",
+      "acquisitionCategory": "carve",
+      "conditionNote": "하반신 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_14",
+      "monster": "다라·아마듈라",
+      "method": "꼬리 절단 갈무리",
+      "count": "1회",
+      "rank": "g",
+      "item": "사왕룡 중미갑각",
+      "itemJa": "蛇王龍の重尾殻",
+      "probability": "75%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "carve",
+      "conditionNote": "꼬리 절단 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_15",
+      "monster": "다라·아마듈라",
+      "method": "꼬리 절단 갈무리",
+      "count": "1회",
+      "rank": "g",
+      "item": "사왕룡 두툼칼비늘",
+      "itemJa": "蛇王龍の厚剣鱗",
+      "probability": "22%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "carve",
+      "conditionNote": "꼬리 절단 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_16",
+      "monster": "다라·아마듈라",
+      "method": "꼬리 절단 갈무리",
+      "count": "1회",
+      "rank": "g",
+      "item": "천검의 용신옥",
+      "itemJa": "天剣の龍神玉",
+      "probability": "3%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "carve",
+      "conditionNote": "꼬리 절단 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_17",
+      "monster": "다라·아마듈라",
+      "method": "운석 채굴",
+      "count": "1회",
+      "rank": "g",
+      "item": "흉성의 파편",
+      "itemJa": "凶星の破片",
+      "probability": "80%",
+      "quantity": 1,
+      "part": "운석",
+      "acquisitionCategory": "gather",
+      "conditionNote": "운석 공격 후 남은 잔해를 곡괭이로 채굴",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_18",
+      "monster": "다라·아마듈라",
+      "method": "운석 채굴",
+      "count": "1회",
+      "rank": "g",
+      "item": "코스모라이트광석",
+      "itemJa": "コスモライト 鉱 石",
+      "probability": "12%",
+      "quantity": 1,
+      "part": "운석",
+      "acquisitionCategory": "gather",
+      "conditionNote": "운석 공격 후 남은 잔해를 곡괭이로 채굴",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_19",
+      "monster": "다라·아마듈라",
+      "method": "운석 채굴",
+      "count": "1회",
+      "rank": "g",
+      "item": "퓨어크리스털",
+      "itemJa": "ピュアクリスタル",
+      "probability": "8%",
+      "quantity": 1,
+      "part": "운석",
+      "acquisitionCategory": "gather",
+      "conditionNote": "운석 공격 후 남은 잔해를 곡괭이로 채굴",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_20",
+      "monster": "다라·아마듈라",
+      "method": "머리 2회 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "사왕룡 예안",
+      "itemJa": "蛇王龍の睨眼",
+      "probability": "85%",
+      "quantity": 1,
+      "part": "머리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "머리 2회 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_21",
+      "monster": "다라·아마듈라",
+      "method": "머리 2회 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "천검의 용옥",
+      "itemJa": "天剣の龍玉",
+      "probability": "8%",
+      "quantity": 1,
+      "part": "머리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "머리 2회 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_22",
+      "monster": "다라·아마듈라",
+      "method": "머리 2회 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "천검의 용신옥",
+      "itemJa": "天剣の龍神玉",
+      "probability": "5%",
+      "quantity": 1,
+      "part": "머리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "머리 2회 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_23",
+      "monster": "다라·아마듈라",
+      "method": "머리 2회 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "사왕룡 예안×2",
+      "itemJa": "蛇王龍の睨眼",
+      "probability": "2%",
+      "quantity": 2,
+      "part": "머리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "머리 2회 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_24",
+      "monster": "다라·아마듈라",
+      "method": "흉부 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "사왕룡 중흉갑각",
+      "itemJa": "蛇王龍の重胸殻",
+      "probability": "70%",
+      "quantity": 1,
+      "part": "흉부",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "흉부 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_25",
+      "monster": "다라·아마듈라",
+      "method": "흉부 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "사왕룡 두툼칼비늘",
+      "itemJa": "蛇王龍の厚剣鱗",
+      "probability": "20%",
+      "quantity": 1,
+      "part": "흉부",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "흉부 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_26",
+      "monster": "다라·아마듈라",
+      "method": "흉부 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "고룡의 피×2",
+      "itemJa": "古龍の血",
+      "probability": "10%",
+      "quantity": 2,
+      "part": "흉부",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "흉부 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_27",
+      "monster": "다라·아마듈라",
+      "method": "등 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "사왕룡 큰부채비늘",
+      "itemJa": "蛇王龍の大扇刃",
+      "probability": "72%",
+      "quantity": 1,
+      "part": "등",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "등 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_28",
+      "monster": "다라·아마듈라",
+      "method": "등 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "사왕룡 두툼칼비늘",
+      "itemJa": "蛇王龍の厚剣鱗",
+      "probability": "16%",
+      "quantity": 1,
+      "part": "등",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "등 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_29",
+      "monster": "다라·아마듈라",
+      "method": "등 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "천검의 용옥",
+      "itemJa": "天剣の龍玉",
+      "probability": "6%",
+      "quantity": 1,
+      "part": "등",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "등 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_30",
+      "monster": "다라·아마듈라",
+      "method": "등 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "천검의 용신옥",
+      "itemJa": "天剣の龍神玉",
+      "probability": "4%",
+      "quantity": 1,
+      "part": "등",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "등 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_31",
+      "monster": "다라·아마듈라",
+      "method": "등 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "사왕룡 큰부채비늘×2",
+      "itemJa": "蛇王龍の大扇刃",
+      "probability": "2%",
+      "quantity": 2,
+      "part": "등",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "등 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_32",
+      "monster": "다라·아마듈라",
+      "method": "양쪽 앞다리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "사왕룡 강고리발톱",
+      "itemJa": "蛇王龍の剛鉤爪",
+      "probability": "78%",
+      "quantity": 1,
+      "part": "앞다리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "양쪽 앞다리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_33",
+      "monster": "다라·아마듈라",
+      "method": "양쪽 앞다리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "사왕룡 두툼칼비늘",
+      "itemJa": "蛇王龍の厚剣鱗",
+      "probability": "20%",
+      "quantity": 1,
+      "part": "앞다리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "양쪽 앞다리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_34",
+      "monster": "다라·아마듈라",
+      "method": "양쪽 앞다리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "사왕룡 강고리발톱×2",
+      "itemJa": "蛇王龍の剛鉤爪",
+      "probability": "2%",
+      "quantity": 2,
+      "part": "앞다리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "양쪽 앞다리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_35",
+      "monster": "다라·아마듈라",
+      "method": "뒷다리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "사왕룡 두툼미비늘",
+      "itemJa": "蛇王龍の厚尾鱗",
+      "probability": "45%",
+      "quantity": 1,
+      "part": "뒷다리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "뒷다리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_36",
+      "monster": "다라·아마듈라",
+      "method": "뒷다리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "소용돌이뼈×2",
+      "itemJa": "渦巻骨",
+      "probability": "30%",
+      "quantity": 2,
+      "part": "뒷다리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "뒷다리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_37",
+      "monster": "다라·아마듈라",
+      "method": "뒷다리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "사왕룡 두툼칼비늘",
+      "itemJa": "蛇王龍の厚剣鱗",
+      "probability": "25%",
+      "quantity": 1,
+      "part": "뒷다리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "뒷다리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_38",
+      "monster": "다라·아마듈라",
+      "method": "하반신 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "사왕룡 중미갑각",
+      "itemJa": "蛇王龍の重尾殻",
+      "probability": "68%",
+      "quantity": 1,
+      "part": "하반신",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "하반신 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_39",
+      "monster": "다라·아마듈라",
+      "method": "하반신 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "사왕룡 두툼미비늘×2",
+      "itemJa": "蛇王龍の厚尾鱗",
+      "probability": "20%",
+      "quantity": 2,
+      "part": "하반신",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "하반신 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_40",
+      "monster": "다라·아마듈라",
+      "method": "하반신 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "소용돌이뼈×2",
+      "itemJa": "渦巻骨",
+      "probability": "10%",
+      "quantity": 2,
+      "part": "하반신",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "하반신 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_dalamadur_g_41",
+      "monster": "다라·아마듈라",
+      "method": "하반신 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "사왕룡 중미갑각×2",
+      "itemJa": "蛇王龍の重尾殻",
+      "probability": "2%",
+      "quantity": 2,
+      "part": "하반신",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "하반신 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    }
+  ],
+  "items": [
+    {
+      "id": "item_dalamadur_tail_shell_g_hu0117",
+      "name": "사왕룡 중미갑각",
+      "nameJa": "蛇王龍の重尾殻",
+      "nameEn": "Dalam Tail Shell+",
+      "rare": 8,
+      "maxStack": 99,
+      "buyPrice": "-",
+      "sellPrice": "20000z",
+      "acquire": "몬스터·퀘스트",
+      "availability": "G급",
+      "note": "한국어 명칭은 기존 미갑각/아종 중미갑각 표기 기준의 잠정 번역. 한국판 원문 미확인.",
+      "source": "https://monsterhunter.fandom.com/wiki/MH4U%3A_Monster_Material_List",
+      "itemType": "Flesh"
+    }
+  ],
+  "itemAcquireAdditions": {
+    "item_mh4u_1055": [
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "머리 갈무리",
+        "rank": "g",
+        "probability": "80%",
+        "count": "2회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "꼬리 절단 갈무리",
+        "rank": "g",
+        "probability": "22%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "흉부 파괴 보수",
+        "rank": "g",
+        "probability": "20%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "등 파괴 보수",
+        "rank": "g",
+        "probability": "16%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "양쪽 앞다리 파괴 보수",
+        "rank": "g",
+        "probability": "20%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "뒷다리 파괴 보수",
+        "rank": "g",
+        "probability": "25%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "quest",
+        "id": "event-g-073",
+        "name": "천검산의 왕",
+        "questType": "event",
+        "level": "G★3",
+        "location": "천검산",
+        "objective": "다라 아마듈라 토벌",
+        "source": "https://monhammer.com/archives/9781.html"
+      }
+    ],
+    "item_mh4u_1051": [
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "머리 갈무리",
+        "rank": "g",
+        "probability": "20%",
+        "count": "2회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "머리 2회 파괴 보수",
+        "rank": "g",
+        "probability": "85%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "머리 2회 파괴 보수",
+        "rank": "g",
+        "probability": "2%",
+        "count": "",
+        "quantity": 2,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_1048": [
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "상반신 갈무리",
+        "rank": "g",
+        "probability": "64%",
+        "count": "4회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "하반신 갈무리",
+        "rank": "g",
+        "probability": "30%",
+        "count": "4회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "quest",
+        "id": "event-g-073",
+        "name": "천검산의 왕",
+        "questType": "event",
+        "level": "G★3",
+        "location": "천검산",
+        "objective": "다라 아마듈라 토벌",
+        "source": "https://monhammer.com/archives/9781.html"
+      }
+    ],
+    "item_mh4u_1053": [
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "상반신 갈무리",
+        "rank": "g",
+        "probability": "12%",
+        "count": "4회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "흉부 파괴 보수",
+        "rank": "g",
+        "probability": "70%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_1062": [
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "상반신 갈무리",
+        "rank": "g",
+        "probability": "10%",
+        "count": "4회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "하반신 갈무리",
+        "rank": "g",
+        "probability": "16%",
+        "count": "4회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "뒷다리 파괴 보수",
+        "rank": "g",
+        "probability": "30%",
+        "count": "",
+        "quantity": 2,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "하반신 파괴 보수",
+        "rank": "g",
+        "probability": "10%",
+        "count": "",
+        "quantity": 2,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "quest",
+        "id": "event-g-073",
+        "name": "천검산의 왕",
+        "questType": "event",
+        "level": "G★3",
+        "location": "천검산",
+        "objective": "다라 아마듈라 토벌",
+        "source": "https://monhammer.com/archives/9781.html"
+      }
+    ],
+    "item_mh4u_1057": [
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "상반신 갈무리",
+        "rank": "g",
+        "probability": "8%",
+        "count": "4회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "양쪽 앞다리 파괴 보수",
+        "rank": "g",
+        "probability": "78%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "양쪽 앞다리 파괴 보수",
+        "rank": "g",
+        "probability": "2%",
+        "count": "",
+        "quantity": 2,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "quest",
+        "id": "event-g-073",
+        "name": "천검산의 왕",
+        "questType": "event",
+        "level": "G★3",
+        "location": "천검산",
+        "objective": "다라 아마듈라 토벌",
+        "source": "https://monhammer.com/archives/9781.html"
+      }
+    ],
+    "item_mh4u_1063": [
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "상반신 갈무리",
+        "rank": "g",
+        "probability": "4%",
+        "count": "4회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "하반신 갈무리",
+        "rank": "g",
+        "probability": "5%",
+        "count": "4회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "머리 2회 파괴 보수",
+        "rank": "g",
+        "probability": "8%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "등 파괴 보수",
+        "rank": "g",
+        "probability": "6%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "quest",
+        "id": "event-g-073",
+        "name": "천검산의 왕",
+        "questType": "event",
+        "level": "G★3",
+        "location": "천검산",
+        "objective": "다라 아마듈라 토벌",
+        "source": "https://monhammer.com/archives/9781.html"
+      }
+    ],
+    "item_mh4u_1064": [
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "상반신 갈무리",
+        "rank": "g",
+        "probability": "2%",
+        "count": "4회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "하반신 갈무리",
+        "rank": "g",
+        "probability": "3%",
+        "count": "4회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "꼬리 절단 갈무리",
+        "rank": "g",
+        "probability": "3%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "머리 2회 파괴 보수",
+        "rank": "g",
+        "probability": "5%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "등 파괴 보수",
+        "rank": "g",
+        "probability": "4%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "quest",
+        "id": "event-g-073",
+        "name": "천검산의 왕",
+        "questType": "event",
+        "level": "G★3",
+        "location": "천검산",
+        "objective": "다라 아마듈라 토벌",
+        "source": "https://monhammer.com/archives/9781.html"
+      }
+    ],
+    "item_mh4u_1050": [
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "하반신 갈무리",
+        "rank": "g",
+        "probability": "46%",
+        "count": "4회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "뒷다리 파괴 보수",
+        "rank": "g",
+        "probability": "45%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "하반신 파괴 보수",
+        "rank": "g",
+        "probability": "20%",
+        "count": "",
+        "quantity": 2,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "quest",
+        "id": "event-g-073",
+        "name": "천검산의 왕",
+        "questType": "event",
+        "level": "G★3",
+        "location": "천검산",
+        "objective": "다라 아마듈라 토벌",
+        "source": "https://monhammer.com/archives/9781.html"
+      }
+    ],
+    "item_dalamadur_tail_shell_g_hu0117": [
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "꼬리 절단 갈무리",
+        "rank": "g",
+        "probability": "75%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "하반신 파괴 보수",
+        "rank": "g",
+        "probability": "68%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "하반신 파괴 보수",
+        "rank": "g",
+        "probability": "2%",
+        "count": "",
+        "quantity": 2,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "quest",
+        "id": "event-g-073",
+        "name": "천검산의 왕",
+        "questType": "event",
+        "level": "G★3",
+        "location": "천검산",
+        "objective": "다라 아마듈라 토벌",
+        "source": "https://monhammer.com/archives/9781.html"
+      }
+    ],
+    "item_mh4u_1065": [
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "운석 채굴",
+        "rank": "g",
+        "probability": "80%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_b64ad25cc204": [
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "운석 채굴",
+        "rank": "g",
+        "probability": "12%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_d689931faa86": [
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "운석 채굴",
+        "rank": "g",
+        "probability": "8%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0329": [
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "흉부 파괴 보수",
+        "rank": "g",
+        "probability": "10%",
+        "count": "",
+        "quantity": 2,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "quest",
+        "id": "event-g-073",
+        "name": "천검산의 왕",
+        "questType": "event",
+        "level": "G★3",
+        "location": "천검산",
+        "objective": "다라 아마듈라 토벌",
+        "source": "https://monhammer.com/archives/9781.html"
+      }
+    ],
+    "item_mh4u_1061": [
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "등 파괴 보수",
+        "rank": "g",
+        "probability": "72%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "다라·아마듈라",
+        "method": "등 파괴 보수",
+        "rank": "g",
+        "probability": "2%",
+        "count": "",
+        "quantity": 2,
+        "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "quest",
+        "id": "event-g-073",
+        "name": "천검산의 왕",
+        "questType": "event",
+        "level": "G★3",
+        "location": "천검산",
+        "objective": "다라 아마듈라 토벌",
+        "source": "https://monhammer.com/archives/9781.html"
+      }
+    ],
+    "item_a024b69f3b5f": [
+      {
+        "type": "quest",
+        "id": "event-g-073",
+        "name": "천검산의 왕",
+        "questType": "event",
+        "level": "G★3",
+        "location": "천검산",
+        "objective": "다라 아마듈라 토벌",
+        "source": "https://monhammer.com/archives/9781.html"
+      }
+    ]
+  },
+  "itemIndex": {
+    "item_mh4u_1055": {
+      "acquire": 7,
+      "uses": 3
+    },
+    "item_mh4u_1051": {
+      "acquire": 7,
+      "uses": 17
+    },
+    "item_mh4u_1048": {
+      "acquire": 3,
+      "uses": 7
+    },
+    "item_mh4u_1053": {
+      "acquire": 2,
+      "uses": 2
+    },
+    "item_mh4u_1062": {
+      "acquire": 16,
+      "uses": 33
+    },
+    "item_mh4u_1057": {
+      "acquire": 4,
+      "uses": 8
+    },
+    "item_mh4u_1063": {
+      "acquire": 17,
+      "uses": 31
+    },
+    "item_mh4u_1064": {
+      "acquire": 12,
+      "uses": 24
+    },
+    "item_mh4u_1050": {
+      "acquire": 4,
+      "uses": 10
+    },
+    "item_dalamadur_tail_shell_g_hu0117": {
+      "acquire": 4,
+      "uses": 0
+    },
+    "item_mh4u_1065": {
+      "acquire": 3,
+      "uses": 30
+    },
+    "item_b64ad25cc204": {
+      "acquire": 4,
+      "uses": 80
+    },
+    "item_d689931faa86": {
+      "acquire": 23,
+      "uses": 104
+    },
+    "item_mh4u_0329": {
+      "acquire": 31,
+      "uses": 131
+    },
+    "item_mh4u_1061": {
+      "acquire": 3,
+      "uses": 8
+    },
+    "item_a024b69f3b5f": {
+      "acquire": 1,
+      "uses": 32
+    }
+  },
+  "monsterRef": {
+    "monster": "다라·아마듈라",
+    "items": [
+      {
+        "name": "사왕룡 갈고리발톱",
+        "id": "item_mh4u_1056"
+      },
+      {
+        "name": "사왕룡 강고리발톱",
+        "id": "item_mh4u_1057"
+      },
+      {
+        "name": "사왕룡 강철가죽",
+        "id": "item_mh4u_1047"
+      },
+      {
+        "name": "사왕룡 꼬리비늘",
+        "id": "item_mh4u_1049"
+      },
+      {
+        "name": "사왕룡 두툼미비늘",
+        "id": "item_mh4u_1050"
+      },
+      {
+        "name": "사왕룡 두툼철가죽",
+        "id": "item_mh4u_1048"
+      },
+      {
+        "name": "사왕룡 두툼칼비늘",
+        "id": "item_mh4u_1055"
+      },
+      {
+        "name": "사왕룡 미갑각",
+        "id": "item_mh4u_1058"
+      },
+      {
+        "name": "사왕룡 부채칼비늘",
+        "id": "item_mh4u_1060"
+      },
+      {
+        "name": "사왕룡 예안",
+        "id": "item_mh4u_1051"
+      },
+      {
+        "name": "사왕룡 중미갑각",
+        "id": "item_dalamadur_tail_shell_g_hu0117"
+      },
+      {
+        "name": "사왕룡 중흉갑각",
+        "id": "item_mh4u_1053"
+      },
+      {
+        "name": "사왕룡 칼비늘",
+        "id": "item_mh4u_1054"
+      },
+      {
+        "name": "사왕룡 큰부채비늘",
+        "id": "item_mh4u_1061"
+      },
+      {
+        "name": "사왕룡 흉갑각",
+        "id": "item_mh4u_1052"
+      }
+    ],
+    "quests": [
+      {
+        "id": "event-g-073",
+        "questType": "event",
+        "questTypeLabel": "이벤트",
+        "level": "G★3",
+        "name": "천검산의 왕",
+        "objective": "다라 아마듈라 토벌",
+        "location": "천검산"
+      },
+      {
+        "id": "event-high-027",
+        "questType": "event",
+        "questTypeLabel": "이벤트",
+        "level": "★7",
+        "name": "힘의 기둥",
+        "objective": "다라 아마듈라 토벌",
+        "location": "천검산"
+      },
+      {
+        "id": "quest_020561836e5b",
+        "questType": "hub",
+        "questTypeLabel": "집회소",
+        "level": "★7",
+        "name": "고난도: 천고불후를 읊는 왕",
+        "objective": "다라·아마듈라 토벌",
+        "location": "천검산"
+      },
+      {
+        "id": "quest_b9b2554f19d6",
+        "questType": "hub",
+        "questTypeLabel": "집회소",
+        "level": "★7",
+        "name": "고난도: 천의 검",
+        "objective": "다라·아마듈라 토벌",
+        "location": "천검산"
+      }
+    ],
+    "uses": [
+      {
+        "type": "armor",
+        "id": "armor_5789175a04f8",
+        "name": "EX카이저그리브",
+        "part": "legs",
+        "hunterType": "blade",
+        "count": 4,
+        "materials": "염왕룡티켓*2 염왕룡 꼬리*3 사왕룡 강철가죽*4 고룡골*3",
+        "viaItems": [
+          "사왕룡 강철가죽"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_85b0249cf17e",
+        "name": "EX카이저레깅스",
+        "part": "legs",
+        "hunterType": "gunner",
+        "count": 4,
+        "materials": "염왕룡티켓*2 염왕룡 꼬리*3 사왕룡 강철가죽*4 고룡골*3",
+        "viaItems": [
+          "사왕룡 강철가죽"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_1d67d65afd20",
+        "name": "라이엇리지스트",
+        "part": "body",
+        "hunterType": "gunner",
+        "count": 5,
+        "materials": "사왕룡 강철가죽*5 사왕룡 흉갑각*3 사왕룡 칼비늘*2 천회룡 광옥*1",
+        "viaItems": [
+          "사왕룡 강철가죽",
+          "사왕룡 칼비늘",
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_e7f8e4bd70f2",
+        "name": "라이엇코트",
+        "part": "waist",
+        "hunterType": "gunner",
+        "count": 5,
+        "materials": "사왕룡 강철가죽*5 사왕룡 꼬리비늘*4 사왕룡 갈고리발톱*2 흉성의 파편*6",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 강철가죽",
+          "사왕룡 꼬리비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_ec880a6ff51b",
+        "name": "리벨리언메일",
+        "part": "body",
+        "hunterType": "blade",
+        "count": 5,
+        "materials": "사왕룡 강철가죽*5 사왕룡 흉갑각*3 사왕룡 칼비늘*2 천회룡 광옥*1",
+        "viaItems": [
+          "사왕룡 강철가죽",
+          "사왕룡 칼비늘",
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_2ff25b6c961b",
+        "name": "리벨리언코일",
+        "part": "waist",
+        "hunterType": "blade",
+        "count": 5,
+        "materials": "사왕룡 강철가죽*5 사왕룡 꼬리비늘*4 사왕룡 갈고리발톱*2 흉성의 파편*6",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 강철가죽",
+          "사왕룡 꼬리비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_7881817d69d5",
+        "name": "유쿠모의 띠·지",
+        "part": "waist",
+        "hunterType": "gunner",
+        "count": 3,
+        "materials": "사왕룡 강철가죽*3 흉성의 파편*1 소용돌이뼈*2",
+        "viaItems": [
+          "사왕룡 강철가죽"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_ce56b523b42d",
+        "name": "유쿠모의 띠·천",
+        "part": "waist",
+        "hunterType": "blade",
+        "count": 3,
+        "materials": "사왕룡 강철가죽*3 흉성의 파편*1 소용돌이뼈*2",
+        "viaItems": [
+          "사왕룡 강철가죽"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_560f2d971718",
+        "name": "유쿠모의 삿갓·지",
+        "part": "head",
+        "hunterType": "gunner",
+        "count": 3,
+        "materials": "사왕룡 강철가죽*3 흉성의 파편*1 사왕룡 예안*1 환조 날개*1",
+        "viaItems": [
+          "사왕룡 강철가죽",
+          "사왕룡 예안"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_7be3a66606e6",
+        "name": "유쿠모의 삿갓·천",
+        "part": "head",
+        "hunterType": "blade",
+        "count": 3,
+        "materials": "사왕룡 강철가죽*3 흉성의 파편*1 사왕룡 예안*1 환조 날개*1",
+        "viaItems": [
+          "사왕룡 강철가죽",
+          "사왕룡 예안"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_f32ef76ec1cd",
+        "name": "유쿠모의 상의·지",
+        "part": "body",
+        "hunterType": "gunner",
+        "count": 3,
+        "materials": "사왕룡 강철가죽*3 흉성의 파편*1 사왕룡 흉갑각*3",
+        "viaItems": [
+          "사왕룡 강철가죽",
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_46a5d1f78f63",
+        "name": "유쿠모의 상의·천",
+        "part": "body",
+        "hunterType": "blade",
+        "count": 3,
+        "materials": "사왕룡 강철가죽*3 흉성의 파편*1 사왕룡 흉갑각*3",
+        "viaItems": [
+          "사왕룡 강철가죽",
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_f1c2a83f4314",
+        "name": "유쿠모의 장갑·지",
+        "part": "arms",
+        "hunterType": "gunner",
+        "count": 3,
+        "materials": "사왕룡 강철가죽*3 흉성의 파편*1 사왕룡 갈고리발톱*2",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 강철가죽"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_24cf71bdab55",
+        "name": "유쿠모의 장갑·천",
+        "part": "arms",
+        "hunterType": "blade",
+        "count": 3,
+        "materials": "사왕룡 강철가죽*3 흉성의 파편*1 사왕룡 갈고리발톱*2",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 강철가죽"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_601a23637ce6",
+        "name": "유쿠모의 하의·지",
+        "part": "legs",
+        "hunterType": "gunner",
+        "count": 3,
+        "materials": "사왕룡 강철가죽*3 흉성의 파편*1 사왕룡 꼬리비늘*3",
+        "viaItems": [
+          "사왕룡 강철가죽",
+          "사왕룡 꼬리비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_f8fc7ee6f82c",
+        "name": "유쿠모의 하의·천",
+        "part": "legs",
+        "hunterType": "blade",
+        "count": 3,
+        "materials": "사왕룡 강철가죽*3 흉성의 파편*1 사왕룡 꼬리비늘*3",
+        "viaItems": [
+          "사왕룡 강철가죽",
+          "사왕룡 꼬리비늘"
+        ]
+      },
+      {
+        "type": "decoration",
+        "id": "deco_8d09c2123623",
+        "name": "무결주【2】",
+        "slots": 2,
+        "count": 2,
+        "materials": "금강원주×1 옥랑룡 첨예발톱×2 사왕룡 강철가죽×2",
+        "viaItems": [
+          "사왕룡 강철가죽"
+        ]
+      },
+      {
+        "type": "decoration",
+        "id": "deco_cc651c88b3d4",
+        "name": "박피주【3】",
+        "slots": 3,
+        "count": 1,
+        "materials": "금강원주×1 사왕룡 강철가죽×1 대지의 용옥×1",
+        "viaItems": [
+          "사왕룡 강철가죽"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_e08630b2aa38",
+        "name": "요동치는 흉성의 총창",
+        "weaponType": "건랜스",
+        "method": "생산",
+        "count": 5,
+        "materials": "사왕룡 강철가죽×5 소용돌이뼈×6 흉성의 파편×3 플루크라이트광석×10",
+        "viaItems": [
+          "사왕룡 강철가죽"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_3461139c8f20",
+        "name": "철벽왕 이지스레드",
+        "weaponType": "랜스",
+        "method": "강화",
+        "count": 4,
+        "materials": "사왕룡 강철가죽×4 사왕룡 갈고리발톱×2 하룡 가죽++×4 태고룡골×4",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 강철가죽"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_e652b8bf0d5d",
+        "name": "첨예비늘을 이은 도끼",
+        "weaponType": "슬래시액스",
+        "method": "생산",
+        "count": 4,
+        "materials": "사왕룡 갈고리발톱×4 사왕룡 강철가죽×4 사왕룡 꼬리비늘×3 사왕룡 부채칼비늘×1",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 강철가죽",
+          "사왕룡 꼬리비늘",
+          "사왕룡 부채칼비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_e8207f8fc5db",
+        "name": "꼬리날을 본뜬 태도",
+        "weaponType": "태도",
+        "method": "생산",
+        "count": 4,
+        "materials": "사왕룡 칼비늘×6 사왕룡 강철가죽×4 사왕룡 흉갑각×2 소용돌이뼈×6",
+        "viaItems": [
+          "사왕룡 강철가죽",
+          "사왕룡 칼비늘",
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_c03da02df70c",
+        "name": "첨예발톱과 강피방패",
+        "weaponType": "한손검",
+        "method": "생산",
+        "count": 3,
+        "materials": "사왕룡 부채칼비늘×4 사왕룡 미갑각×3 사왕룡 강철가죽×3 소용돌이뼈×6",
+        "viaItems": [
+          "사왕룡 강철가죽",
+          "사왕룡 미갑각",
+          "사왕룡 부채칼비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_24bd1d926b27",
+        "name": "격진왕 라그나드워드",
+        "weaponType": "해머",
+        "method": "강화",
+        "count": 7,
+        "materials": "사왕룡 강철가죽×7 사왕룡 칼비늘×5 염왕룡 중갑각×4 태고룡골×4",
+        "viaItems": [
+          "사왕룡 강철가죽",
+          "사왕룡 칼비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_26f163840f28",
+        "name": "칠난팔고를 부수는 라그나",
+        "weaponType": "해머",
+        "method": "강화",
+        "count": 8,
+        "materials": "사왕룡 강철가죽×8 사왕룡 갈고리발톱×3 소용돌이뼈×6 천검의 용옥×1",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 강철가죽"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_9f7d25dd858e",
+        "name": "혼돈의 골괴추",
+        "weaponType": "해머",
+        "method": "생산",
+        "count": 6,
+        "materials": "사왕룡 강철가죽×6 사왕룡 칼비늘×4 사왕룡 흉갑각×4 사왕룡 미갑각×4",
+        "viaItems": [
+          "사왕룡 강철가죽",
+          "사왕룡 미갑각",
+          "사왕룡 칼비늘",
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_54eceacc9f70",
+        "name": "비틀린 꼬리뼈의 석궁",
+        "weaponType": "헤비보우건",
+        "method": "생산",
+        "count": 6,
+        "materials": "사왕룡 강철가죽×6 사왕룡 꼬리비늘×4 소용돌이뼈×6 사왕룡 예안×2",
+        "viaItems": [
+          "사왕룡 강철가죽",
+          "사왕룡 꼬리비늘",
+          "사왕룡 예안"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_b108082371f1",
+        "name": "일천사해포착 나센",
+        "weaponType": "헤비보우건",
+        "method": "강화",
+        "count": 8,
+        "materials": "사왕룡 강철가죽×8 사왕룡 칼비늘×4 흉성의 파편×4 천검의 용옥×1",
+        "viaItems": [
+          "사왕룡 강철가죽",
+          "사왕룡 칼비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_58f167eae8d4",
+        "name": "EX라이엇코트",
+        "part": "waist",
+        "hunterType": "gunner",
+        "count": 6,
+        "materials": "사왕룡티켓*1 사왕룡 꼬리비늘*6 사왕룡 갈고리발톱*4 흉성의 파편*2",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 꼬리비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_06b1855ed1cc",
+        "name": "EX리벨리언코일",
+        "part": "waist",
+        "hunterType": "blade",
+        "count": 6,
+        "materials": "사왕룡티켓*1 사왕룡 꼬리비늘*6 사왕룡 갈고리발톱*4 흉성의 파편*2",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 꼬리비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_5c6cf56b0102",
+        "name": "EX카이저코일",
+        "part": "waist",
+        "hunterType": "blade",
+        "count": 4,
+        "materials": "염왕룡티켓*1 염왕룡 견갑각*5 사왕룡 꼬리비늘*4 고룡골*3",
+        "viaItems": [
+          "사왕룡 꼬리비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_882f270efe48",
+        "name": "EX카이저코트",
+        "part": "waist",
+        "hunterType": "gunner",
+        "count": 4,
+        "materials": "염왕룡티켓*1 염왕룡 견갑각*5 사왕룡 꼬리비늘*4 고룡골*3",
+        "viaItems": [
+          "사왕룡 꼬리비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_82611c5d31ab",
+        "name": "라이엇가드",
+        "part": "arms",
+        "hunterType": "gunner",
+        "count": 4,
+        "materials": "사왕룡 꼬리비늘*4 사왕룡 부채칼비늘*3 천검의 용옥*1 은화룡 견갑각*8",
+        "viaItems": [
+          "사왕룡 꼬리비늘",
+          "사왕룡 부채칼비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_a24c09d19688",
+        "name": "라이엇레깅스",
+        "part": "legs",
+        "hunterType": "gunner",
+        "count": 4,
+        "materials": "사왕룡 꼬리비늘*4 사왕룡 갈고리발톱*4 천검의 용옥*1 금화룡 견갑각*8",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 꼬리비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_b759cac114fa",
+        "name": "라이엇캡",
+        "part": "head",
+        "hunterType": "gunner",
+        "count": 4,
+        "materials": "사왕룡 꼬리비늘*4 사왕룡 예안*2 소용돌이뼈*4 흑식룡 첨예촉각*1",
+        "viaItems": [
+          "사왕룡 꼬리비늘",
+          "사왕룡 예안"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_33dddecb884f",
+        "name": "리벨리언그리브",
+        "part": "legs",
+        "hunterType": "blade",
+        "count": 4,
+        "materials": "사왕룡 꼬리비늘*4 사왕룡 갈고리발톱*4 천검의 용옥*1 금화룡 견갑각*8",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 꼬리비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_42d6add905f5",
+        "name": "리벨리언암",
+        "part": "arms",
+        "hunterType": "blade",
+        "count": 4,
+        "materials": "사왕룡 꼬리비늘*4 사왕룡 부채칼비늘*3 천검의 용옥*1 은화룡 견갑각*8",
+        "viaItems": [
+          "사왕룡 꼬리비늘",
+          "사왕룡 부채칼비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_61aa9e6861e9",
+        "name": "리벨리언헬름",
+        "part": "head",
+        "hunterType": "blade",
+        "count": 4,
+        "materials": "사왕룡 꼬리비늘*4 사왕룡 예안*2 소용돌이뼈*4 흑식룡 첨예촉각*1",
+        "viaItems": [
+          "사왕룡 꼬리비늘",
+          "사왕룡 예안"
+        ]
+      },
+      {
+        "type": "exchange",
+        "result": "황흑룡 역린",
+        "unlock": "집회소★7 - 고난도: 천고불후를 읊는 왕 集 会 所★7「千古不易を謳う王」"
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_5e84ca9b58ff",
+        "name": "단죄왕 월다이트",
+        "weaponType": "대검",
+        "method": "강화",
+        "count": 6,
+        "materials": "사왕룡 미갑각×4 사왕룡 꼬리비늘×6 강룡 강발톱×2 태고룡골×4",
+        "viaItems": [
+          "사왕룡 꼬리비늘",
+          "사왕룡 미갑각"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_b1b1cf4e2b7b",
+        "name": "밀집된 강각의 창",
+        "weaponType": "랜스",
+        "method": "생산",
+        "count": 8,
+        "materials": "사왕룡 꼬리비늘×8 사왕룡 갈고리발톱×2 사왕룡 부채칼비늘×2 소용돌이뼈×6",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 꼬리비늘",
+          "사왕룡 부채칼비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_be4bbaf6c603",
+        "name": "확고부동불변 이지스",
+        "weaponType": "랜스",
+        "method": "강화",
+        "count": 8,
+        "materials": "사왕룡 꼬리비늘×8 사왕룡 미갑각×2 흉성의 파편×4 천검의 용옥×1",
+        "viaItems": [
+          "사왕룡 꼬리비늘",
+          "사왕룡 미갑각"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_2612c3f21c8d",
+        "name": "성화요원장기 마키나",
+        "weaponType": "차지액스",
+        "method": "강화",
+        "count": 4,
+        "materials": "사왕룡 부채칼비늘×1 사왕룡 꼬리비늘×4 사왕룡 갈고리발톱×5 흉성의 파편×3",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 꼬리비늘",
+          "사왕룡 부채칼비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_80a04c4d9ce3",
+        "name": "EX라이엇캡",
+        "part": "head",
+        "hunterType": "gunner",
+        "count": 3,
+        "materials": "사왕룡티켓*1 사왕룡 예안*3 소용돌이뼈*8 흉성의 파편*2",
+        "viaItems": [
+          "사왕룡 예안"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_a26357052352",
+        "name": "EX리벨리언헬름",
+        "part": "head",
+        "hunterType": "blade",
+        "count": 3,
+        "materials": "사왕룡티켓*1 사왕룡 예안*3 소용돌이뼈*8 흉성의 파편*2",
+        "viaItems": [
+          "사왕룡 예안"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_fa3355884097",
+        "name": "라이엇X캡",
+        "part": "head",
+        "hunterType": "gunner",
+        "count": 2,
+        "materials": "사왕룡 두툼미비늘*4 사왕룡 예안*2 소용돌이뼈*4 천검의 용신옥*1",
+        "viaItems": [
+          "사왕룡 두툼미비늘",
+          "사왕룡 예안"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_49400edeb233",
+        "name": "리벨리언X헬름",
+        "part": "head",
+        "hunterType": "blade",
+        "count": 2,
+        "materials": "사왕룡 두툼미비늘*4 사왕룡 예안*2 소용돌이뼈*4 천검의 용신옥*1",
+        "viaItems": [
+          "사왕룡 두툼미비늘",
+          "사왕룡 예안"
+        ]
+      },
+      {
+        "type": "exchange",
+        "result": "황흑룡 익막",
+        "unlock": "집회소★7 - 고난도: 천고불후를 읊는 왕 集 会 所★7「千古不易を謳う王」"
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_3b8df0f2e9a7",
+        "name": "예안을 품은 전곡기",
+        "weaponType": "수렵피리",
+        "method": "생산",
+        "count": 2,
+        "materials": "사왕룡 흉갑각×6 사왕룡 갈고리발톱×2 소용돌이뼈×6 사왕룡 예안×2",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 예안",
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_7192279348a4",
+        "name": "환희전율반향 무지카",
+        "weaponType": "수렵피리",
+        "method": "강화",
+        "count": 2,
+        "materials": "사왕룡 미갑각×6 사왕룡 부채칼비늘×2 사왕룡 예안×2 천검의 용옥×1",
+        "viaItems": [
+          "사왕룡 미갑각",
+          "사왕룡 부채칼비늘",
+          "사왕룡 예안"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_87e3f75d48eb",
+        "name": "발산개세난인 가게키",
+        "weaponType": "슬래시액스",
+        "method": "강화",
+        "count": 2,
+        "materials": "사왕룡 부채칼비늘×3 사왕룡 미갑각×4 사왕룡 예안×2 천검의 용옥×1",
+        "viaItems": [
+          "사왕룡 미갑각",
+          "사왕룡 부채칼비늘",
+          "사왕룡 예안"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_a5d2d1e935f5",
+        "name": "흑가시를 묶은 날",
+        "weaponType": "쌍검",
+        "method": "생산",
+        "count": 2,
+        "materials": "사왕룡 갈고리발톱×2 사왕룡 흉갑각×2 소용돌이뼈×4 사왕룡 예안×2",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 예안",
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_fd291acc7d5a",
+        "name": "일섬왕 지겐파웰",
+        "weaponType": "태도",
+        "method": "강화",
+        "count": 2,
+        "materials": "사왕룡 예안×2 사왕룡 갈고리발톱×4 하룡 질긴꼬리×2 태고룡골×4",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 예안"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_8c70a8364e6c",
+        "name": "미궁왕 무엘카이트",
+        "weaponType": "한손검",
+        "method": "강화",
+        "count": 2,
+        "materials": "사왕룡 갈고리발톱×3 사왕룡 예안×2 하룡 강뿔×3 태고룡골×5",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 예안"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_ac28fcedf908",
+        "name": "와권왕 나센로벨",
+        "weaponType": "헤비보우건",
+        "method": "강화",
+        "count": 2,
+        "materials": "사왕룡 칼비늘×5 사왕룡 예안×2 천검의 용옥×1 태고룡골×6",
+        "viaItems": [
+          "사왕룡 예안",
+          "사왕룡 칼비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_45b62bdf84c1",
+        "name": "EX라이엇리지스트",
+        "part": "body",
+        "hunterType": "gunner",
+        "count": 4,
+        "materials": "사왕룡티켓*1 사왕룡 흉갑각*4 천회룡 광옥*3 길드티켓G*2",
+        "viaItems": [
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_39a95abdee29",
+        "name": "EX리벨리언메일",
+        "part": "body",
+        "hunterType": "blade",
+        "count": 4,
+        "materials": "사왕룡티켓*1 사왕룡 흉갑각*4 천회룡 광옥*3 길드티켓G*2",
+        "viaItems": [
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_9219c39e4f8a",
+        "name": "EX카이저리지스트",
+        "part": "body",
+        "hunterType": "gunner",
+        "count": 3,
+        "materials": "염왕룡티켓*1 염룡 견갑각*6 사왕룡 흉갑각*3 고룡골*3",
+        "viaItems": [
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_476b6f0155f0",
+        "name": "EX카이저메일",
+        "part": "body",
+        "hunterType": "blade",
+        "count": 3,
+        "materials": "염왕룡티켓*1 염룡 견갑각*6 사왕룡 흉갑각*3 고룡골*3",
+        "viaItems": [
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_184525b17715",
+        "name": "진천동지붕괴 궁그",
+        "weaponType": "건랜스",
+        "method": "강화",
+        "count": 4,
+        "materials": "사왕룡 흉갑각×4 사왕룡 부채칼비늘×3 소용돌이뼈×8 천검의 용옥×1",
+        "viaItems": [
+          "사왕룡 부채칼비늘",
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_fef50759e658",
+        "name": "파쇄왕 궁그볼드",
+        "weaponType": "건랜스",
+        "method": "강화",
+        "count": 4,
+        "materials": "사왕룡 흉갑각×4 사왕룡 부채칼비늘×5 소용돌이뼈×4 태고룡골×4",
+        "viaItems": [
+          "사왕룡 부채칼비늘",
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_9119379e2695",
+        "name": "관파하는 흑침의 경노",
+        "weaponType": "라이트보우건",
+        "method": "생산",
+        "count": 5,
+        "materials": "사왕룡 흉갑각×5 사왕룡 갈고리발톱×4 사왕룡 부채칼비늘x2 흉성의 파편×2",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 부채칼비늘",
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_9031ad4b9fe0",
+        "name": "광소왕 무지카오르게이",
+        "weaponType": "수렵피리",
+        "method": "강화",
+        "count": 4,
+        "materials": "사왕룡 흉갑각×4 사왕룡 갈고리발톱×2 하룡 가죽++×5 태고룡골×6",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_e77b0864900a",
+        "name": "이율배반의 창방패 카이트",
+        "weaponType": "한손검",
+        "method": "강화",
+        "count": 3,
+        "materials": "사왕룡 부채칼비늘×4 사왕룡 칼비늘×3 사왕룡 흉갑각×3 천검의 용옥×1",
+        "viaItems": [
+          "사왕룡 부채칼비늘",
+          "사왕룡 칼비늘",
+          "사왕룡 흉갑각"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_5dbbee46d4da",
+        "name": "EX카이저가드",
+        "part": "arms",
+        "hunterType": "gunner",
+        "count": 3,
+        "materials": "염왕룡티켓*2 염룡 첨예뿔*3 사왕룡 칼비늘*3 고룡골*3",
+        "viaItems": [
+          "사왕룡 칼비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_80b63a69b3a4",
+        "name": "EX카이저암",
+        "part": "arms",
+        "hunterType": "blade",
+        "count": 3,
+        "materials": "염왕룡티켓*2 염룡 첨예뿔*3 사왕룡 칼비늘*3 고룡골*3",
+        "viaItems": [
+          "사왕룡 칼비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_610a299940d8",
+        "name": "거대한 검린의 조각",
+        "weaponType": "대검",
+        "method": "생산",
+        "count": 4,
+        "materials": "사왕룡 부채칼비늘×2 사왕룡 칼비늘×4 옥염석×8 고룡의 피×6",
+        "viaItems": [
+          "사왕룡 부채칼비늘",
+          "사왕룡 칼비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_a01e8da983bf",
+        "name": "참렬왕 그루칸바르",
+        "weaponType": "쌍검",
+        "method": "강화",
+        "count": 3,
+        "materials": "사왕룡 갈고리발톱×2 사왕룡 칼비늘×3 강룡 강날개×2 태고룡골×4",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 칼비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_18137102a3d2",
+        "name": "해방왕 아델마키나",
+        "weaponType": "차지액스",
+        "method": "강화",
+        "count": 3,
+        "materials": "사왕룡 부채칼비늘×1 사왕룡 칼비늘×3 하룡 강뿔×3 태고룡골×6",
+        "viaItems": [
+          "사왕룡 부채칼비늘",
+          "사왕룡 칼비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_2101806d9a54",
+        "name": "흉인을 두른 무구",
+        "weaponType": "차지액스",
+        "method": "생산",
+        "count": 6,
+        "materials": "사왕룡 부채칼비늘×2 사왕룡 미갑각×5 사왕룡 칼비늘×6 소용돌이뼈×2",
+        "viaItems": [
+          "사왕룡 미갑각",
+          "사왕룡 부채칼비늘",
+          "사왕룡 칼비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_d2d859d409dd",
+        "name": "위풍당당체도 지겐",
+        "weaponType": "태도",
+        "method": "강화",
+        "count": 8,
+        "materials": "사왕룡 칼비늘×8 사왕룡 부채칼비늘×2 흉성의 파편×3 천검의 용옥×1",
+        "viaItems": [
+          "사왕룡 부채칼비늘",
+          "사왕룡 칼비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_c2b8681e28f4",
+        "name": "EX라이엇레깅스",
+        "part": "legs",
+        "hunterType": "gunner",
+        "count": 6,
+        "materials": "사왕룡티켓*1 사왕룡 갈고리발톱*6 천검의 용옥*2 길드티켓G*2",
+        "viaItems": [
+          "사왕룡 갈고리발톱"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_f2d629f61ff4",
+        "name": "EX리벨리언그리브",
+        "part": "legs",
+        "hunterType": "blade",
+        "count": 6,
+        "materials": "사왕룡티켓*1 사왕룡 갈고리발톱*6 천검의 용옥*2 길드티켓G*2",
+        "viaItems": [
+          "사왕룡 갈고리발톱"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_ca24cea4ff46",
+        "name": "EX카이저마스크",
+        "part": "head",
+        "hunterType": "gunner",
+        "count": 3,
+        "materials": "염왕룡티켓*2 염왕룡 갈기*4 사왕룡 갈고리발톱*3 염룡 보옥*1",
+        "viaItems": [
+          "사왕룡 갈고리발톱"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_056b538bca41",
+        "name": "EX카이저크라운",
+        "part": "head",
+        "hunterType": "blade",
+        "count": 3,
+        "materials": "염왕룡티켓*2 염왕룡 갈기*4 사왕룡 갈고리발톱*3 염룡 보옥*1",
+        "viaItems": [
+          "사왕룡 갈고리발톱"
+        ]
+      },
+      {
+        "type": "decoration",
+        "id": "deco_7f3581d0ac23",
+        "name": "속공주【3】",
+        "slots": 3,
+        "count": 2,
+        "materials": "유리원주×1 사왕룡 갈고리발톱×2 뇌랑룡 전기갑각+×1",
+        "viaItems": [
+          "사왕룡 갈고리발톱"
+        ]
+      },
+      {
+        "type": "decoration",
+        "id": "deco_77a0721d76ba",
+        "name": "장인주【3】",
+        "slots": 3,
+        "count": 1,
+        "materials": "유리원주×1 사왕룡 갈고리발톱×1 공폭룡 보옥×1",
+        "viaItems": [
+          "사왕룡 갈고리발톱"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_87eefe46abdd",
+        "name": "저격왕 시모야르스크",
+        "weaponType": "라이트보우건",
+        "method": "강화",
+        "count": 4,
+        "materials": "사왕룡 갈고리발톱×4 흑개룡 중갑각×6 흑개룡 중두갑각×2 태고룡골×6",
+        "viaItems": [
+          "사왕룡 갈고리발톱"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_d0526ea0bd0a",
+        "name": "난세왕 텐마가게키",
+        "weaponType": "슬래시액스",
+        "method": "강화",
+        "count": 4,
+        "materials": "사왕룡 갈고리발톱×4 사왕룡 미갑각×5 코스모라이트광석×10 태고룡골×4",
+        "viaItems": [
+          "사왕룡 갈고리발톱",
+          "사왕룡 미갑각"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_791021e4bfaf",
+        "name": "극갑을 배합한 장도+",
+        "weaponType": "조충곤",
+        "method": "강화",
+        "count": 2,
+        "materials": "소용돌이뼈×2 사왕룡 갈고리발톱×2 ●엽충Lv4소재",
+        "viaItems": [
+          "사왕룡 갈고리발톱"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_f53af76675d0",
+        "name": "허무로 되돌리는 시모",
+        "weaponType": "라이트보우건",
+        "method": "강화",
+        "count": 4,
+        "materials": "사왕룡 미갑각×4 흉성의 파편×3 소용돌이뼈×3 천검의 용옥×1",
+        "viaItems": [
+          "사왕룡 미갑각"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_f13632f5e716",
+        "name": "삼라만상파열 그루카",
+        "weaponType": "쌍검",
+        "method": "강화",
+        "count": 4,
+        "materials": "사왕룡 부채칼비늘×4 사왕룡 미갑각×4 소용돌이뼈×10 천검의 용옥×1",
+        "viaItems": [
+          "사왕룡 미갑각",
+          "사왕룡 부채칼비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_ecd4e45249a4",
+        "name": "극갑을 배합한 장도",
+        "weaponType": "조충곤",
+        "method": "생산",
+        "count": 3,
+        "materials": "사왕룡 미갑각×3 사왕룡 부채칼비늘×5 소용돌이뼈×4",
+        "viaItems": [
+          "사왕룡 미갑각",
+          "사왕룡 부채칼비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_c100bc3c9b4b",
+        "name": "태연왕 야마타오진",
+        "weaponType": "조충곤",
+        "method": "강화",
+        "count": 5,
+        "materials": "사왕룡 미갑각×5 염왕룡 강뿔×2 ●엽충Lv10소재",
+        "viaItems": [
+          "사왕룡 미갑각"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_743d7b264628",
+        "name": "혼연일체체도 야마타",
+        "weaponType": "조충곤",
+        "method": "강화",
+        "count": 3,
+        "materials": "사왕룡 미갑각×3 천검의 용옥×1 ●엽충Lv7소재",
+        "viaItems": [
+          "사왕룡 미갑각"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_0b03f9459dfe",
+        "name": "EX라이엇가드",
+        "part": "arms",
+        "hunterType": "gunner",
+        "count": 4,
+        "materials": "사왕룡티켓*1 사왕룡 부채칼비늘*4 천검의 용옥*2 흉성의 파편*2",
+        "viaItems": [
+          "사왕룡 부채칼비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_6f12eebb7bc3",
+        "name": "EX리벨리언암",
+        "part": "arms",
+        "hunterType": "blade",
+        "count": 4,
+        "materials": "사왕룡티켓*1 사왕룡 부채칼비늘*4 천검의 용옥*2 흉성의 파편*2",
+        "viaItems": [
+          "사왕룡 부채칼비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_dfbc7b97a575",
+        "name": "개수일촉참격 다이트",
+        "weaponType": "대검",
+        "method": "강화",
+        "count": 3,
+        "materials": "사왕룡 부채칼비늘×3 소용돌이뼈×6 흉성의 파편×4 천검의 용옥×1",
+        "viaItems": [
+          "사왕룡 부채칼비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_6162b35f50ed",
+        "name": "라이엇X레깅스",
+        "part": "legs",
+        "hunterType": "gunner",
+        "count": 4,
+        "materials": "사왕룡 두툼미비늘*4 사왕룡 강고리발톱*4 천검의 용신옥*1 염왕룡 중갑각*6",
+        "viaItems": [
+          "사왕룡 강고리발톱",
+          "사왕룡 두툼미비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_4c21f6804cba",
+        "name": "라이엇X코트",
+        "part": "waist",
+        "hunterType": "gunner",
+        "count": 2,
+        "materials": "사왕룡 두툼철가죽*5 사왕룡 두툼미비늘*4 사왕룡 강고리발톱*2 흉성의 파편*6",
+        "viaItems": [
+          "사왕룡 강고리발톱",
+          "사왕룡 두툼미비늘",
+          "사왕룡 두툼철가죽"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_4d3648b7d5a9",
+        "name": "리벨리언X그리브",
+        "part": "legs",
+        "hunterType": "blade",
+        "count": 4,
+        "materials": "사왕룡 두툼미비늘*4 사왕룡 강고리발톱*4 천검의 용신옥*1 염왕룡 중갑각*6",
+        "viaItems": [
+          "사왕룡 강고리발톱",
+          "사왕룡 두툼미비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_656b559797e0",
+        "name": "리벨리언X코일",
+        "part": "waist",
+        "hunterType": "blade",
+        "count": 2,
+        "materials": "사왕룡 두툼철가죽*5 사왕룡 두툼미비늘*4 사왕룡 강고리발톱*2 흉성의 파편*6",
+        "viaItems": [
+          "사왕룡 강고리발톱",
+          "사왕룡 두툼미비늘",
+          "사왕룡 두툼철가죽"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_8e1cb11481be",
+        "name": "사황창 탄드마듈라",
+        "weaponType": "랜스",
+        "method": "강화",
+        "count": 2,
+        "materials": "사왕룡 두툼미비늘×8 사왕룡 중미갑각×2 사왕룡 강고리발톱×2 고룡의 대보옥×1",
+        "viaItems": [
+          "사왕룡 강고리발톱",
+          "사왕룡 두툼미비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_16f2be4a37a8",
+        "name": "사황극 벨룸마듈라",
+        "weaponType": "쌍검",
+        "method": "강화",
+        "count": 4,
+        "materials": "사왕룡 큰부채비늘×4 사왕룡 강고리발톱×4 천검의 용신옥×1 고룡의 대보옥×1",
+        "viaItems": [
+          "사왕룡 강고리발톱",
+          "사왕룡 큰부채비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_d4dc40ce1335",
+        "name": "사황곤 페단마듈라",
+        "weaponType": "조충곤",
+        "method": "강화",
+        "count": 3,
+        "materials": "사왕룡 강고리발톱×3 천검의 용신옥×1 ●엽충Lv12소재",
+        "viaItems": [
+          "사왕룡 강고리발톱"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_99fd029171dc",
+        "name": "사황추 크바르마듈라",
+        "weaponType": "해머",
+        "method": "강화",
+        "count": 3,
+        "materials": "사왕룡 두툼철가죽×8 사왕룡 강고리발톱×3 사왕룡 두툼미비늘×6 고룡의 대보옥×1",
+        "viaItems": [
+          "사왕룡 강고리발톱",
+          "사왕룡 두툼미비늘",
+          "사왕룡 두툼철가죽"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_3fb94a8ca48d",
+        "name": "라이엇X가드",
+        "part": "arms",
+        "hunterType": "gunner",
+        "count": 4,
+        "materials": "사왕룡 두툼미비늘*4 사왕룡 큰부채비늘*3 천검의 용옥*1 하룡 가죽++*6",
+        "viaItems": [
+          "사왕룡 두툼미비늘",
+          "사왕룡 큰부채비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_60fb8f4cfaa3",
+        "name": "리벨리언X암",
+        "part": "arms",
+        "hunterType": "blade",
+        "count": 4,
+        "materials": "사왕룡 두툼미비늘*4 사왕룡 큰부채비늘*3 천검의 용옥*1 하룡 가죽++*6",
+        "viaItems": [
+          "사왕룡 두툼미비늘",
+          "사왕룡 큰부채비늘"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_ed081e3b8623",
+        "name": "라이엇X리지스트",
+        "part": "body",
+        "hunterType": "gunner",
+        "count": 5,
+        "materials": "사왕룡 두툼철가죽*5 사왕룡 중흉갑각*3 사왕룡 두툼칼비늘*2 천회룡 천린*1",
+        "viaItems": [
+          "사왕룡 두툼철가죽",
+          "사왕룡 두툼칼비늘",
+          "사왕룡 중흉갑각"
+        ]
+      },
+      {
+        "type": "armor",
+        "id": "armor_ab8e5535e4a2",
+        "name": "리벨리언X메일",
+        "part": "body",
+        "hunterType": "blade",
+        "count": 5,
+        "materials": "사왕룡 두툼철가죽*5 사왕룡 중흉갑각*3 사왕룡 두툼칼비늘*2 천회룡 천린*1",
+        "viaItems": [
+          "사왕룡 두툼철가죽",
+          "사왕룡 두툼칼비늘",
+          "사왕룡 중흉갑각"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_5f2485e235af",
+        "name": "황도 다라울크",
+        "weaponType": "태도",
+        "method": "강화",
+        "count": 8,
+        "materials": "사왕룡 두툼철가죽×8 사왕룡 큰부채비늘×2 사황룡 예안×4 천검의 용신옥×1",
+        "viaItems": [
+          "사왕룡 두툼철가죽",
+          "사왕룡 큰부채비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_cdde11890518",
+        "name": "사황사 에스카마듈라",
+        "weaponType": "한손검",
+        "method": "강화",
+        "count": 3,
+        "materials": "사왕룡 큰부채비늘×4 사왕룡 두툼칼비늘×3 사왕룡 두툼철가죽×3 천검의 용신옥×1",
+        "viaItems": [
+          "사왕룡 두툼철가죽",
+          "사왕룡 두툼칼비늘",
+          "사왕룡 큰부채비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_00f99a6bb127",
+        "name": "사황검 레브리마듈라",
+        "weaponType": "대검",
+        "method": "강화",
+        "count": 3,
+        "materials": "사왕룡 큰부채비늘×3 사황룡 두툼칼비늘×6 사황룡 예안×2 천검의 용신옥×1",
+        "viaItems": [
+          "사왕룡 큰부채비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_27c3fe5cb9d0",
+        "name": "황노 다라히트",
+        "weaponType": "라이트보우건",
+        "method": "강화",
+        "count": 2,
+        "materials": "사황룡 중흉갑각×6 사황룡 강고리발톱×5 사왕룡 큰부채비늘×2 소용돌이뼈×5",
+        "viaItems": [
+          "사왕룡 큰부채비늘"
+        ]
+      },
+      {
+        "type": "weapon",
+        "id": "weapon_54f8835575d3",
+        "name": "사황현 크로흐마듈라",
+        "weaponType": "수렵피리",
+        "method": "강화",
+        "count": 2,
+        "materials": "사왕룡 중미갑각×6 사황룡 강고리발톱×3 사왕룡 큰부채비늘×2 고룡의 대보옥×1",
+        "viaItems": [
+          "사왕룡 큰부채비늘"
+        ]
+      }
+    ]
+  },
+  "monsterIndex": {
+    "file": "monster_409708ecde3b",
+    "quests": 4,
+    "uses": 105,
+    "items": 15
+  },
+  "questRef": {
+    "monsters": [
+      "다라·아마듈라"
+    ],
+    "rewardItems": [
+      "사왕룡 두툼철가죽",
+      "사왕룡 두툼칼비늘",
+      "사왕룡 두툼미비늘",
+      "사왕룡 큰부채비늘",
+      "사왕룡 강고리발톱",
+      "사왕룡 중미갑각",
+      "천검의 용신옥",
+      "천검의 용옥",
+      "소용돌이뼈",
+      "고룡의 피",
+      "대장로티켓S"
+    ],
+    "rewardDetails": [],
+    "tags": [
+      "event"
+    ],
+    "location": "천검산",
+    "level": "G★3",
+    "questType": "event",
+    "rewardSource": "MH4G reported drops; probability and full reward pools unverified",
+    "rewardSourceUrls": [
+      "https://monhammer.com/archives/9781.html",
+      "https://blog.livedoor.jp/urataidou/archives/55630718.html"
+    ]
+  },
+  "questId": "event-g-073",
+  "questOverrides": {
+    "nameJa": "千剣の玉冠",
+    "subObjective": "다라 아마듈라의 양쪽 앞다리 파괴",
+    "conditions": "G급 특별허가증 (DLC 이벤트)"
+  },
+  "audit": {
+    "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
+    "secondarySource": "https://mh4info.com/m/d/68",
+    "rank": "g",
+    "groups": 11,
+    "rows": 41,
+    "originalHigh": 38,
+    "limitations": [
+      "MH4U 표 기반. MH4G 공략의 일부 확률과 불일치하여 한국판 원본 검증 필요.",
+      "퀘스트 보수는 획득 확인된 종류만 연결; 확률 및 완전한 기본·서브 보수표 미확인.",
+      "신규 중미갑각 한국어 이름 잠정 번역.",
+      "기존 상위 및 다른 몬스터 보수 보존."
+    ]
+  }
+}

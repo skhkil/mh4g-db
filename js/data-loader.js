@@ -1,4 +1,4 @@
-const DATA_VERSION = "0.7.29-hitzone-audit-hu0100-20261127";
+const DATA_VERSION = "0.7.32-dalamadur-g-rewards-20261203";
 
 const FULL_FILES = {
   skills:"./data/skills.json",
@@ -74,6 +74,7 @@ async function fetchJson(key,url){
   requestCache.set(cacheKey,promise);
   return promise;
 }
+function loadDalamadurPatch(){return fetchJson("dalamadurGRewards","./data/monster_dalamadur_g_rewards_20261203.json");}
 async function loadMap(fileMap,keys=Object.keys(fileMap)){
   const selected=keys.filter(k=>fileMap[k]);
   const rows=await Promise.all(selected.map(async k=>[k,await fetchJson(k,fileMap[k])]));
@@ -130,6 +131,18 @@ async function loadMap(fileMap,keys=Object.keys(fileMap)){
       }
     }
   }
+  // HU0117: G급 다라 아마듈라 원종 누락 보정. 원본과 별도 보정 파일을 보존한다.
+  if(["items","monsterRewards","monsterReferenceIndex","itemReferenceIndex","quests","questReferenceIndex"].some(k=>Object.hasOwn(result,k))){
+    const p=await loadDalamadurPatch();
+    if(p?.version){
+      if(Array.isArray(result.items)){const seen=new Set(result.items.map(x=>x.id));for(const x of p.items||[])if(!seen.has(x.id)){result.items.push(x);seen.add(x.id);}}
+      if(Array.isArray(result.monsterRewards)){const key=x=>[x.monster,x.rank,x.method,x.item].join("|");const seen=new Set(result.monsterRewards.map(key));for(const x of p.monsterRewards||[]){if(!seen.has(key(x))){result.monsterRewards.push(x);seen.add(key(x));}}}
+      if(result.itemReferenceIndex?.items)Object.assign(result.itemReferenceIndex.items,p.itemIndex||{});
+      if(result.monsterReferenceIndex?.items&&p.monsterRef)result.monsterReferenceIndex.items[p.monsterRef.monster]=p.monsterIndex;
+      if(Array.isArray(result.quests)){const q=result.quests.find(x=>x.id===p.questId);if(q)Object.assign(q,p.questOverrides);}
+      if(result.questReferenceIndex?.quests?.[p.questId])Object.assign(result.questReferenceIndex.quests[p.questId],p.questRef);
+    }
+  }
   return result;
 }
 
@@ -152,7 +165,10 @@ export async function loadArmorProgression(armorId){
 export async function loadItemReference(itemId){
   const key=String(itemId||"").trim();
   if(!key) return {id:key,acquire:[],uses:[]};
-  return fetchJson(`itemRef:${key}`,`./data/item_refs/${encodeURIComponent(key)}.json`);
+  const p=await loadDalamadurPatch();
+  const x=p?.items?.some(i=>i.id===key)?{id:key,acquire:[],uses:[]}:await fetchJson(`itemRef:${key}`,`./data/item_refs/${encodeURIComponent(key)}.json`);
+  const extra=p?.itemAcquireAdditions?.[key];
+  return extra?{...x,acquire:[...(x?.acquire||[]),...extra],uses:x?.uses||[]}:x;
 }
 
 export async function loadSkillReference(file){
@@ -165,13 +181,18 @@ export async function loadSkillReference(file){
 export async function loadMonsterReference(file){
   const key=String(file||"").trim();
   if(!key) return {monster:"",items:[],quests:[],uses:[]};
+  const p=await loadDalamadurPatch();
+  if(p?.monsterIndex?.file===key)return p.monsterRef;
   const x=await fetchJson(`monsterRef:${key}`,`./data/monster_refs/${encodeURIComponent(key)}.json`);
   return (x&&typeof x==="object"&&!Array.isArray(x))?x:null;
 }
 
 export async function loadMonsterReferencesFallback(){
   const x=await fetchJson("monsterReferencesFallback","./data/monster_references.json");
-  return (x&&typeof x==="object"&&!Array.isArray(x))?x:{};
+  const p=await loadDalamadurPatch();
+  const refs=(x&&typeof x==="object"&&!Array.isArray(x))?x:{};
+  if(p?.monsterRef)refs[p.monsterRef.monster]=p.monsterRef;
+  return refs;
 }
 
 // 이전 코드 호환용: 인자가 없으면 전체 데이터를 병렬 로딩한다.
