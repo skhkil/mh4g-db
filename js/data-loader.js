@@ -1,4 +1,4 @@
-const DATA_VERSION = "0.7.32-dalamadur-g-rewards-20261203";
+const DATA_VERSION = "0.7.33-g-rank-reward-coverage-20261203";
 
 const FULL_FILES = {
   skills:"./data/skills.json",
@@ -138,7 +138,7 @@ async function loadMap(fileMap,keys=Object.keys(fileMap)){
       if(Array.isArray(result.items)){const seen=new Set(result.items.map(x=>x.id));for(const x of p.items||[])if(!seen.has(x.id)){result.items.push(x);seen.add(x.id);}}
       if(Array.isArray(result.monsterRewards)){const key=x=>[x.monster,x.rank,x.method,x.item].join("|");const seen=new Set(result.monsterRewards.map(key));for(const x of p.monsterRewards||[]){if(!seen.has(key(x))){result.monsterRewards.push(x);seen.add(key(x));}}}
       if(result.itemReferenceIndex?.items)Object.assign(result.itemReferenceIndex.items,p.itemIndex||{});
-      if(result.monsterReferenceIndex?.items&&p.monsterRef)result.monsterReferenceIndex.items[p.monsterRef.monster]=p.monsterIndex;
+      if(result.monsterReferenceIndex?.items&&p.monsterRef){result.monsterReferenceIndex.items[p.monsterRef.monster]=p.monsterIndex;Object.assign(result.monsterReferenceIndex.items,p.additionalMonsterIndexes||{});}
       if(Array.isArray(result.quests)){const q=result.quests.find(x=>x.id===p.questId);if(q)Object.assign(q,p.questOverrides);}
       if(result.questReferenceIndex?.quests?.[p.questId])Object.assign(result.questReferenceIndex.quests[p.questId],p.questRef);
     }
@@ -183,6 +183,7 @@ export async function loadMonsterReference(file){
   if(!key) return {monster:"",items:[],quests:[],uses:[]};
   const p=await loadDalamadurPatch();
   if(p?.monsterIndex?.file===key)return p.monsterRef;
+  if(p?.additionalMonsterRefs?.[key])return p.additionalMonsterRefs[key];
   const x=await fetchJson(`monsterRef:${key}`,`./data/monster_refs/${encodeURIComponent(key)}.json`);
   return (x&&typeof x==="object"&&!Array.isArray(x))?x:null;
 }
@@ -192,6 +193,7 @@ export async function loadMonsterReferencesFallback(){
   const p=await loadDalamadurPatch();
   const refs=(x&&typeof x==="object"&&!Array.isArray(x))?x:{};
   if(p?.monsterRef)refs[p.monsterRef.monster]=p.monsterRef;
+  for(const ref of Object.values(p?.additionalMonsterRefs||{}))refs[ref.monster]=ref;
   return refs;
 }
 

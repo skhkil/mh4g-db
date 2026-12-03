@@ -1,5 +1,5 @@
 {
-  "version": "0.7.32-dalamadur-g-rewards-20261203",
+  "version": "0.7.33-g-rank-reward-coverage-20261203",
   "monsterRewards": [
     {
       "id": "reward_hu0117_dalamadur_g_01",
@@ -656,6 +656,1350 @@
       "conditionNote": "하반신 파괴 보수",
       "source": "https://monsterhunter.fandom.com/wiki/Dalamadur_Carves/MH4U-G-rank",
       "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_001",
+      "monster": "리오레이아 희소종",
+      "method": "몸통 갈무리",
+      "count": "3회",
+      "rank": "g",
+      "item": "금화룡 두툼비늘",
+      "itemJa": "金火竜の厚鱗",
+      "probability": "43%",
+      "quantity": 1,
+      "part": "몸통",
+      "acquisitionCategory": "carve",
+      "conditionNote": "몸통 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_002",
+      "monster": "리오레이아 희소종",
+      "method": "몸통 갈무리",
+      "count": "3회",
+      "rank": "g",
+      "item": "금화룡 중갑각",
+      "itemJa": "金火竜の重殻",
+      "probability": "29%",
+      "quantity": 1,
+      "part": "몸통",
+      "acquisitionCategory": "carve",
+      "conditionNote": "몸통 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_003",
+      "monster": "리오레이아 희소종",
+      "method": "몸통 갈무리",
+      "count": "3회",
+      "rank": "g",
+      "item": "금화룡 비밀가시",
+      "itemJa": "金火竜の秘棘",
+      "probability": "10%",
+      "quantity": 1,
+      "part": "몸통",
+      "acquisitionCategory": "carve",
+      "conditionNote": "몸통 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_004",
+      "monster": "리오레이아 희소종",
+      "method": "몸통 갈무리",
+      "count": "3회",
+      "rank": "g",
+      "item": "황염의 물방울",
+      "itemJa": "煌炎の雫",
+      "probability": "10%",
+      "quantity": 1,
+      "part": "몸통",
+      "acquisitionCategory": "carve",
+      "conditionNote": "몸통 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_005",
+      "monster": "리오레이아 희소종",
+      "method": "몸통 갈무리",
+      "count": "3회",
+      "rank": "g",
+      "item": "업화주머니",
+      "itemJa": "業炎袋",
+      "probability": "8%",
+      "quantity": 1,
+      "part": "몸통",
+      "acquisitionCategory": "carve",
+      "conditionNote": "몸통 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_006",
+      "monster": "리오레이아 희소종",
+      "method": "꼬리 절단 갈무리",
+      "count": "1회",
+      "rank": "g",
+      "item": "금화룡 두툼비늘",
+      "itemJa": "金火竜の厚鱗",
+      "probability": "45%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "carve",
+      "conditionNote": "꼬리 절단 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_007",
+      "monster": "리오레이아 희소종",
+      "method": "꼬리 절단 갈무리",
+      "count": "1회",
+      "rank": "g",
+      "item": "금화룡 중갑각",
+      "itemJa": "金火竜の重殻",
+      "probability": "30%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "carve",
+      "conditionNote": "꼬리 절단 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_008",
+      "monster": "리오레이아 희소종",
+      "method": "꼬리 절단 갈무리",
+      "count": "1회",
+      "rank": "g",
+      "item": "금화룡 비밀가시",
+      "itemJa": "金火竜の秘棘",
+      "probability": "10%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "carve",
+      "conditionNote": "꼬리 절단 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_009",
+      "monster": "리오레이아 희소종",
+      "method": "꼬리 절단 갈무리",
+      "count": "1회",
+      "rank": "g",
+      "item": "자화룡 홍옥",
+      "itemJa": "雌火竜の紅玉",
+      "probability": "10%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "carve",
+      "conditionNote": "꼬리 절단 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_010",
+      "monster": "리오레이아 희소종",
+      "method": "꼬리 절단 갈무리",
+      "count": "1회",
+      "rank": "g",
+      "item": "자화룡 천린",
+      "itemJa": "雌火竜の天鱗",
+      "probability": "5%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "carve",
+      "conditionNote": "꼬리 절단 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_011",
+      "monster": "리오레이아 희소종",
+      "method": "유실물",
+      "count": "",
+      "rank": "g",
+      "item": "용의 큰눈물방울",
+      "itemJa": "竜 の大粒ナミダ",
+      "probability": "55%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "shiny",
+      "conditionNote": "유실물",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_012",
+      "monster": "리오레이아 희소종",
+      "method": "유실물",
+      "count": "",
+      "rank": "g",
+      "item": "금화룡 두툼비늘",
+      "itemJa": "金火竜の厚鱗",
+      "probability": "31%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "shiny",
+      "conditionNote": "유실물",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_013",
+      "monster": "리오레이아 희소종",
+      "method": "유실물",
+      "count": "",
+      "rank": "g",
+      "item": "황염의 물방울",
+      "itemJa": "煌炎の雫",
+      "probability": "10%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "shiny",
+      "conditionNote": "유실물",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_014",
+      "monster": "리오레이아 희소종",
+      "method": "유실물",
+      "count": "",
+      "rank": "g",
+      "item": "자화룡 천린",
+      "itemJa": "雌火竜の天鱗",
+      "probability": "4%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "shiny",
+      "conditionNote": "유실물",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_015",
+      "monster": "리오레이아 희소종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "금화룡 중갑각",
+      "itemJa": "金火竜の重殻",
+      "probability": "30%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_016",
+      "monster": "리오레이아 희소종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "금화룡 두툼비늘×2",
+      "itemJa": "金火竜の厚鱗",
+      "probability": "22%",
+      "quantity": 2,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_017",
+      "monster": "리오레이아 희소종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "황염의 물방울",
+      "itemJa": "煌炎の雫",
+      "probability": "20%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_018",
+      "monster": "리오레이아 희소종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "업화주머니",
+      "itemJa": "業炎袋",
+      "probability": "10%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_019",
+      "monster": "리오레이아 희소종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "화룡 연수",
+      "itemJa": "火竜の延髄",
+      "probability": "7%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_020",
+      "monster": "리오레이아 희소종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "자화룡 천린",
+      "itemJa": "雌火竜の天鱗",
+      "probability": "7%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_021",
+      "monster": "리오레이아 희소종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "자화룡 홍옥",
+      "itemJa": "雌火竜の紅玉",
+      "probability": "4%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_022",
+      "monster": "리오레이아 희소종",
+      "method": "머리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "금화룡 중갑각",
+      "itemJa": "金火竜の重殻",
+      "probability": "50%",
+      "quantity": 1,
+      "part": "머리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "머리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_023",
+      "monster": "리오레이아 희소종",
+      "method": "머리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "금화룡 두툼비늘",
+      "itemJa": "金火竜の厚鱗",
+      "probability": "25%",
+      "quantity": 1,
+      "part": "머리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "머리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_024",
+      "monster": "리오레이아 희소종",
+      "method": "머리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "황염의 물방울×2",
+      "itemJa": "煌炎の雫",
+      "probability": "15%",
+      "quantity": 2,
+      "part": "머리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "머리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_025",
+      "monster": "리오레이아 희소종",
+      "method": "머리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "자화룡 홍옥",
+      "itemJa": "雌火竜の紅玉",
+      "probability": "6%",
+      "quantity": 1,
+      "part": "머리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "머리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_026",
+      "monster": "리오레이아 희소종",
+      "method": "머리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "자화룡 천린",
+      "itemJa": "雌火竜の天鱗",
+      "probability": "4%",
+      "quantity": 1,
+      "part": "머리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "머리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_027",
+      "monster": "리오레이아 희소종",
+      "method": "날개 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "화룡 강날개발톱×2",
+      "itemJa": "火竜の剛翼爪",
+      "probability": "60%",
+      "quantity": 2,
+      "part": "날개",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "날개 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_028",
+      "monster": "리오레이아 희소종",
+      "method": "날개 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "금화룡 두툼비늘",
+      "itemJa": "金火竜の厚鱗",
+      "probability": "40%",
+      "quantity": 1,
+      "part": "날개",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "날개 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_029",
+      "monster": "리오레이아 희소종",
+      "method": "등 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "금화룡 중갑각",
+      "itemJa": "金火竜の重殻",
+      "probability": "69%",
+      "quantity": 1,
+      "part": "등",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "등 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_030",
+      "monster": "리오레이아 희소종",
+      "method": "등 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "금화룡 비밀가시",
+      "itemJa": "金火竜の秘棘",
+      "probability": "30%",
+      "quantity": 1,
+      "part": "등",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "등 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_031",
+      "monster": "리오레이아 희소종",
+      "method": "등 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "자화룡 천린",
+      "itemJa": "雌火竜の天鱗",
+      "probability": "1%",
+      "quantity": 1,
+      "part": "등",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "등 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_032",
+      "monster": "리오레우스 희소종",
+      "method": "몸통 갈무리",
+      "count": "3회",
+      "rank": "g",
+      "item": "은화룡 두툼비늘",
+      "itemJa": "銀火竜の厚鱗",
+      "probability": "43%",
+      "quantity": 1,
+      "part": "몸통",
+      "acquisitionCategory": "carve",
+      "conditionNote": "몸통 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_033",
+      "monster": "리오레우스 희소종",
+      "method": "몸통 갈무리",
+      "count": "3회",
+      "rank": "g",
+      "item": "은화룡 중갑각",
+      "itemJa": "銀火竜の重殻",
+      "probability": "30%",
+      "quantity": 1,
+      "part": "몸통",
+      "acquisitionCategory": "carve",
+      "conditionNote": "몸통 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_034",
+      "monster": "리오레우스 희소종",
+      "method": "몸통 갈무리",
+      "count": "3회",
+      "rank": "g",
+      "item": "황염의 물방울",
+      "itemJa": "煌炎の雫",
+      "probability": "12%",
+      "quantity": 1,
+      "part": "몸통",
+      "acquisitionCategory": "carve",
+      "conditionNote": "몸통 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_035",
+      "monster": "리오레우스 희소종",
+      "method": "몸통 갈무리",
+      "count": "3회",
+      "rank": "g",
+      "item": "업화주머니",
+      "itemJa": "業炎袋",
+      "probability": "12%",
+      "quantity": 1,
+      "part": "몸통",
+      "acquisitionCategory": "carve",
+      "conditionNote": "몸통 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_036",
+      "monster": "리오레우스 희소종",
+      "method": "몸통 갈무리",
+      "count": "3회",
+      "rank": "g",
+      "item": "화룡 연수",
+      "itemJa": "火竜の延髄",
+      "probability": "3%",
+      "quantity": 1,
+      "part": "몸통",
+      "acquisitionCategory": "carve",
+      "conditionNote": "몸통 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_037",
+      "monster": "리오레우스 희소종",
+      "method": "꼬리 절단 갈무리",
+      "count": "1회",
+      "rank": "g",
+      "item": "은화룡 질긴꼬리",
+      "itemJa": "銀火竜の靭尾",
+      "probability": "60%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "carve",
+      "conditionNote": "꼬리 절단 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_038",
+      "monster": "리오레우스 희소종",
+      "method": "꼬리 절단 갈무리",
+      "count": "1회",
+      "rank": "g",
+      "item": "은화룡 두툼비늘",
+      "itemJa": "銀火竜の厚鱗",
+      "probability": "15%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "carve",
+      "conditionNote": "꼬리 절단 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_039",
+      "monster": "리오레우스 희소종",
+      "method": "꼬리 절단 갈무리",
+      "count": "1회",
+      "rank": "g",
+      "item": "화룡 홍옥",
+      "itemJa": "火竜の紅玉",
+      "probability": "12%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "carve",
+      "conditionNote": "꼬리 절단 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_040",
+      "monster": "리오레우스 희소종",
+      "method": "꼬리 절단 갈무리",
+      "count": "1회",
+      "rank": "g",
+      "item": "은화룡 중갑각",
+      "itemJa": "銀火竜の重殻",
+      "probability": "8%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "carve",
+      "conditionNote": "꼬리 절단 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_041",
+      "monster": "리오레우스 희소종",
+      "method": "꼬리 절단 갈무리",
+      "count": "1회",
+      "rank": "g",
+      "item": "화룡 천린",
+      "itemJa": "火竜の天鱗",
+      "probability": "5%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "carve",
+      "conditionNote": "꼬리 절단 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_042",
+      "monster": "리오레우스 희소종",
+      "method": "유실물",
+      "count": "",
+      "rank": "g",
+      "item": "용의 큰눈물방울",
+      "itemJa": "竜 の大粒ナミダ",
+      "probability": "55%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "shiny",
+      "conditionNote": "유실물",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_043",
+      "monster": "리오레우스 희소종",
+      "method": "유실물",
+      "count": "",
+      "rank": "g",
+      "item": "은화룡 두툼비늘",
+      "itemJa": "銀火竜の厚鱗",
+      "probability": "32%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "shiny",
+      "conditionNote": "유실물",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_044",
+      "monster": "리오레우스 희소종",
+      "method": "유실물",
+      "count": "",
+      "rank": "g",
+      "item": "황염의 물방울",
+      "itemJa": "煌炎の雫",
+      "probability": "10%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "shiny",
+      "conditionNote": "유실물",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_045",
+      "monster": "리오레우스 희소종",
+      "method": "유실물",
+      "count": "",
+      "rank": "g",
+      "item": "화룡 천린",
+      "itemJa": "火竜の天鱗",
+      "probability": "3%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "shiny",
+      "conditionNote": "유실물",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_046",
+      "monster": "리오레우스 희소종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "은화룡 중갑각",
+      "itemJa": "銀火竜の重殻",
+      "probability": "40%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_047",
+      "monster": "리오레우스 희소종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "은화룡 두툼비늘×2",
+      "itemJa": "銀火竜の厚鱗",
+      "probability": "25%",
+      "quantity": 2,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_048",
+      "monster": "리오레우스 희소종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "황염의 물방울",
+      "itemJa": "煌炎の雫",
+      "probability": "18%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_049",
+      "monster": "리오레우스 희소종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "은화룡 질긴꼬리",
+      "itemJa": "銀火竜の靭尾",
+      "probability": "10%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_050",
+      "monster": "리오레우스 희소종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "화룡 천린",
+      "itemJa": "火竜の天鱗",
+      "probability": "7%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_051",
+      "monster": "리오레우스 희소종",
+      "method": "머리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "은화룡 두툼비늘",
+      "itemJa": "銀火竜の厚鱗",
+      "probability": "50%",
+      "quantity": 1,
+      "part": "머리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "머리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_052",
+      "monster": "리오레우스 희소종",
+      "method": "머리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "은화룡 중갑각",
+      "itemJa": "銀火竜の重殻",
+      "probability": "25%",
+      "quantity": 1,
+      "part": "머리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "머리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_053",
+      "monster": "리오레우스 희소종",
+      "method": "머리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "황염의 물방울×2",
+      "itemJa": "煌炎の雫",
+      "probability": "15%",
+      "quantity": 2,
+      "part": "머리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "머리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_054",
+      "monster": "리오레우스 희소종",
+      "method": "머리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "화룡 홍옥",
+      "itemJa": "火竜の紅玉",
+      "probability": "6%",
+      "quantity": 1,
+      "part": "머리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "머리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_055",
+      "monster": "리오레우스 희소종",
+      "method": "머리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "화룡 천린",
+      "itemJa": "火竜の天鱗",
+      "probability": "4%",
+      "quantity": 1,
+      "part": "머리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "머리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_056",
+      "monster": "리오레우스 희소종",
+      "method": "날개 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "화룡 강날개발톱×2",
+      "itemJa": "火竜の剛翼爪",
+      "probability": "60%",
+      "quantity": 2,
+      "part": "날개",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "날개 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_057",
+      "monster": "리오레우스 희소종",
+      "method": "날개 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "화룡 강날개",
+      "itemJa": "火竜の剛翼",
+      "probability": "25%",
+      "quantity": 1,
+      "part": "날개",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "날개 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_058",
+      "monster": "리오레우스 희소종",
+      "method": "날개 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "은화룡 두툼비늘",
+      "itemJa": "銀火竜の厚鱗",
+      "probability": "15%",
+      "quantity": 1,
+      "part": "날개",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "날개 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_059",
+      "monster": "리오레우스 희소종",
+      "method": "등 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "은화룡 중갑각",
+      "itemJa": "銀火竜の重殻",
+      "probability": "69%",
+      "quantity": 1,
+      "part": "등",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "등 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_060",
+      "monster": "리오레우스 희소종",
+      "method": "등 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "황염의 물방울",
+      "itemJa": "煌炎の雫",
+      "probability": "30%",
+      "quantity": 1,
+      "part": "등",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "등 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_061",
+      "monster": "리오레우스 희소종",
+      "method": "등 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "화룡 천린",
+      "itemJa": "火竜の天鱗",
+      "probability": "1%",
+      "quantity": 1,
+      "part": "등",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "등 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_062",
+      "monster": "케차와차 아종",
+      "method": "몸통 갈무리",
+      "count": "3회",
+      "rank": "g",
+      "item": "백원호 억센털+",
+      "itemJa": "白猿狐の豪剛毛",
+      "probability": "45%",
+      "quantity": 1,
+      "part": "몸통",
+      "acquisitionCategory": "carve",
+      "conditionNote": "몸통 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_063",
+      "monster": "케차와차 아종",
+      "method": "몸통 갈무리",
+      "count": "3회",
+      "rank": "g",
+      "item": "백원호 중장골",
+      "itemJa": "白猿狐の重長骨",
+      "probability": "32%",
+      "quantity": 1,
+      "part": "몸통",
+      "acquisitionCategory": "carve",
+      "conditionNote": "몸통 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_064",
+      "monster": "케차와차 아종",
+      "method": "몸통 갈무리",
+      "count": "3회",
+      "rank": "g",
+      "item": "중후한 뼈",
+      "itemJa": "重厚な骨",
+      "probability": "12%",
+      "quantity": 1,
+      "part": "몸통",
+      "acquisitionCategory": "carve",
+      "conditionNote": "몸통 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_065",
+      "monster": "케차와차 아종",
+      "method": "몸통 갈무리",
+      "count": "3회",
+      "rank": "g",
+      "item": "백원호 질긴꼬리",
+      "itemJa": "白猿狐の靭尾",
+      "probability": "9%",
+      "quantity": 1,
+      "part": "몸통",
+      "acquisitionCategory": "carve",
+      "conditionNote": "몸통 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_066",
+      "monster": "케차와차 아종",
+      "method": "몸통 갈무리",
+      "count": "3회",
+      "rank": "g",
+      "item": "백원호 지옥귀",
+      "itemJa": "白猿狐の地獄耳",
+      "probability": "2%",
+      "quantity": 1,
+      "part": "몸통",
+      "acquisitionCategory": "carve",
+      "conditionNote": "몸통 갈무리",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_067",
+      "monster": "케차와차 아종",
+      "method": "유실물",
+      "count": "",
+      "rank": "g",
+      "item": "아수의 큰눈물방울",
+      "itemJa": "牙 獣 の大粒ナミダ",
+      "probability": "55%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "shiny",
+      "conditionNote": "유실물",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_068",
+      "monster": "케차와차 아종",
+      "method": "유실물",
+      "count": "",
+      "rank": "g",
+      "item": "백원호 억센털+",
+      "itemJa": "白猿狐の豪剛毛",
+      "probability": "35%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "shiny",
+      "conditionNote": "유실물",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_069",
+      "monster": "케차와차 아종",
+      "method": "유실물",
+      "count": "",
+      "rank": "g",
+      "item": "백원호 질긴꼬리",
+      "itemJa": "白猿狐の靭尾",
+      "probability": "10%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "shiny",
+      "conditionNote": "유실물",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_070",
+      "monster": "케차와차 아종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "백원호 중장골",
+      "itemJa": "白猿狐の重長骨",
+      "probability": "28%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_071",
+      "monster": "케차와차 아종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "업화주머니",
+      "itemJa": "業炎袋",
+      "probability": "25%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_072",
+      "monster": "케차와차 아종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "백원호 강고리발톱",
+      "itemJa": "白猿狐の剛鉤爪",
+      "probability": "20%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_073",
+      "monster": "케차와차 아종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "백원호 질긴꼬리",
+      "itemJa": "白猿狐の靭尾",
+      "probability": "12%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_074",
+      "monster": "케차와차 아종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "중후한 뼈×2",
+      "itemJa": "重厚な骨",
+      "probability": "10%",
+      "quantity": 2,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_075",
+      "monster": "케차와차 아종",
+      "method": "포획 보수",
+      "count": "",
+      "rank": "g",
+      "item": "백원호 지옥귀",
+      "itemJa": "白猿狐の地獄耳",
+      "probability": "5%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "capture",
+      "conditionNote": "포획 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_076",
+      "monster": "케차와차 아종",
+      "method": "귀 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "백원호 지옥귀",
+      "itemJa": "白猿狐の地獄耳",
+      "probability": "75%",
+      "quantity": 1,
+      "part": "귀",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "귀 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_077",
+      "monster": "케차와차 아종",
+      "method": "귀 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "업화주머니",
+      "itemJa": "業炎袋",
+      "probability": "25%",
+      "quantity": 1,
+      "part": "귀",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "귀 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_078",
+      "monster": "케차와차 아종",
+      "method": "발톱 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "백원호 강고리발톱",
+      "itemJa": "白猿狐の剛鉤爪",
+      "probability": "60%",
+      "quantity": 1,
+      "part": "발톱",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "발톱 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_079",
+      "monster": "케차와차 아종",
+      "method": "발톱 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "백원호 중장골",
+      "itemJa": "白猿狐の重長骨",
+      "probability": "40%",
+      "quantity": 1,
+      "part": "발톱",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "발톱 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_080",
+      "monster": "케차와차 아종",
+      "method": "꼬리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "백원호 질긴꼬리",
+      "itemJa": "白猿狐の靭尾",
+      "probability": "50%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "꼬리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_081",
+      "monster": "케차와차 아종",
+      "method": "꼬리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "백원호 억센털+",
+      "itemJa": "白猿狐の豪剛毛",
+      "probability": "40%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "꼬리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_082",
+      "monster": "케차와차 아종",
+      "method": "꼬리 파괴 보수",
+      "count": "",
+      "rank": "g",
+      "item": "백원호 중장골",
+      "itemJa": "白猿狐の重長骨",
+      "probability": "10%",
+      "quantity": 1,
+      "part": "꼬리",
+      "acquisitionCategory": "part_break",
+      "conditionNote": "꼬리 파괴 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_083",
+      "monster": "케차와차 아종",
+      "method": "광룡화 보수",
+      "count": "",
+      "rank": "g",
+      "item": "재앙의 광룡결정",
+      "itemJa": "禍 々 しい狂 竜 結晶",
+      "probability": "80%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "virus",
+      "conditionNote": "광룡화 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
+    },
+    {
+      "id": "reward_hu0117_g_coverage_084",
+      "monster": "케차와차 아종",
+      "method": "광룡화 보수",
+      "count": "",
+      "rank": "g",
+      "item": "순수의 광룡결정",
+      "itemJa": "穢れなき狂 竜 結晶",
+      "probability": "20%",
+      "quantity": 1,
+      "part": "",
+      "acquisitionCategory": "virus",
+      "conditionNote": "광룡화 보수",
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank",
+      "verificationStatus": "mh4u_table_reference_korean_runtime_unverified"
     }
   ],
   "items": [
@@ -1227,6 +2571,896 @@
         "objective": "다라 아마듈라 토벌",
         "source": "https://monhammer.com/archives/9781.html"
       }
+    ],
+    "item_mh4u_0678": [
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "몸통 갈무리",
+        "rank": "g",
+        "probability": "43%",
+        "count": "3회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "꼬리 절단 갈무리",
+        "rank": "g",
+        "probability": "45%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "유실물",
+        "rank": "g",
+        "probability": "31%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "22%",
+        "count": "",
+        "quantity": 2,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "머리 파괴 보수",
+        "rank": "g",
+        "probability": "25%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "날개 파괴 보수",
+        "rank": "g",
+        "probability": "40%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0680": [
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "몸통 갈무리",
+        "rank": "g",
+        "probability": "29%",
+        "count": "3회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "꼬리 절단 갈무리",
+        "rank": "g",
+        "probability": "30%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "30%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "머리 파괴 보수",
+        "rank": "g",
+        "probability": "50%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "등 파괴 보수",
+        "rank": "g",
+        "probability": "69%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0682": [
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "몸통 갈무리",
+        "rank": "g",
+        "probability": "10%",
+        "count": "3회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "꼬리 절단 갈무리",
+        "rank": "g",
+        "probability": "10%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "등 파괴 보수",
+        "rank": "g",
+        "probability": "30%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0715": [
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "몸통 갈무리",
+        "rank": "g",
+        "probability": "10%",
+        "count": "3회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "유실물",
+        "rank": "g",
+        "probability": "10%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "20%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "머리 파괴 보수",
+        "rank": "g",
+        "probability": "15%",
+        "count": "",
+        "quantity": 2,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "몸통 갈무리",
+        "rank": "g",
+        "probability": "12%",
+        "count": "3회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "유실물",
+        "rank": "g",
+        "probability": "10%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "18%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "머리 파괴 보수",
+        "rank": "g",
+        "probability": "15%",
+        "count": "",
+        "quantity": 2,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "등 파괴 보수",
+        "rank": "g",
+        "probability": "30%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0341": [
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "몸통 갈무리",
+        "rank": "g",
+        "probability": "8%",
+        "count": "3회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "10%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "몸통 갈무리",
+        "rank": "g",
+        "probability": "12%",
+        "count": "3회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "25%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "귀 파괴 보수",
+        "rank": "g",
+        "probability": "25%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0671": [
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "꼬리 절단 갈무리",
+        "rank": "g",
+        "probability": "10%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "4%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "머리 파괴 보수",
+        "rank": "g",
+        "probability": "6%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0672": [
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "꼬리 절단 갈무리",
+        "rank": "g",
+        "probability": "5%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "유실물",
+        "rank": "g",
+        "probability": "4%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "7%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "머리 파괴 보수",
+        "rank": "g",
+        "probability": "4%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "등 파괴 보수",
+        "rank": "g",
+        "probability": "1%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_1b84006d44d8": [
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "유실물",
+        "rank": "g",
+        "probability": "55%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "유실물",
+        "rank": "g",
+        "probability": "55%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0713": [
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "7%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "몸통 갈무리",
+        "rank": "g",
+        "probability": "3%",
+        "count": "3회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0711": [
+      {
+        "type": "monster",
+        "monster": "리오레이아 희소종",
+        "method": "날개 파괴 보수",
+        "rank": "g",
+        "probability": "60%",
+        "count": "",
+        "quantity": 2,
+        "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "날개 파괴 보수",
+        "rank": "g",
+        "probability": "60%",
+        "count": "",
+        "quantity": 2,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0705": [
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "몸통 갈무리",
+        "rank": "g",
+        "probability": "43%",
+        "count": "3회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "꼬리 절단 갈무리",
+        "rank": "g",
+        "probability": "15%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "유실물",
+        "rank": "g",
+        "probability": "32%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "25%",
+        "count": "",
+        "quantity": 2,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "머리 파괴 보수",
+        "rank": "g",
+        "probability": "50%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "날개 파괴 보수",
+        "rank": "g",
+        "probability": "15%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0707": [
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "몸통 갈무리",
+        "rank": "g",
+        "probability": "30%",
+        "count": "3회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "꼬리 절단 갈무리",
+        "rank": "g",
+        "probability": "8%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "40%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "머리 파괴 보수",
+        "rank": "g",
+        "probability": "25%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "등 파괴 보수",
+        "rank": "g",
+        "probability": "69%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0709": [
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "꼬리 절단 갈무리",
+        "rank": "g",
+        "probability": "60%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "10%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0695": [
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "꼬리 절단 갈무리",
+        "rank": "g",
+        "probability": "12%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "머리 파괴 보수",
+        "rank": "g",
+        "probability": "6%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0696": [
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "꼬리 절단 갈무리",
+        "rank": "g",
+        "probability": "5%",
+        "count": "1회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "유실물",
+        "rank": "g",
+        "probability": "3%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "7%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "머리 파괴 보수",
+        "rank": "g",
+        "probability": "4%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "등 파괴 보수",
+        "rank": "g",
+        "probability": "1%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0691": [
+      {
+        "type": "monster",
+        "monster": "리오레우스 희소종",
+        "method": "날개 파괴 보수",
+        "rank": "g",
+        "probability": "25%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0484": [
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "몸통 갈무리",
+        "rank": "g",
+        "probability": "45%",
+        "count": "3회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "유실물",
+        "rank": "g",
+        "probability": "35%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "꼬리 파괴 보수",
+        "rank": "g",
+        "probability": "40%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0485": [
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "몸통 갈무리",
+        "rank": "g",
+        "probability": "32%",
+        "count": "3회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "28%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "발톱 파괴 보수",
+        "rank": "g",
+        "probability": "40%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "꼬리 파괴 보수",
+        "rank": "g",
+        "probability": "10%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_bf13a6bc33f0": [
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "몸통 갈무리",
+        "rank": "g",
+        "probability": "12%",
+        "count": "3회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "10%",
+        "count": "",
+        "quantity": 2,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0488": [
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "몸통 갈무리",
+        "rank": "g",
+        "probability": "9%",
+        "count": "3회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "유실물",
+        "rank": "g",
+        "probability": "10%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "12%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "꼬리 파괴 보수",
+        "rank": "g",
+        "probability": "50%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0487": [
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "몸통 갈무리",
+        "rank": "g",
+        "probability": "2%",
+        "count": "3회",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "5%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "귀 파괴 보수",
+        "rank": "g",
+        "probability": "75%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_8e5db727e558": [
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "유실물",
+        "rank": "g",
+        "probability": "55%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_mh4u_0486": [
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "포획 보수",
+        "rank": "g",
+        "probability": "20%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      },
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "발톱 파괴 보수",
+        "rank": "g",
+        "probability": "60%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_2d18b647f10a": [
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "광룡화 보수",
+        "rank": "g",
+        "probability": "80%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      }
+    ],
+    "item_9d0dd20d8347": [
+      {
+        "type": "monster",
+        "monster": "케차와차 아종",
+        "method": "광룡화 보수",
+        "rank": "g",
+        "probability": "20%",
+        "count": "",
+        "quantity": 1,
+        "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+      }
     ]
   },
   "itemIndex": {
@@ -1293,6 +3527,106 @@
     "item_a024b69f3b5f": {
       "acquire": 1,
       "uses": 32
+    },
+    "item_mh4u_0678": {
+      "acquire": 6,
+      "uses": 13
+    },
+    "item_mh4u_0680": {
+      "acquire": 5,
+      "uses": 18
+    },
+    "item_mh4u_0682": {
+      "acquire": 3,
+      "uses": 9
+    },
+    "item_mh4u_0715": {
+      "acquire": 9,
+      "uses": 20
+    },
+    "item_mh4u_0341": {
+      "acquire": 48,
+      "uses": 59
+    },
+    "item_mh4u_0671": {
+      "acquire": 43,
+      "uses": 48
+    },
+    "item_mh4u_0672": {
+      "acquire": 22,
+      "uses": 27
+    },
+    "item_1b84006d44d8": {
+      "acquire": 86,
+      "uses": 0
+    },
+    "item_mh4u_0713": {
+      "acquire": 50,
+      "uses": 32
+    },
+    "item_mh4u_0711": {
+      "acquire": 7,
+      "uses": 18
+    },
+    "item_mh4u_0705": {
+      "acquire": 6,
+      "uses": 15
+    },
+    "item_mh4u_0707": {
+      "acquire": 5,
+      "uses": 19
+    },
+    "item_mh4u_0709": {
+      "acquire": 2,
+      "uses": 14
+    },
+    "item_mh4u_0695": {
+      "acquire": 44,
+      "uses": 52
+    },
+    "item_mh4u_0696": {
+      "acquire": 23,
+      "uses": 34
+    },
+    "item_mh4u_0691": {
+      "acquire": 6,
+      "uses": 20
+    },
+    "item_mh4u_0484": {
+      "acquire": 10,
+      "uses": 19
+    },
+    "item_mh4u_0485": {
+      "acquire": 12,
+      "uses": 15
+    },
+    "item_bf13a6bc33f0": {
+      "acquire": 48,
+      "uses": 80
+    },
+    "item_mh4u_0488": {
+      "acquire": 12,
+      "uses": 8
+    },
+    "item_mh4u_0487": {
+      "acquire": 6,
+      "uses": 18
+    },
+    "item_8e5db727e558": {
+      "acquire": 10,
+      "uses": 0
+    },
+    "item_mh4u_0486": {
+      "acquire": 8,
+      "uses": 11
+    },
+    "item_2d18b647f10a": {
+      "acquire": 77,
+      "uses": 0
+    },
+    "item_9d0dd20d8347": {
+      "acquire": 62,
+      "uses": 1
     }
   },
   "monsterRef": {
@@ -2791,5 +5125,2343 @@
       "신규 중미갑각 한국어 이름 잠정 번역.",
       "기존 상위 및 다른 몬스터 보수 보존."
     ]
-  }
+  },
+  "additionalMonsterRefs": {
+    "monster_573e9e80d879": {
+      "monster": "리오레이아 희소종",
+      "items": [
+        {
+          "name": "금화룡 가시+",
+          "id": "item_mh4u_0681"
+        },
+        {
+          "name": "금화룡 견갑각",
+          "id": "item_mh4u_0679"
+        },
+        {
+          "name": "금화룡 두툼비늘",
+          "id": "item_mh4u_0678"
+        },
+        {
+          "name": "금화룡 비늘+",
+          "id": "item_mh4u_0677"
+        },
+        {
+          "name": "금화룡 비밀가시",
+          "id": "item_mh4u_0682"
+        },
+        {
+          "name": "금화룡 중갑각",
+          "id": "item_mh4u_0680"
+        }
+      ],
+      "quests": [
+        {
+          "id": "event-episodic-093",
+          "questType": "event",
+          "questTypeLabel": "이벤트",
+          "level": "★10",
+          "name": "번외: 숙녀의 반격",
+          "objective": "리오레이아 희소종 1마리 수렵",
+          "location": "탑 꼭대기"
+        },
+        {
+          "id": "event-high-033",
+          "questType": "event",
+          "questTypeLabel": "이벤트",
+          "level": "★7",
+          "name": "USJ: 뜨거운 티켓",
+          "objective": "리오레우스 아종 1마리와 리오레이아 희소종 1마리 수렵",
+          "location": "격투장"
+        },
+        {
+          "id": "event-high-030",
+          "questType": "event",
+          "questTypeLabel": "이벤트",
+          "level": "★7",
+          "name": "왕가의 부흥",
+          "objective": "리오레이아 희소종 1마리 수렵",
+          "location": "탑 꼭대기"
+        },
+        {
+          "id": "quest_537d901d0476",
+          "questType": "hub",
+          "questTypeLabel": "집회소",
+          "level": "★7",
+          "name": "고난도: 여왕들이어, 알현을!",
+          "objective": "리오레이아 1마리와 리오레이아 아종 1마리와 리오레이아 희소종 1마리 수렵",
+          "location": "탑 꼭대기"
+        },
+        {
+          "id": "quest_e5ce346546de",
+          "questType": "hub",
+          "questTypeLabel": "집회소",
+          "level": "★7",
+          "name": "태양과 달이 교차할 때",
+          "objective": "리오레우스 희소종 1마리와 리오레이아 희소종 1마리 수렵",
+          "location": "탑 꼭대기"
+        },
+        {
+          "id": "quest_25496b9ac99d",
+          "questType": "hub",
+          "questTypeLabel": "집회소",
+          "level": "★7",
+          "name": "황금의 월륜",
+          "objective": "리오레이아 희소종 1마리 수렵",
+          "location": "탑 꼭대기"
+        },
+        {
+          "id": "quest_3edb7fb965b4",
+          "questType": "village",
+          "questTypeLabel": "여단",
+          "level": "★10",
+          "name": "동틀 무렵의 여왕",
+          "objective": "리오레이아 희소종 1마리 수렵",
+          "location": "탑 꼭대기"
+        }
+      ],
+      "uses": [
+        {
+          "type": "weapon",
+          "id": "weapon_468d4f720e84",
+          "name": "전설J레가시",
+          "weaponType": "차지액스",
+          "method": "강화",
+          "viaItems": [
+            "금화룡 가시+"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_5a8e9f7a0c0d",
+          "name": "건곤의 화룡곤",
+          "weaponType": "조충곤",
+          "method": "생산",
+          "viaItems": [
+            "금화룡 가시+"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_0020ca2e4a96",
+          "name": "난만의 대노",
+          "weaponType": "라이트보우건",
+          "method": "강화",
+          "viaItems": [
+            "금화룡 견갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_834d53966cd7",
+          "name": "월천 셀레네",
+          "weaponType": "활",
+          "method": "강화",
+          "viaItems": [
+            "금화룡 가시+",
+            "금화룡 견갑각",
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_63f865d8c4d5",
+          "name": "골드매로우",
+          "weaponType": "한손검",
+          "method": "강화",
+          "viaItems": [
+            "금화룡 견갑각",
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_edb35aa885f7",
+          "name": "골드레이디어스",
+          "weaponType": "한손검",
+          "method": "강화",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_ab961216ae39",
+          "name": "격암수룡",
+          "weaponType": "쌍검",
+          "method": "강화",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_37ffdc79c723",
+          "name": "골드리코더",
+          "weaponType": "수렵피리",
+          "method": "강화",
+          "viaItems": [
+            "금화룡 견갑각",
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_fdb976490ca9",
+          "name": "퀸버스트",
+          "weaponType": "건랜스",
+          "method": "강화",
+          "viaItems": [
+            "금화룡 가시+",
+            "금화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_b490da3cca72",
+          "name": "MHB골드로고재킷",
+          "part": "body",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_1eee7ca8c053",
+          "name": "MHB실버로고재킷",
+          "part": "body",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_f1df9cc8b784",
+          "name": "격분겉옷",
+          "part": "body",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_ea8b79ad1c8b",
+          "name": "격분하의",
+          "part": "legs",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_33dddecb884f",
+          "name": "리벨리언그리브",
+          "part": "legs",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_7448cf7979ce",
+          "name": "골드루나헬름",
+          "part": "head",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 가시+",
+            "금화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_9dc90283ce60",
+          "name": "골드루나메일",
+          "part": "body",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_dd3755fbf21c",
+          "name": "골드루나암",
+          "part": "arms",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_5d3064355ba4",
+          "name": "골드루나코일",
+          "part": "waist",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_8140e311b5cd",
+          "name": "골드루나그리브",
+          "part": "legs",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 견갑각",
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_85095cf0d5d7",
+          "name": "헬리오스헬름",
+          "part": "head",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 가시+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_78df11d52e54",
+          "name": "셀레네헬름",
+          "part": "head",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 가시+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_e9bb28af68ab",
+          "name": "인내의 버선·천",
+          "part": "legs",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_00c1ab686f87",
+          "name": "스타루크헬름",
+          "part": "head",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 가시+",
+            "금화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_ad5f7f206b02",
+          "name": "스타루크메일",
+          "part": "body",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_dff8aa3a4b4e",
+          "name": "스타루크암",
+          "part": "arms",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_47120992637a",
+          "name": "스타루크코일",
+          "part": "waist",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_6aa5af9683c5",
+          "name": "스타루크그리브",
+          "part": "legs",
+          "hunterType": "blade",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_b4cf6be7a8c8",
+          "name": "골드루나캡",
+          "part": "head",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 가시+",
+            "금화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_27e97f350482",
+          "name": "골드루나리지스트",
+          "part": "body",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_90b1e196c64d",
+          "name": "골드루나가드",
+          "part": "arms",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_bb26eba4692d",
+          "name": "골드루나코트",
+          "part": "waist",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_4ecacecb9803",
+          "name": "골드루나레깅스",
+          "part": "legs",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 견갑각",
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_ae62cd7ada11",
+          "name": "심멸장속",
+          "part": "body",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_7bca8f0fd3f1",
+          "name": "심멸버선",
+          "part": "legs",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_a24c09d19688",
+          "name": "라이엇레깅스",
+          "part": "legs",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_6e1e6c61e943",
+          "name": "인내의 버선·지",
+          "part": "legs",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_6b04cdb7e43d",
+          "name": "헬리오스캡",
+          "part": "head",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 가시+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_a5abb5e74a8f",
+          "name": "셀레네캡",
+          "part": "head",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 가시+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_d391c3e90783",
+          "name": "스타루크캡",
+          "part": "head",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 가시+",
+            "금화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_17129f79537b",
+          "name": "스타루크리지스트",
+          "part": "body",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_0ae51836b1de",
+          "name": "스타루크가드",
+          "part": "arms",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_d4568ac1b129",
+          "name": "스타루크코트",
+          "part": "waist",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_1c0a49985f4d",
+          "name": "스타루크레깅스",
+          "part": "legs",
+          "hunterType": "gunner",
+          "viaItems": [
+            "금화룡 비늘+"
+          ]
+        },
+        {
+          "type": "decoration",
+          "id": "deco_888f4c1862ed",
+          "name": "은총주【1】",
+          "slots": 1,
+          "viaItems": [
+            "금화룡 견갑각"
+          ]
+        },
+        {
+          "type": "decoration",
+          "id": "deco_43f453d12925",
+          "name": "운수주【3】",
+          "slots": 3,
+          "viaItems": [
+            "금화룡 가시+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_973f9c33dbed",
+          "name": "골드루나Z그리브",
+          "part": "legs",
+          "hunterType": "blade",
+          "count": 4,
+          "materials": "금화룡 중갑각*5 금화룡 두툼비늘*4 중룡골*5 고룡의 대보옥*1",
+          "viaItems": [
+            "금화룡 두툼비늘",
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_520ca8ccfa64",
+          "name": "골드루나Z레깅스",
+          "part": "legs",
+          "hunterType": "gunner",
+          "count": 4,
+          "materials": "금화룡 중갑각*5 금화룡 두툼비늘*4 중룡골*5 고룡의 대보옥*1",
+          "viaItems": [
+            "금화룡 두툼비늘",
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_707aba2c425c",
+          "name": "골드루나Z리지스트",
+          "part": "body",
+          "hunterType": "gunner",
+          "count": 5,
+          "materials": "금화룡 두툼비늘*5 대룡옥*1 자화룡 홍옥*2 코스모라이트광석*4",
+          "viaItems": [
+            "금화룡 두툼비늘"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_1ee42d33642e",
+          "name": "골드루나Z메일",
+          "part": "body",
+          "hunterType": "blade",
+          "count": 5,
+          "materials": "금화룡 두툼비늘*5 대룡옥*1 자화룡 홍옥*2 코스모라이트광석*4",
+          "viaItems": [
+            "금화룡 두툼비늘"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_f4677d8512bd",
+          "name": "골드루나Z코일",
+          "part": "waist",
+          "hunterType": "blade",
+          "count": 5,
+          "materials": "금화룡 두툼비늘*5 금화룡 중갑각*3 황염의 물방울*3 진홍련석*3",
+          "viaItems": [
+            "금화룡 두툼비늘",
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_3b02d5939107",
+          "name": "골드루나Z코트",
+          "part": "waist",
+          "hunterType": "gunner",
+          "count": 5,
+          "materials": "금화룡 두툼비늘*5 금화룡 중갑각*3 황염의 물방울*3 진홍련석*3",
+          "viaItems": [
+            "금화룡 두툼비늘",
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_254b4a49a71c",
+          "name": "황총창 아스타르테",
+          "weaponType": "건랜스",
+          "method": "강화",
+          "count": 5,
+          "materials": "금화룡 두툼비늘×5 금화룡 중갑각×2 금화룡 비밀가시×2 자화룡 천린×1",
+          "viaItems": [
+            "금화룡 두툼비늘",
+            "금화룡 비밀가시",
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_8c8c6a524ffd",
+          "name": "G블레이드",
+          "weaponType": "대검",
+          "method": "생산",
+          "count": 6,
+          "materials": "안내원티켓×3 금화룡 두툼비늘×6 중룡골×5 대룡옥×1",
+          "viaItems": [
+            "금화룡 두툼비늘"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_eaafe08bd0f3",
+          "name": "루나리코더",
+          "weaponType": "수렵피리",
+          "method": "강화",
+          "count": 6,
+          "materials": "금화룡 두툼비늘×6 금화룡 중갑각×4 황염의 물방울×3 자화룡 천린×1",
+          "viaItems": [
+            "금화룡 두툼비늘",
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_626e6404e070",
+          "name": "황암수룡",
+          "weaponType": "쌍검",
+          "method": "강화",
+          "count": 6,
+          "materials": "은화룡 두툼비늘×6 금화룡 두툼비늘×6 화룡 천린×1 자화룡 천린×1",
+          "viaItems": [
+            "금화룡 두툼비늘"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_5af3099077a0",
+          "name": "루너틱로즈",
+          "weaponType": "한손검",
+          "method": "강화",
+          "count": 5,
+          "materials": "금화룡 중갑각×3 금화룡 두툼비늘×5 금화룡 비밀가시×3 자화룡 천린×1",
+          "viaItems": [
+            "금화룡 두툼비늘",
+            "금화룡 비밀가시",
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_bcad18c9bf1c",
+          "name": "애니얼러솔",
+          "weaponType": "한손검",
+          "method": "강화",
+          "count": 8,
+          "materials": "금화룡 두툼비늘×8 자화룡 천린×1 화룡 천린×1 패왕의 증표G×3",
+          "viaItems": [
+            "금화룡 두툼비늘"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_e9c60508238a",
+          "name": "월창 아르테미스",
+          "weaponType": "활",
+          "method": "강화",
+          "count": 5,
+          "materials": "금화룡 두툼비늘×5 금화룡 중갑각×4 금화룡 비밀가시×2 자화룡 천각×1",
+          "viaItems": [
+            "금화룡 두툼비늘",
+            "금화룡 비밀가시",
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_93d5abb242d6",
+          "name": "골드루나Z캡",
+          "part": "head",
+          "hunterType": "gunner",
+          "count": 3,
+          "materials": "금화룡 비밀가시*3 금화룡 중갑각*5 황염의 물방울*3 업화주머니*3",
+          "viaItems": [
+            "금화룡 비밀가시",
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_a19741ea97cf",
+          "name": "골드루나Z헬름",
+          "part": "head",
+          "hunterType": "blade",
+          "count": 3,
+          "materials": "금화룡 비밀가시*3 금화룡 중갑각*5 황염의 물방울*3 업화주머니*3",
+          "viaItems": [
+            "금화룡 비밀가시",
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_d0186e1b7e08",
+          "name": "황룡총창 티아마트",
+          "weaponType": "건랜스",
+          "method": "강화",
+          "count": 2,
+          "materials": "금화룡 중갑각×7 금화룡 비밀가시×2 고룡의 대보옥×1 패왕의 증표G×3",
+          "viaItems": [
+            "금화룡 비밀가시",
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_2021e3b70eea",
+          "name": "성진의 황룡극",
+          "weaponType": "조충곤",
+          "method": "강화",
+          "count": 2,
+          "materials": "화룡 천린×1 금화룡 비밀가시×2 ●엽충Lv12소재",
+          "viaItems": [
+            "금화룡 비밀가시"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_3fcb346301cc",
+          "name": "루나에오스트레",
+          "weaponType": "차지액스",
+          "method": "강화",
+          "count": 2,
+          "materials": "금화룡 비밀가시×2 황염의 물방울×3 금화룡 중갑각×5 자화룡 천린×1",
+          "viaItems": [
+            "금화룡 비밀가시",
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_eb635db276f1",
+          "name": "후비룡포【천엽벚】",
+          "weaponType": "헤비보우건",
+          "method": "강화",
+          "count": 2,
+          "materials": "금화룡 중갑각×8 멜랑제광석×5 금화룡 비밀가시×2 자화룡 천린×1",
+          "viaItems": [
+            "금화룡 비밀가시",
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_8d1e8c7b5d8e",
+          "name": "골드루나Z가드",
+          "part": "arms",
+          "hunterType": "gunner",
+          "count": 5,
+          "materials": "금화룡 중갑각*5 화룡 강날개발톱*4 자화룡 천린*1 진홍련석*4",
+          "viaItems": [
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_5c0771fd56b5",
+          "name": "골드루나Z암",
+          "part": "arms",
+          "hunterType": "blade",
+          "count": 5,
+          "materials": "금화룡 중갑각*5 화룡 강날개발톱*4 자화룡 천린*1 진홍련석*4",
+          "viaItems": [
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_d34aa5e0d882",
+          "name": "금화농은의 대노",
+          "weaponType": "라이트보우건",
+          "method": "강화",
+          "count": 4,
+          "materials": "은화룡 중갑각×4 금화룡 중갑각×4 화룡 천린×1 자화룡 천린×1",
+          "viaItems": [
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_827d42d88d57",
+          "name": "플래티넘던",
+          "weaponType": "한손검",
+          "method": "강화",
+          "count": 5,
+          "materials": "금화룡 중갑각×5 은화룡 중갑각×5 황염의 물방울×3 은화룡 질긴꼬리×2",
+          "viaItems": [
+            "금화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_827d42d88d57",
+          "name": "플래티넘던",
+          "weaponType": "한손검",
+          "method": "생산",
+          "count": 10,
+          "materials": "금화룡 중갑각×10 은화룡 중갑각×10 자화룡 천린×1 화룡 천린×1",
+          "viaItems": [
+            "금화룡 중갑각"
+          ]
+        }
+      ]
+    },
+    "monster_fcaa117bd72e": {
+      "monster": "리오레우스 희소종",
+      "items": [
+        {
+          "name": "은화룡 견갑각",
+          "id": "item_mh4u_0706"
+        },
+        {
+          "name": "은화룡 꼬리",
+          "id": "item_mh4u_0708"
+        },
+        {
+          "name": "은화룡 두툼비늘",
+          "id": "item_mh4u_0705"
+        },
+        {
+          "name": "은화룡 비늘+",
+          "id": "item_mh4u_0704"
+        },
+        {
+          "name": "은화룡 중갑각",
+          "id": "item_mh4u_0707"
+        },
+        {
+          "name": "은화룡 질긴꼬리",
+          "id": "item_mh4u_0709"
+        }
+      ],
+      "quests": [
+        {
+          "id": "event-g-062",
+          "questType": "event",
+          "questTypeLabel": "이벤트",
+          "level": "G★3",
+          "name": "은빛 왕의 잠",
+          "objective": "리오레우스 희소종 1마리 수렵",
+          "location": "탑 꼭대기"
+        },
+        {
+          "id": "event-high-029",
+          "questType": "event",
+          "questTypeLabel": "이벤트",
+          "level": "★7",
+          "name": "탑의 재앙",
+          "objective": "리오레우스 희소종 1마리 수렵",
+          "location": "탑 꼭대기"
+        },
+        {
+          "id": "quest_1a830e9e8450",
+          "questType": "hub",
+          "questTypeLabel": "집회소",
+          "level": "★7",
+          "name": "고난도: 제왕들을 뵙나이다",
+          "objective": "리오레우스 1마리와 리오레우스 아종 1마리와 리오레우스 희소종 1마리 수렵",
+          "location": "탑 꼭대기"
+        },
+        {
+          "id": "quest_3a4426a2d764",
+          "questType": "hub",
+          "questTypeLabel": "집회소",
+          "level": "★7",
+          "name": "은백의 화륜",
+          "objective": "리오레우스 희소종 1마리 수렵",
+          "location": "탑 꼭대기"
+        },
+        {
+          "id": "quest_e5ce346546de",
+          "questType": "hub",
+          "questTypeLabel": "집회소",
+          "level": "★7",
+          "name": "태양과 달이 교차할 때",
+          "objective": "리오레우스 희소종 1마리와 리오레이아 희소종 1마리 수렵",
+          "location": "탑 꼭대기"
+        },
+        {
+          "id": "quest_898451dcdaad",
+          "questType": "village",
+          "questTypeLabel": "여단",
+          "level": "★10",
+          "name": "백일의 왕",
+          "objective": "리오레우스 희소종 1마리 수렵",
+          "location": "탑 꼭대기"
+        }
+      ],
+      "uses": [
+        {
+          "type": "weapon",
+          "id": "weapon_13eeb67ffd04",
+          "name": "휘검 리오레우스",
+          "weaponType": "대검",
+          "method": "강화",
+          "viaItems": [
+            "은화룡 견갑각",
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_705d1b635bca",
+          "name": "업화부 헤르메스레이",
+          "weaponType": "차지액스",
+          "method": "강화",
+          "viaItems": [
+            "은화룡 견갑각",
+            "은화룡 꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_39a030a4c95e",
+          "name": "열일부 헤르메스크릭",
+          "weaponType": "차지액스",
+          "method": "강화",
+          "viaItems": [
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_468d4f720e84",
+          "name": "전설J레가시",
+          "weaponType": "차지액스",
+          "method": "강화",
+          "viaItems": [
+            "은화룡 꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_5a8e9f7a0c0d",
+          "name": "건곤의 화룡곤",
+          "weaponType": "조충곤",
+          "method": "생산",
+          "viaItems": [
+            "은화룡 꼬리",
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_0020ca2e4a96",
+          "name": "난만의 대노",
+          "weaponType": "라이트보우건",
+          "method": "강화",
+          "viaItems": [
+            "은화룡 견갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_d053c420fc18",
+          "name": "염과포 블레이즈헬",
+          "weaponType": "헤비보우건",
+          "method": "강화",
+          "viaItems": [
+            "은화룡 견갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_a6415dc3e759",
+          "name": "천개 휴페리온",
+          "weaponType": "활",
+          "method": "강화",
+          "viaItems": [
+            "은화룡 견갑각",
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_0c7ecd2f76bd",
+          "name": "비룡도【은】",
+          "weaponType": "태도",
+          "method": "강화",
+          "viaItems": [
+            "은화룡 견갑각",
+            "은화룡 꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_0c7ecd2f76bd",
+          "name": "비룡도【은】",
+          "weaponType": "태도",
+          "method": "생산",
+          "viaItems": [
+            "은화룡 견갑각",
+            "은화룡 꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_ab961216ae39",
+          "name": "격암수룡",
+          "weaponType": "쌍검",
+          "method": "강화",
+          "viaItems": [
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_0eee2865f0f9",
+          "name": "성쇄 프로메테올",
+          "weaponType": "해머",
+          "method": "강화",
+          "viaItems": [
+            "은화룡 견갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_873350395d05",
+          "name": "실버프로미넌스",
+          "weaponType": "랜스",
+          "method": "강화",
+          "viaItems": [
+            "은화룡 꼬리",
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_f0cb2972c155",
+          "name": "실버루크",
+          "weaponType": "건랜스",
+          "method": "강화",
+          "viaItems": [
+            "은화룡 견갑각",
+            "은화룡 꼬리",
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_1ef68defdd35",
+          "name": "건채리엇",
+          "weaponType": "건랜스",
+          "method": "강화",
+          "viaItems": [
+            "은화룡 견갑각",
+            "은화룡 꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_f2ea1de7f4f4",
+          "name": "염부 리오블레이어드",
+          "weaponType": "슬래시액스",
+          "method": "강화",
+          "viaItems": [
+            "은화룡 꼬리",
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_c4956ad828d3",
+          "name": "격분장갑",
+          "part": "arms",
+          "hunterType": "blade",
+          "viaItems": [
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_42d6add905f5",
+          "name": "리벨리언암",
+          "part": "arms",
+          "hunterType": "blade",
+          "viaItems": [
+            "은화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_dd2d2cd874fb",
+          "name": "실버솔헬름",
+          "part": "head",
+          "hunterType": "blade",
+          "viaItems": [
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_6f48e86a03aa",
+          "name": "실버솔메일",
+          "part": "body",
+          "hunterType": "blade",
+          "viaItems": [
+            "은화룡 견갑각",
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_8965f856c732",
+          "name": "실버솔암",
+          "part": "arms",
+          "hunterType": "blade",
+          "viaItems": [
+            "은화룡 꼬리"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_10c5dce161ba",
+          "name": "실버솔코일",
+          "part": "waist",
+          "hunterType": "blade",
+          "viaItems": [
+            "은화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_fc36023bc0b7",
+          "name": "실버솔그리브",
+          "part": "legs",
+          "hunterType": "blade",
+          "viaItems": [
+            "은화룡 견갑각",
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_46e803718a49",
+          "name": "헬리오스코일",
+          "part": "waist",
+          "hunterType": "blade",
+          "viaItems": [
+            "은화룡 꼬리"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_5d0d95817bc2",
+          "name": "셀레네코일",
+          "part": "waist",
+          "hunterType": "blade",
+          "viaItems": [
+            "은화룡 꼬리"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_c08c6d89bb51",
+          "name": "EX크샤나앵크",
+          "part": "head",
+          "hunterType": "blade",
+          "viaItems": [
+            "은화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_7567f3b4e002",
+          "name": "EX크샤나딜",
+          "part": "body",
+          "hunterType": "blade",
+          "viaItems": [
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_5b49775ced42",
+          "name": "EX크샤나하투",
+          "part": "arms",
+          "hunterType": "blade",
+          "viaItems": [
+            "은화룡 꼬리"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_6c53994bdc0c",
+          "name": "EX크샤나안다",
+          "part": "waist",
+          "hunterType": "blade",
+          "viaItems": [
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_c86b5c5e3b8c",
+          "name": "EX크샤나페이르",
+          "part": "legs",
+          "hunterType": "blade",
+          "viaItems": [
+            "은화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_38d048dfa3a5",
+          "name": "인내의 띠·천",
+          "part": "waist",
+          "hunterType": "blade",
+          "viaItems": [
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_0ff48910ef07",
+          "name": "실버솔캡",
+          "part": "head",
+          "hunterType": "gunner",
+          "viaItems": [
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_a21761abb95f",
+          "name": "실버솔리지스트",
+          "part": "body",
+          "hunterType": "gunner",
+          "viaItems": [
+            "은화룡 견갑각",
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_bf972337edf9",
+          "name": "실버솔가드",
+          "part": "arms",
+          "hunterType": "gunner",
+          "viaItems": [
+            "은화룡 꼬리"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_f2664d84d86b",
+          "name": "실버솔코트",
+          "part": "waist",
+          "hunterType": "gunner",
+          "viaItems": [
+            "은화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_580ed1a3cd90",
+          "name": "실버솔레깅스",
+          "part": "legs",
+          "hunterType": "gunner",
+          "viaItems": [
+            "은화룡 견갑각",
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_5ba22ebcea60",
+          "name": "심멸장갑",
+          "part": "arms",
+          "hunterType": "gunner",
+          "viaItems": [
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_068aabc0384f",
+          "name": "EX크샤나슬러",
+          "part": "head",
+          "hunterType": "gunner",
+          "viaItems": [
+            "은화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_cb78edf78f95",
+          "name": "EX크샤나바달",
+          "part": "body",
+          "hunterType": "gunner",
+          "viaItems": [
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_546c5648a990",
+          "name": "EX크샤나마칸",
+          "part": "arms",
+          "hunterType": "gunner",
+          "viaItems": [
+            "은화룡 꼬리"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_fbd172d4c434",
+          "name": "EX크샤나아도미",
+          "part": "waist",
+          "hunterType": "gunner",
+          "viaItems": [
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_93e3dfd49aaf",
+          "name": "EX크샤나하디",
+          "part": "legs",
+          "hunterType": "gunner",
+          "viaItems": [
+            "은화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_82611c5d31ab",
+          "name": "라이엇가드",
+          "part": "arms",
+          "hunterType": "gunner",
+          "viaItems": [
+            "은화룡 견갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_91eca7335933",
+          "name": "인내의 띠·지",
+          "part": "waist",
+          "hunterType": "gunner",
+          "viaItems": [
+            "은화룡 비늘+"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_0d4d50d653a8",
+          "name": "헬리오스코트",
+          "part": "waist",
+          "hunterType": "gunner",
+          "viaItems": [
+            "은화룡 꼬리"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_38af9ce3428e",
+          "name": "셀레네코트",
+          "part": "waist",
+          "hunterType": "gunner",
+          "viaItems": [
+            "은화룡 꼬리"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_6f3168221324",
+          "name": "실버솔Z그리브",
+          "part": "legs",
+          "hunterType": "blade",
+          "count": 5,
+          "materials": "은화룡 중갑각*5 은화룡 두툼비늘*5 황염의 물방울*3 고룡의 대보옥*1",
+          "viaItems": [
+            "은화룡 두툼비늘",
+            "은화룡 중갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_0a7f69772106",
+          "name": "실버솔Z레깅스",
+          "part": "legs",
+          "hunterType": "gunner",
+          "count": 5,
+          "materials": "은화룡 중갑각*5 은화룡 두툼비늘*5 황염의 물방울*3 고룡의 대보옥*1",
+          "viaItems": [
+            "은화룡 두툼비늘",
+            "은화룡 중갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_511d24878e3f",
+          "name": "실버솔Z리지스트",
+          "part": "body",
+          "hunterType": "gunner",
+          "count": 6,
+          "materials": "은화룡 중갑각*5 은화룡 두툼비늘*6 화룡 강날개*3 중룡골*3",
+          "viaItems": [
+            "은화룡 두툼비늘",
+            "은화룡 중갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_d9ad5644ac96",
+          "name": "실버솔Z메일",
+          "part": "body",
+          "hunterType": "blade",
+          "count": 6,
+          "materials": "은화룡 중갑각*5 은화룡 두툼비늘*6 화룡 강날개*3 중룡골*3",
+          "viaItems": [
+            "은화룡 두툼비늘",
+            "은화룡 중갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_5f473885c883",
+          "name": "실버솔Z캡",
+          "part": "head",
+          "hunterType": "gunner",
+          "count": 5,
+          "materials": "은화룡 두툼비늘*5 대룡옥*1 황염의 물방울*3 퓨어크리스털*1",
+          "viaItems": [
+            "은화룡 두툼비늘"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_36163846e564",
+          "name": "실버솔Z헬름",
+          "part": "head",
+          "hunterType": "blade",
+          "count": 5,
+          "materials": "은화룡 두툼비늘*5 대룡옥*1 황염의 물방울*3 퓨어크리스털*1",
+          "viaItems": [
+            "은화룡 두툼비늘"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_bbf6aaf16252",
+          "name": "엔데�데어벨트",
+          "weaponType": "건랜스",
+          "method": "강화",
+          "count": 5,
+          "materials": "은화룡 질긴꼬리×1 은화룡 중갑각×3 은화룡 두툼비늘×5 화룡 천린×1",
+          "viaItems": [
+            "은화룡 두툼비늘",
+            "은화룡 중갑각",
+            "은화룡 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_d5be3c69c73c",
+          "name": "휘검 리오레우스+",
+          "weaponType": "대검",
+          "method": "강화",
+          "count": 3,
+          "materials": "은화룡 두툼비늘×3 은화룡 중갑각×4 황염의 물방울×2 화룡 천린×1",
+          "viaItems": [
+            "은화룡 두툼비늘",
+            "은화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_5d11831d6ece",
+          "name": "솔프로미넌스",
+          "weaponType": "랜스",
+          "method": "강화",
+          "count": 7,
+          "materials": "은화룡 두툼비늘×7 은화룡 질긴꼬리×3 황염의 물방울×3 화룡 천린×1",
+          "viaItems": [
+            "은화룡 두툼비늘",
+            "은화룡 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_c9c8d8a29890",
+          "name": "광염부 리오엑시드",
+          "weaponType": "슬래시액스",
+          "method": "강화",
+          "count": 6,
+          "materials": "은화룡 두툼비늘×6 은화룡 질긴꼬리×3 황염의 물방울×3 화룡 천린×1",
+          "viaItems": [
+            "은화룡 두툼비늘",
+            "은화룡 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_626e6404e070",
+          "name": "황암수룡",
+          "weaponType": "쌍검",
+          "method": "강화",
+          "count": 6,
+          "materials": "은화룡 두툼비늘×6 금화룡 두툼비늘×6 화룡 천린×1 자화룡 천린×1",
+          "viaItems": [
+            "은화룡 두툼비늘"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_5f09194f2198",
+          "name": "금화농은의 순부",
+          "weaponType": "차지액스",
+          "method": "강화",
+          "count": 8,
+          "materials": "은화룡 두툼비늘×8 은화룡 중갑각×4 황염의 물방울×3 고룡의 대보옥×1",
+          "viaItems": [
+            "은화룡 두툼비늘",
+            "은화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_6c7e6dd75fd2",
+          "name": "난만의 순부",
+          "weaponType": "차지액스",
+          "method": "강화",
+          "count": 4,
+          "materials": "은화룡 두툼비늘×4 은화룡 질긴꼬리×2 화룡 천린×1",
+          "viaItems": [
+            "은화룡 두툼비늘",
+            "은화룡 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_e6b8564c7b0c",
+          "name": "성쇄 프로메테올+",
+          "weaponType": "해머",
+          "method": "강화",
+          "count": 6,
+          "materials": "은화룡 중갑각×4 은화룡 두툼비늘×6 진홍련석×3 화룡 천린×1",
+          "viaItems": [
+            "은화룡 두툼비늘",
+            "은화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_dafc0350fa16",
+          "name": "숙명을 고한 우라누스",
+          "weaponType": "활",
+          "method": "강화",
+          "count": 8,
+          "materials": "은화룡 두툼비늘×8 은화룡 중갑각×6 황염의 물방울×3 화룡 천린×1",
+          "viaItems": [
+            "은화룡 두툼비늘",
+            "은화룡 중갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_3fb7a1be62b3",
+          "name": "실버솔Z코일",
+          "part": "waist",
+          "hunterType": "blade",
+          "count": 5,
+          "materials": "은화룡 중갑각*5 화룡 강날개*3 화룡 천린*1 업화주머니*3",
+          "viaItems": [
+            "은화룡 중갑각"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_efbbaf5f2469",
+          "name": "실버솔Z코트",
+          "part": "waist",
+          "hunterType": "gunner",
+          "count": 5,
+          "materials": "은화룡 중갑각*5 화룡 강날개*3 화룡 천린*1 업화주머니*3",
+          "viaItems": [
+            "은화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_bbf6aaf16252",
+          "name": "엔데�데어벨트",
+          "weaponType": "건랜스",
+          "method": "생산",
+          "count": 5,
+          "materials": "은화룡 질긴꼬리×3 은화룡 중갑각×5 황염의 물방울×5 화룡 천린×2",
+          "viaItems": [
+            "은화룡 중갑각",
+            "은화룡 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_2bb6b285a984",
+          "name": "휘왕검 리오레우스",
+          "weaponType": "대검",
+          "method": "강화",
+          "count": 3,
+          "materials": "은화룡 질긴꼬리×2 은화룡 중갑각×3 화룡 천린×1 패왕의 증표G×3",
+          "viaItems": [
+            "은화룡 중갑각",
+            "은화룡 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_d34aa5e0d882",
+          "name": "금화농은의 대노",
+          "weaponType": "라이트보우건",
+          "method": "강화",
+          "count": 4,
+          "materials": "은화룡 중갑각×4 금화룡 중갑각×4 화룡 천린×1 자화룡 천린×1",
+          "viaItems": [
+            "은화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_a380184b81f5",
+          "name": "디바인솔",
+          "weaponType": "랜스",
+          "method": "강화",
+          "count": 6,
+          "materials": "은화룡 질긴꼬리×3 은화룡 중갑각×6 고룡의 대보옥×1 패왕의 증표G×3",
+          "viaItems": [
+            "은화룡 중갑각",
+            "은화룡 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_07a14392e161",
+          "name": "비룡도【동백】",
+          "weaponType": "태도",
+          "method": "강화",
+          "count": 5,
+          "materials": "은화룡 중갑각×5 은화룡 질긴꼬리×2 황염의 물방울×3 화룡 천린×1",
+          "viaItems": [
+            "은화룡 중갑각",
+            "은화룡 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_827d42d88d57",
+          "name": "플래티넘던",
+          "weaponType": "한손검",
+          "method": "강화",
+          "count": 5,
+          "materials": "금화룡 중갑각×5 은화룡 중갑각×5 황염의 물방울×3 은화룡 질긴꼬리×2",
+          "viaItems": [
+            "은화룡 중갑각",
+            "은화룡 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_827d42d88d57",
+          "name": "플래티넘던",
+          "weaponType": "한손검",
+          "method": "생산",
+          "count": 10,
+          "materials": "금화룡 중갑각×10 은화룡 중갑각×10 자화룡 천린×1 화룡 천린×1",
+          "viaItems": [
+            "은화룡 중갑각"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_cfdd66c610a5",
+          "name": "성멸의 스바로그",
+          "weaponType": "해머",
+          "method": "강화",
+          "count": 8,
+          "materials": "은화룡 중갑각×8 황염의 물방울×2 은화룡 질긴꼬리×2 패왕의 증표G×3",
+          "viaItems": [
+            "은화룡 중갑각",
+            "은화룡 질긴꼬리"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_06b79f6cd205",
+          "name": "실버솔Z가드",
+          "part": "arms",
+          "hunterType": "gunner",
+          "count": 1,
+          "materials": "은화룡 질긴꼬리*1 화룡 홍옥*2 화룡 강날개발톱*4 진홍련석*3",
+          "viaItems": [
+            "은화룡 질긴꼬리"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_1f2790854137",
+          "name": "실버솔Z암",
+          "part": "arms",
+          "hunterType": "blade",
+          "count": 1,
+          "materials": "은화룡 질긴꼬리*1 화룡 홍옥*2 화룡 강날개발톱*4 진홍련석*3",
+          "viaItems": [
+            "은화룡 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_afcade85209e",
+          "name": "아인�바르하이트",
+          "weaponType": "건랜스",
+          "method": "강화",
+          "count": 3,
+          "materials": "은화룡 질긴꼬리×3 황염의 물방울×3 고룡의 대보옥×1 패왕의 증표G×3",
+          "viaItems": [
+            "은화룡 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_d0f30a23a982",
+          "name": "난만의 휘룡극",
+          "weaponType": "조충곤",
+          "method": "강화",
+          "count": 2,
+          "materials": "은화룡 질긴꼬리×2 자화룡 천린×1 ●엽충Lv11소재",
+          "viaItems": [
+            "은화룡 질긴꼬리"
+          ]
+        }
+      ]
+    },
+    "monster_e7725cd9e750": {
+      "monster": "케차와차 아종",
+      "items": [
+        {
+          "name": "백원호 강고리발톱",
+          "id": "item_mh4u_0486"
+        },
+        {
+          "name": "백원호 억센털+",
+          "id": "item_mh4u_0484"
+        },
+        {
+          "name": "백원호 중장골",
+          "id": "item_mh4u_0485"
+        },
+        {
+          "name": "백원호 지옥귀",
+          "id": "item_mh4u_0487"
+        },
+        {
+          "name": "백원호 질긴꼬리",
+          "id": "item_mh4u_0488"
+        }
+      ],
+      "quests": [
+        {
+          "id": "challenge-40",
+          "questType": "challenge",
+          "questTypeLabel": "다운로드 챌린지",
+          "level": "챌린지",
+          "name": "몬스터 페스트 5",
+          "objective": "케차와차 아종 토벌",
+          "location": "입체투기장"
+        },
+        {
+          "id": "event-g-045",
+          "questType": "event",
+          "questTypeLabel": "이벤트",
+          "level": "G★1",
+          "name": "몬헌부: 재는 재로",
+          "objective": "케차와차 아종 1마리 수렵",
+          "location": "격투장"
+        },
+        {
+          "id": "event-episodic-086",
+          "questType": "event",
+          "questTypeLabel": "이벤트",
+          "level": "★8",
+          "name": "번외: 신비한 가면",
+          "objective": "케차와차와 케차와차 아종의 귀 부위 파괴",
+          "location": "원생림"
+        },
+        {
+          "id": "quest_34bc81d3575a",
+          "questType": "g",
+          "questTypeLabel": "G급",
+          "level": "★1",
+          "name": "고난도: 깨어진 정적",
+          "objective": "모든 대형 몬스터 수렵",
+          "location": "원생림"
+        },
+        {
+          "id": "quest_34c4c6e69f39",
+          "questType": "g",
+          "questTypeLabel": "G급",
+          "level": "★1",
+          "name": "고난도: 산만한 두 녀석",
+          "objective": "케차와차 1마리와 케차와차 아종 1마리 수렵",
+          "location": "원생림"
+        },
+        {
+          "id": "quest_f8a1d6bc7b8c",
+          "questType": "g",
+          "questTypeLabel": "G급",
+          "level": "★1",
+          "name": "케차와차 아종을 수렵해 줘",
+          "objective": "케차와차 아종 1마리 수렵",
+          "location": "유적 평원"
+        },
+        {
+          "id": "quest_9f218b9cad90",
+          "questType": "village",
+          "questTypeLabel": "여단",
+          "level": "★10",
+          "name": "고난도: 하얀 악동, 발광?",
+          "objective": "케차와차 아종 1마리 수렵",
+          "location": "유적 평원"
+        }
+      ],
+      "uses": [
+        {
+          "type": "armor",
+          "id": "armor_9f9021b69642",
+          "name": "케차Z가드",
+          "part": "arms",
+          "hunterType": "gunner",
+          "count": 1,
+          "materials": "백원호 억센털+*3 백원호 강고리발톱*1 백원호 중장골*3 순충 중갑각*2",
+          "viaItems": [
+            "백원호 강고리발톱",
+            "백원호 억센털+",
+            "백원호 중장골"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_093140782c81",
+          "name": "케차Z암",
+          "part": "arms",
+          "hunterType": "blade",
+          "count": 1,
+          "materials": "백원호 억센털+*3 백원호 강고리발톱*1 백원호 중장골*3 순충 중갑각*2",
+          "viaItems": [
+            "백원호 강고리발톱",
+            "백원호 억센털+",
+            "백원호 중장골"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_6ce2319a925a",
+          "name": "퍼울러블레이드",
+          "weaponType": "대검",
+          "method": "강화",
+          "count": 4,
+          "materials": "백원호 강고리발톱×4 백원호 중장골×3 백원호 질긴꼬리×2 업화주머니×2",
+          "viaItems": [
+            "백원호 강고리발톱",
+            "백원호 중장골",
+            "백원호 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_6ce2319a925a",
+          "name": "퍼울러블레이드",
+          "weaponType": "대검",
+          "method": "생산",
+          "count": 6,
+          "materials": "백원호 강고리발톱×6 백원호 중장골×4 백원호 질긴꼬리×4 백원호 지옥귀×2",
+          "viaItems": [
+            "백원호 강고리발톱",
+            "백원호 중장골",
+            "백원호 지옥귀",
+            "백원호 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_bc4a68727b12",
+          "name": "풀퍼울러블레이드",
+          "weaponType": "대검",
+          "method": "강화",
+          "count": 6,
+          "materials": "백원호 강고리발톱×6 백원호 지옥귀×2 교사룡 중갑각×4 오싹한 부리×1",
+          "viaItems": [
+            "백원호 강고리발톱",
+            "백원호 지옥귀"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_54f5ff26ea77",
+          "name": "쿠쿠�다그단가",
+          "weaponType": "슬래시액스",
+          "method": "강화",
+          "count": 2,
+          "materials": "백원호 지옥귀×3 백원호 강고리발톱×2 백원호 억센털+×4 홍화룡 두툼비늘×6",
+          "viaItems": [
+            "백원호 강고리발톱",
+            "백원호 억센털+",
+            "백원호 지옥귀"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_311cc2c3ba28",
+          "name": "여염봉【귀원】",
+          "weaponType": "조충곤",
+          "method": "강화",
+          "count": 3,
+          "materials": "백원호 강고리발톱×3 홍화룡 두툼비늘×3 ●엽충Lv7소재",
+          "viaItems": [
+            "백원호 강고리발톱"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_87c91de77d55",
+          "name": "몬헌부열혈지도죽도",
+          "weaponType": "태도",
+          "method": "생산",
+          "count": 4,
+          "materials": "몬헌부회보지×3 백원호 강고리발톱×4 멜랑제광석×5 대장로티켓×2",
+          "viaItems": [
+            "백원호 강고리발톱"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_0861866d4b86",
+          "name": "샹글라마",
+          "weaponType": "태도",
+          "method": "강화",
+          "count": 3,
+          "materials": "백원호 지옥귀×2 백원호 강고리발톱×3 중후한 뼈×4 업화주머니×2",
+          "viaItems": [
+            "백원호 강고리발톱",
+            "백원호 지옥귀"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_d5450acc7f5a",
+          "name": "아토르샬렌",
+          "weaponType": "태도",
+          "method": "강화",
+          "count": 3,
+          "materials": "백원호 지옥귀×2 백원호 강고리발톱×3 중후한 뼈×4 업화주머니×2",
+          "viaItems": [
+            "백원호 강고리발톱",
+            "백원호 지옥귀"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_d5450acc7f5a",
+          "name": "아토르샬렌",
+          "weaponType": "태도",
+          "method": "생산",
+          "count": 4,
+          "materials": "백원호 강고리발톱×4 백원호 억센털+×6 백원호 질긴꼬리×2 백원호 지옥귀×2",
+          "viaItems": [
+            "백원호 강고리발톱",
+            "백원호 억센털+",
+            "백원호 지옥귀",
+            "백원호 질긴꼬리"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_b490da3cca72",
+          "name": "MHB골드로고재킷",
+          "part": "body",
+          "hunterType": "blade",
+          "count": 6,
+          "materials": "몬헌부회보지*3 금화룡 비늘+*2 백원호 억센털+*6 백원호 지옥귀*3",
+          "viaItems": [
+            "백원호 억센털+",
+            "백원호 지옥귀"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_1eee7ca8c053",
+          "name": "MHB실버로고재킷",
+          "part": "body",
+          "hunterType": "gunner",
+          "count": 6,
+          "materials": "몬헌부회보지*3 금화룡 비늘+*2 백원호 억센털+*6 백원호 지옥귀*3",
+          "viaItems": [
+            "백원호 억센털+",
+            "백원호 지옥귀"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_bbd8a824ceab",
+          "name": "케차Z그리브",
+          "part": "legs",
+          "hunterType": "blade",
+          "count": 4,
+          "materials": "백원호 중장골* 2 백원호 억센털+*4 백원호 질긴꼬리*1 황제메뚜기*3",
+          "viaItems": [
+            "백원호 억센털+",
+            "백원호 중장골",
+            "백원호 질긴꼬리"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_f676f015646f",
+          "name": "케차Z레깅스",
+          "part": "legs",
+          "hunterType": "gunner",
+          "count": 4,
+          "materials": "백원호 중장골* 2 백원호 억센털+*4 백원호 질긴꼬리*1 황제메뚜기*3",
+          "viaItems": [
+            "백원호 억센털+",
+            "백원호 중장골",
+            "백원호 질긴꼬리"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_cfd99e362297",
+          "name": "케차Z리지스트",
+          "part": "body",
+          "hunterType": "gunner",
+          "count": 2,
+          "materials": "백원호 지옥귀*2 백원호 억센털+*2 중후한 뼈*1 황제메뚜기*2",
+          "viaItems": [
+            "백원호 억센털+",
+            "백원호 지옥귀"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_cdc403c28b82",
+          "name": "케차Z메일",
+          "part": "body",
+          "hunterType": "blade",
+          "count": 2,
+          "materials": "백원호 지옥귀*2 백원호 억센털+*2 중후한 뼈*1 황제메뚜기*2",
+          "viaItems": [
+            "백원호 억센털+",
+            "백원호 지옥귀"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_45eaeec4e04e",
+          "name": "케차Z캡",
+          "part": "head",
+          "hunterType": "gunner",
+          "count": 3,
+          "materials": "백원호 억센털+*3 백원호 중장골*3 중후한 뼈*1 극상의 모피*2",
+          "viaItems": [
+            "백원호 억센털+",
+            "백원호 중장골"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_a0b59e57262c",
+          "name": "케차Z코트",
+          "part": "waist",
+          "hunterType": "gunner",
+          "count": 4,
+          "materials": "백원호 지옥귀* 1 백원호 억센털+*4 중후한 뼈*2 도스헤라클레스*2",
+          "viaItems": [
+            "백원호 억센털+",
+            "백원호 지옥귀"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_5bb8096d19db",
+          "name": "케차Z펄드",
+          "part": "waist",
+          "hunterType": "blade",
+          "count": 4,
+          "materials": "백원호 지옥귀* 1 백원호 억센털+*4 중후한 뼈*2 도스헤라클레스*2",
+          "viaItems": [
+            "백원호 억센털+",
+            "백원호 지옥귀"
+          ]
+        },
+        {
+          "type": "armor",
+          "id": "armor_13f3a26d5bbe",
+          "name": "케차Z헬름",
+          "part": "head",
+          "hunterType": "blade",
+          "count": 3,
+          "materials": "백원호 억센털+*3 백원호 중장골*3 중후한 뼈*1 극상의 모피*2",
+          "viaItems": [
+            "백원호 억센털+",
+            "백원호 중장골"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_c260ebfb6580",
+          "name": "베르살차카리오",
+          "weaponType": "라이트보우건",
+          "method": "강화",
+          "count": 6,
+          "materials": "백원호 억센털+×6 백원호 질긴꼬리×4 중후한 뼈×6 화룡 중갑각×6",
+          "viaItems": [
+            "백원호 억센털+",
+            "백원호 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_f88b265eb63e",
+          "name": "베르살푸시카",
+          "weaponType": "라이트보우건",
+          "method": "강화",
+          "count": 5,
+          "materials": "백원호 억센털+×5 백원호 중장골×4 백원호 지옥귀×3 예리한 발톱×6",
+          "viaItems": [
+            "백원호 억센털+",
+            "백원호 중장골",
+            "백원호 지옥귀"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_e69d520776d0",
+          "name": "키르슈라타",
+          "weaponType": "랜스",
+          "method": "강화",
+          "count": 3,
+          "materials": "백원호 중장골×4 백원호 억센털+×3 백원호 지옥귀×1 중후한 뼈×3",
+          "viaItems": [
+            "백원호 억센털+",
+            "백원호 중장골",
+            "백원호 지옥귀"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_e69d520776d0",
+          "name": "키르슈라타",
+          "weaponType": "랜스",
+          "method": "생산",
+          "count": 5,
+          "materials": "백원호 중장골×6 백원호 억센털+×5 백원호 지옥귀×2 중후한 뼈×6",
+          "viaItems": [
+            "백원호 억센털+",
+            "백원호 중장골",
+            "백원호 지옥귀"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_578f9608f215",
+          "name": "여염봉【요원】",
+          "weaponType": "조충곤",
+          "method": "생산",
+          "count": 4,
+          "materials": "백원호 중장골×2 백원호 억센털+×4 업화주머니×3",
+          "viaItems": [
+            "백원호 억센털+",
+            "백원호 중장골"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_f88b265eb63e",
+          "name": "베르살푸시카",
+          "weaponType": "라이트보우건",
+          "method": "생산",
+          "count": 6,
+          "materials": "백원호 중장골×6 기원호 중장골×6 백원호 지옥귀×3 기원호 지옥귀×3",
+          "viaItems": [
+            "백원호 중장골",
+            "백원호 지옥귀"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_64dd79a70467",
+          "name": "백창 키르슈라잔",
+          "weaponType": "랜스",
+          "method": "강화",
+          "count": 3,
+          "materials": "백원호地獄耳×3 화룡 강날개발톱×6 백원호 중장골×3 백원호 질긴꼬리×2",
+          "viaItems": [
+            "백원호 중장골",
+            "백원호 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_ae4d74f9425d",
+          "name": "쿠쿠�단가",
+          "weaponType": "슬래시액스",
+          "method": "강화",
+          "count": 4,
+          "materials": "백원호 지옥귀×2 백원호 질긴꼬리×3 백원호 중장골×4 업화주머니×2",
+          "viaItems": [
+            "백원호 중장골",
+            "백원호 지옥귀",
+            "백원호 질긴꼬리"
+          ]
+        },
+        {
+          "type": "weapon",
+          "id": "weapon_f24b207f3986",
+          "name": "여염봉【마원】",
+          "weaponType": "조충곤",
+          "method": "강화",
+          "count": 2,
+          "materials": "백원호 지옥귀×2 흑개룡 중두갑각×2 ●엽충Lv10소재",
+          "viaItems": [
+            "백원호 지옥귀"
+          ]
+        }
+      ]
+    }
+  },
+  "additionalMonsterIndexes": {
+    "리오레이아 희소종": {
+      "file": "monster_573e9e80d879",
+      "quests": 7,
+      "uses": 69,
+      "items": 6
+    },
+    "리오레우스 희소종": {
+      "file": "monster_fcaa117bd72e",
+      "quests": 6,
+      "uses": 75,
+      "items": 6
+    },
+    "케차와차 아종": {
+      "file": "monster_e7725cd9e750",
+      "quests": 7,
+      "uses": 30,
+      "items": 5
+    }
+  },
+  "coverageAudit": [
+    {
+      "monster": "리오레이아 희소종",
+      "groups": 7,
+      "rows": 31,
+      "originalHigh": 34,
+      "beforeItems": 3,
+      "afterItems": 6,
+      "beforeUses": 45,
+      "afterUses": 69,
+      "source": "https://monsterhunter.fandom.com/wiki/Gold_Rathian_Carves/MH4U-G-rank"
+    },
+    {
+      "monster": "리오레우스 희소종",
+      "groups": 7,
+      "rows": 30,
+      "originalHigh": 32,
+      "beforeItems": 3,
+      "afterItems": 6,
+      "beforeUses": 46,
+      "afterUses": 75,
+      "source": "https://monsterhunter.fandom.com/wiki/Silver_Rathalos_Carves/MH4U-G-rank"
+    },
+    {
+      "monster": "케차와차 아종",
+      "groups": 7,
+      "rows": 23,
+      "originalHigh": 0,
+      "beforeItems": 0,
+      "afterItems": 5,
+      "beforeUses": 0,
+      "afterUses": 30,
+      "source": "https://monsterhunter.fandom.com/wiki/Ash_Kecha_Wacha_Carves/MH4U-G-rank"
+    }
+  ]
 }
